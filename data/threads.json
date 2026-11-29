@@ -1,45 +1,51 @@
 {
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-11-28",
+  "last": "2026-11-29",
   "first": "2026-10-08",
-  "count": 129
+  "count": 134
+ },
+ "canarias-migracion": {
+  "label": "Migración en Canarias",
+  "last": "2026-11-29",
+  "first": "2026-11-16",
+  "count": 6
+ },
+ "vivienda": {
+  "label": "Crisis de la vivienda",
+  "last": "2026-11-29",
+  "first": "2026-10-08",
+  "count": 98
+ },
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2026-11-29",
+  "first": "2026-10-08",
+  "count": 49
+ },
+ "guerra-iran": {
+  "label": "Guerra con Irán",
+  "last": "2026-11-29",
+  "first": "2026-10-09",
+  "count": 38
+ },
+ "nvidia-huang": {
+  "label": "Nvidia y Jensen Huang",
+  "last": "2026-11-29",
+  "first": "2026-11-12",
+  "count": 18
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-11-29",
+  "first": "2026-10-08",
+  "count": 51
  },
  "autogobierno": {
   "label": "Autogobierno vasco",
   "last": "2026-11-28",
   "first": "2026-10-08",
   "count": 16
- },
- "canarias-migracion": {
-  "label": "Migración en Canarias",
-  "last": "2026-11-28",
-  "first": "2026-11-16",
-  "count": 5
- },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2026-11-28",
-  "first": "2026-10-08",
-  "count": 48
- },
- "nvidia-huang": {
-  "label": "Nvidia y Jensen Huang",
-  "last": "2026-11-28",
-  "first": "2026-11-12",
-  "count": 17
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-11-28",
-  "first": "2026-10-08",
-  "count": 49
- },
- "vivienda": {
-  "label": "Crisis de la vivienda",
-  "last": "2026-11-27",
-  "first": "2026-10-08",
-  "count": 97
  },
  "gaza": {
   "label": "Guerra de Gaza",
@@ -82,12 +88,6 @@
   "last": "2026-11-25",
   "first": "2026-10-20",
   "count": 5
- },
- "guerra-iran": {
-  "label": "Guerra con Irán",
-  "last": "2026-11-25",
-  "first": "2026-10-09",
-  "count": 37
  },
  "italia-manovra": {
   "label": "Italia manovra",
