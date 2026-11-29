@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "number": 52,
- "generatedAt": "2026-11-29T06:31:46+01:00",
+ "generatedAt": "2026-11-29T06:32:22+01:00",
  "summary": "España vota hoy en unas generales con final abierto: los sondeos dan ventaja al PP y a la derecha, el CIS al PSOE. En Bilbao, lluvia para ir a votar.",
  "essentials": [
   {
@@ -2516,5 +2516,83 @@
     "url": "https://www.infobae.com/america/agencias/2026/11/28/cronica-el-athletic-exprime-sus-goles-en-malaga-y-de-frutos-reconduce-al-rayo-frente-al-betis/"
    }
   }
- ]
+ ],
+ "weekly": {
+  "title": "La semana en 10 minutos",
+  "period": "Del lunes 23 al domingo 29 de noviembre",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "story": "2026-11-29-jornada-electoral",
+    "section": "espana",
+    "text": "La campaña terminó con debates a ocho y a cuatro, Feijóo prometiendo dimitir si pierde y encuestas enfrentadas. Hoy votan 38,6 millones de personas y esta noche se conocerá el resultado."
+   },
+   {
+    "date": "2026-11-27",
+    "story": "2026-11-27-hernandez-de-cos-bce",
+    "section": "economia",
+    "text": "Tras el pacto entre Alemania y Francia, la cumbre europea eligió a Pablo Hernández de Cos como próximo presidente del Banco Central Europeo, el organismo que fija los tipos de interés de tu hipoteca futura."
+   },
+   {
+    "date": "2026-11-24",
+    "story": "2026-11-24-supremo-amnistia-puigdemont",
+    "section": "espana",
+    "text": "El Supremo aplicó la amnistía a Carles Puigdemont y cerró su causa penal nueve años después; el expresident compareció en Bruselas sin fecha de regreso."
+   },
+   {
+    "date": "2026-11-28",
+    "story": "2026-11-28-crimen-machista-indautxu",
+    "section": "bilbao",
+    "text": "Biansi Nadieska fue asesinada en Indautxu por su expareja pese a tener una orden de alejamiento, en la semana del 25N, cuando el recuento oficial sumaba 47 mujeres asesinadas en el año."
+   },
+   {
+    "date": "2026-11-27",
+    "story": "2026-11-27-pisos-turisticos-pgou",
+    "section": "bilbao",
+    "text": "Bilbao aprobó el freno definitivo a los pisos turísticos, en una semana en la que se supo que 2,6 millones de hogares de alquiler no pueden pagar una vivienda adecuada."
+   },
+   {
+    "date": "2026-11-24",
+    "story": "2026-11-24-nvidia-huang-vuelve-rebote",
+    "section": "economia",
+    "text": "Nvidia se hundió más de un 30 % en dos semanas y rebotó con fuerza tras la vuelta de Jensen Huang; Wall Street cerró la semana con el S&P 500 más de un 5 % arriba."
+   },
+   {
+    "date": "2026-11-27",
+    "story": "2026-11-27-petrolero-ibiza",
+    "section": "espana",
+    "text": "Un petrolero con 7.000 toneladas de gasóleo naufragó cerca de Ibiza con un marinero muerto; viaja boca abajo hacia Cartagena, que lo rechaza, y llega el lunes."
+   },
+   {
+    "date": "2026-11-26",
+    "story": "2026-11-26-el-hierro-ume",
+    "section": "espana",
+    "text": "El Hierro vivió una emergencia migratoria con casi 3.000 llegadas en dos días y la llegada de un cayuco con 14 muertos; las ONG temen hasta 30 víctimas."
+   },
+   {
+    "date": "2026-11-28",
+    "story": "2026-11-28-zelenski-trump-putin",
+    "section": "mundo",
+    "text": "Trump pidió a Putin retirar su agresión de Europa y lo llamó amigo, y Zelenski lo criticó con dureza; Kiev y Moscú siguen sin acuerdo sobre una tregua en el mar Negro."
+   },
+   {
+    "date": "2026-11-26",
+    "story": "2026-11-26-aranceles-trump-ue",
+    "section": "mundo",
+    "text": "Trump propuso nuevos aranceles a 14 economías, entre ellas la Unión Europea, y el Ibex cayó un 2 % antes de recuperarse el viernes."
+   },
+   {
+    "date": "2026-11-27",
+    "story": "2026-11-27-albanese-costa-rica",
+    "section": "italia",
+    "text": "La relatora italiana de la ONU Francesca Albanese pasó unas 50 horas retenida en el aeropuerto de Costa Rica, mientras en Italia la manovra entraba en su fase más caliente."
+   },
+   {
+    "date": "2026-11-23",
+    "story": "2026-11-23-alcaraz-campeon-finales-atp",
+    "section": "deportes",
+    "text": "Alcaraz ganó sus primeras Finales ATP, Marc Márquez su octavo Mundial y España llegó a la final de la Davis ante Italia; el Athletic recuperó la sonrisa con un 3-4 en Málaga."
+   }
+  ]
+ }
 }
