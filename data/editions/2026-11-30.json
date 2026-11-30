@@ -1,0 +1,2796 @@
+{
+ "date": "2026-11-30",
+ "number": 53,
+ "generatedAt": "2026-11-30T06:38:07+01:00",
+ "summary": "El PP gana el 29-N y suma mayoría absoluta con Vox; el PSOE cae a 116 escaños y en Euskadi EH Bildu es la más votada y el PNV pierde terreno.",
+ "essentials": [
+  {
+   "story": "2026-11-30-pp-gana-mayoria-absoluta-vox",
+   "text": "El PP gana las generales del 29-N y, con Vox, suma 186 escaños: mayoría absoluta para que Feijóo gobierne. El PSOE queda segundo con 116."
+  },
+  {
+   "story": "2026-11-30-pp-vox-negociacion-investidura",
+   "text": "Empieza la negociación PP-Vox. Las Cortes se constituyen el 23 de diciembre y la investidura aún no tiene fecha."
+  },
+  {
+   "story": "2026-11-30-euskadi-resultados-29n",
+   "text": "En Euskadi, EH Bildu es la más votada, el PSE gana en escaños y el PNV se queda con tres diputados."
+  },
+  {
+   "story": "2026-11-30-psoe-izquierda-derrota",
+   "text": "Sánchez encaja la derrota sin aclarar su futuro; Frente Amplio se queda en 10 escaños y Podemos sale del Congreso."
+  },
+  {
+   "story": "2026-11-30-hijas-zapatero-declaran",
+   "text": "Las hijas de Zapatero declaran hoy como investigadas en el caso Plus Ultra."
+  },
+  {
+   "story": "2026-11-30-luces-navidad-gran-via",
+   "text": "Esta tarde se encienden las luces de Navidad en Bilbao: la Gran Vía estará cortada ocho horas, así que mejor ir en metro."
+  },
+  {
+   "story": "2026-11-30-euribor-noviembre",
+   "text": "El euríbor cierra noviembre en el 3,31 %, su máximo del año: si tienes hipoteca variable, la revisión te saldrá más cara."
+  },
+  {
+   "story": "2026-11-30-italia-gana-davis",
+   "text": "Italia gana su cuarta Copa Davis seguida al vencer 2-1 a la España de Alcaraz en Bolonia."
+  }
+ ],
+ "weather": {
+  "place": "Bilbao",
+  "days": [
+   {
+    "date": "2026-11-30",
+    "sky": "partly",
+    "text": "Claros y nubes altas",
+    "max": 16,
+    "min": 9
+   },
+   {
+    "date": "2026-12-01",
+    "sky": "cloud",
+    "text": "Nuboso, seco"
+   },
+   {
+    "date": "2026-12-03",
+    "sky": "rain-light",
+    "text": "Lluvia débil",
+    "rain": 65
+   }
+  ],
+  "source": {
+   "name": "Euskalmet y Aemet vía BilbaoHiria",
+   "url": "https://bilbaohiria.com/bilbao/tiempo-bilbao-bizkaia-hoy-domingo-29-noviembre-2026-euskalmet"
+  }
+ },
+ "markets": {
+  "asOf": "Cierre del viernes 27 de noviembre",
+  "items": [
+   {
+    "name": "MSCI World",
+    "value": "precio sin confirmar",
+    "change": null,
+    "mine": true,
+    "note": "No se ha encontrado el nivel del índice con fecha del 27-11. Como referencia, el ETF HSBC MSCI World cerró ese día en 42,81 € (+0,92 %, en euros)"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.297,49",
+    "change": 1.6,
+    "mine": true,
+    "note": "Sesión corta tras Acción de Gracias (cierre a las 13:00 de Nueva York); +5,60 % en la semana"
+   },
+   {
+    "name": "Nvidia",
+    "value": "150,49 $",
+    "change": 0.8,
+    "mine": true,
+    "note": "Cerca de un +20 % en la semana (cerró el viernes 20 en 125,53 $)"
+   },
+   {
+    "name": "Nasdaq 100",
+    "value": "26.726,39",
+    "change": 2.61,
+    "mine": true,
+    "note": "El Nasdaq Composite cerró en 24.129,50 (+2,31 %) y sumó un 6,68 % en la semana"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "50.774,94",
+    "change": 1.18,
+    "mine": true,
+    "note": "Mejor semana desde octubre de 2022 (alrededor de +5,5 %)"
+   },
+   {
+    "name": "Ibex 35",
+    "value": "19.386,60",
+    "change": 1.72,
+    "note": "+328,7 puntos; +2,72 % en la semana, antes de las elecciones del 29-N"
+   },
+   {
+    "name": "Iberdrola",
+    "value": "23,21 €",
+    "change": 0.78
+   },
+   {
+    "name": "BBVA",
+    "value": "22,25 €",
+    "change": 1.78
+   },
+   {
+    "name": "Santander",
+    "value": "10,90 €",
+    "change": 4.43,
+    "note": "Entre las mayores subidas del Ibex"
+   },
+   {
+    "name": "Sabadell",
+    "value": "3,561 €",
+    "change": 2.24
+   },
+   {
+    "name": "Inditex",
+    "value": "58,64 €",
+    "change": 0.03
+   },
+   {
+    "name": "Euro/dólar",
+    "value": "1,0937",
+    "change": null,
+    "note": "Ligeramente a la baja en la sesión"
+   },
+   {
+    "name": "Euríbor 12 meses (dato del 26 nov)",
+    "value": "3,328 %",
+    "change": null,
+    "note": "Media provisional de noviembre: 3,312 % (19 de 21 sesiones)"
+   }
+  ],
+  "comment": "Buen día para sus inversiones en una sesión corta y de poco volumen: el S&P 500 subió un 1,60 % y Nvidia un 0,80 %, y Wall Street cerró su mejor semana del año (S&P 500 +5,6 %). Los inversores volvieron a comprar tecnológicas y fabricantes de chips tras las fuertes caídas de noviembre, aunque siguen las dudas sobre la rentabilidad de la IA y una posible subida de tipos de la Reserva Federal en diciembre.",
+  "sources": [
+   {
+    "name": "JBizNews · U.S. stocks close sharply higher in shortened Black Friday session (27-11)",
+    "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
+   },
+   {
+    "name": "TradingKey · Nasdaq leads Black Friday rally, Dow posts best week since 2022",
+    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey"
+   },
+   {
+    "name": "The Boston Report · Stocks surge on Black Friday, week up 5% (27-11)",
+    "url": "https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026"
+   },
+   {
+    "name": "Bolsamanía · Wall Street rebota y cierra una semana alcista más corta de lo habitual (27-11)",
+    "url": "https://www.bolsamania.com/noticias/mercados/wall-street-viernes-27-noviembre-2026-nasdaq-rebote-dudas-semana-corta--24308090.html"
+   },
+   {
+    "name": "Bolsamanía · Precios históricos de Nvidia",
+    "url": "https://www.bolsamania.com/accion/NVIDIA-NASDAQ-National-Market/historico-precios"
+   },
+   {
+    "name": "Bolsamanía · Precios históricos del Dow Jones",
+    "url": "https://www.bolsamania.com/indice/DOW-JONES/historico-precios"
+   },
+   {
+    "name": "Bolsamanía · Precios históricos del ETF HSBC MSCI World",
+    "url": "https://www.bolsamania.com/etf/HSBC-MSCI-WORLD-USD-1703042/historico-precios"
+   },
+   {
+    "name": "Bolsamanía · El Ibex mira a los 19.400 y suma un 2,72 % en otra semana marcada por la tecnología (27-11)",
+    "url": "https://www.bolsamania.com/noticias/cronica-ibex/27-noviembre-subidas-elecciones-29n-black-friday--24304866.html"
+   },
+   {
+    "name": "Bolsamanía · Portada (cotizaciones del Nasdaq 100 y del Ibex al cierre del viernes)",
+    "url": "https://www.bolsamania.com/"
+   },
+   {
+    "name": "Bolsamanía · Precios históricos de Iberdrola",
+    "url": "https://www.bolsamania.com/accion/IBERDROLA/historico-precios"
+   },
+   {
+    "name": "Bolsamanía · Precios históricos de BBVA",
+    "url": "https://www.bolsamania.com/accion/BBVA/historico-precios"
+   },
+   {
+    "name": "Bolsamanía · Precios históricos de Banco Santander",
+    "url": "https://www.bolsamania.com/accion/BANCO-SANTANDER/historico-precios"
+   },
+   {
+    "name": "Bolsamanía · Precios históricos de Banco Sabadell",
+    "url": "https://www.bolsamania.com/accion/BANCO-SABADELL/historico-precios"
+   },
+   {
+    "name": "Bolsamanía · Precios históricos de Inditex",
+    "url": "https://www.bolsamania.com/accion/INDITEX/historico-precios"
+   },
+   {
+    "name": "Investing.com · Spain stocks higher at close of trade; IBEX 35 up 1.72% (27-11)",
+    "url": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-172-5053740"
+   },
+   {
+    "name": "Rankia · El euríbor hoy 27 de noviembre",
+    "url": "https://www.rankia.com/blog/mejores-hipotecas/7568754-euribor-hoy-27-noviembre-2026"
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "kind": "cortes",
+   "title": "Gran Vía cortada por el encendido navideño",
+   "text": "Hoy, Gran Vía cerrada entre Elíptica y Mazarredo de 15:00 a 23:00 y Marqués del Puerto de 18:00 a 23:00. Bilbobus con desvíos; parkings Granada e Inbisa cerrados de 18:00 a 21:00.",
+   "when": "Hoy, 15:00-23:00",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bilbao/cortes-trafico-bilbao-encendido-luces-navidad-2026"
+   }
+  },
+  {
+   "kind": "obras",
+   "title": "Cierre del túnel de Artxanda",
+   "text": "Cinco meses de cierre, hasta abril de 2027. Bizkaibus al aeropuerto sale solo de Termibus; hay cambios en varias líneas.",
+   "when": "Hasta el 2 abr 2027",
+   "source": {
+    "name": "Bilbao Hiria",
+    "url": "https://bilbaohiria.com/bilbao/cierre-tunel-artxanda-obras-cinco-meses-desvios-bilbao"
+   }
+  },
+  {
+   "kind": "huelga",
+   "title": "Posibles huelgas en Osakidetza en diciembre",
+   "text": "SATSE, ELA, LAB, CCOO y UGT mantienen huelgas el 10 de diciembre (Bizkaia) y el 14 (toda Osakidetza) si la mesa sectorial del 2 de diciembre no trae avances.",
+   "when": "10 y 14 dic (pendiente del 2 dic)",
+   "source": {
+    "name": "Naiz",
+    "url": "https://www.naiz.eus/info/noticia/20261113/sindicatos-de-osakidetza-denuncian-que-las-propuestas-siguen-siendo-insuficientes"
+   }
+  },
+  {
+   "kind": "huelga",
+   "title": "Paros de vigilantes de Metro Bilbao",
+   "text": "LSB-USO y CCOO convocan 18 horas de paro de vigilantes en las líneas 1 y 2: primero el domingo 6 de diciembre, de 14:00 a 16:00; luego 12, 19 y 25 dic y 1 ene.",
+   "when": "Desde el 6 dic",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bizkaia/huelga-vigilantes-metro-bilbao-navidad-fechas-horarios"
+   }
+  },
+  {
+   "kind": "otros",
+   "title": "Huevos Eroski y Larrabe: alerta por salmonela",
+   "text": "Lotes 0233F (código 3ES4803810) y 0222F (2ES4803810), consumo preferente del 22/11 al 14/12. No los comas; Eroski devuelve el dinero en cualquier tienda.",
+   "when": "Vigente",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bizkaia/huevos-larrabe-eroski-salmonela-lotes-jaula/"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-11-30",
+   "time": "09:30",
+   "kind": "fiesta",
+   "title": "Fiestas de San Andrés (Eibar): Feria Agrícola de San Andrés",
+   "place": "Plaza de Untzaga y Txaltxa Zelai, Eibar",
+   "text": "Gran día de San Andrés con productos del Bajo Deba, txistularis a las 11:30 y romería Plazara Dantzara a las 12:30.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Blog Euskaltel",
+    "url": "https://blog.euskaltel.com/fiestas-san-andres-en-eibar/"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "time": "10:00-14:00 y 16:00-19:00",
+   "kind": "plan",
+   "title": "Pasarela superior del Puente Bizkaia",
+   "place": "Puente Bizkaia, Getxo-Portugalete",
+   "text": "Cruzar a 50 metros sobre la ría el primer puente transbordador del mundo, Patrimonio de la Humanidad. Abre a diario.",
+   "price": "11 €; estudiantes: 9 €; barquilla: 0,60 €",
+   "couple": true,
+   "source": {
+    "name": "Puente Bizkaia",
+    "url": "https://puente-colgante.com/en/?p=72758"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "until": "2027-01-17",
+   "time": "10:00-19:00 (cerrado lunes)",
+   "kind": "exposicion",
+   "title": "Ever is Over All. Pipilotti Rist",
+   "place": "Museo Guggenheim, Bilbao",
+   "text": "Las videoinstalaciones envolventes y coloristas de la artista suiza; de lo más disfrutable del museo para ver en pareja.",
+   "price": "15 €; estudiantes 18-26 años: 7,50 €",
+   "couple": true,
+   "source": {
+    "name": "Museo Guggenheim Bilbao",
+    "url": "https://guggenheim-bilbao.eus/en/exhibitions"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "until": "2027-02-21",
+   "time": "10:00-19:00 (cerrado lunes)",
+   "kind": "exposicion",
+   "title": "Steve McQueen: 66–76–26",
+   "place": "Museo Guggenheim, Bilbao",
+   "text": "Muestra del artista y director británico oscarizado por 12 años de esclavitud, con sus obras de cine e instalación.",
+   "price": "15 €; estudiantes 18-26 años: 7,50 €",
+   "source": {
+    "name": "Museo Guggenheim Bilbao",
+    "url": "https://guggenheim-bilbao.eus/en/exhibitions"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "until": "2027-04-04",
+   "time": "10:00-19:00 (cerrado lunes)",
+   "kind": "exposicion",
+   "title": "Dan Flavin: Some Light",
+   "place": "Museo Guggenheim, Bilbao",
+   "text": "Las míticas instalaciones de tubos fluorescentes del pionero del minimalismo, abiertas desde el 11 de noviembre.",
+   "price": "15 €; estudiantes 18-26 años: 7,50 €",
+   "source": {
+    "name": "Museo Guggenheim Bilbao",
+    "url": "https://guggenheim-bilbao.eus/en/exhibitions"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "until": "2027-04-11",
+   "time": "10:00-19:00 (cerrado lunes)",
+   "kind": "exposicion",
+   "title": "in situ: Zadie Xa. Seed Pattern",
+   "place": "Museo Guggenheim, Bilbao",
+   "text": "Recién inaugurada (19 de noviembre): instalación de la artista coreano-canadiense dentro del ciclo in situ.",
+   "price": "15 €; estudiantes 18-26 años: 7,50 €",
+   "source": {
+    "name": "Museo Guggenheim Bilbao",
+    "url": "https://guggenheim-bilbao.eus/en/exhibitions"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "until": "2026-12-05",
+   "time": "10:00-19:00 (domingos 10:00-15:00)",
+   "kind": "exposicion",
+   "title": "Museo de Bellas Artes de Bilbao, recién reabierto tras casi cuatro años de obras",
+   "place": "Museo de Bellas Artes, Bilbao",
+   "text": "El museo reabrió en octubre tras casi cuatro años de obras; hay entrada combinada con el Guggenheim (20 €, estudiantes 10 €).",
+   "price": "12 €; reducida: 6 €",
+   "couple": true,
+   "source": {
+    "name": "Orain (EITB)",
+    "url": "https://orain.eus/es/cultura/arte/2026/09/11/los-museos-guggenheim-bellas-artes-bilbao-lanzan-una-entrada-conjunta-precio-reducido1/"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "until": "2027-01-10",
+   "time": "11:00-15:00 y 16:00-22:00",
+   "kind": "experiencia",
+   "title": "Pista de hielo y tobogán de Navidad",
+   "place": "El Arenal y muelle de Ripa, Bilbao",
+   "text": "Pista de hielo natural y tobogán con trineos hinchables junto a la ría, abiertos hasta el 10 de enero.",
+   "price": "Pista: 8,50 € la hora; tobogán: 5 € (3 bajadas)",
+   "couple": true,
+   "source": {
+    "name": "Bilbao Hiria",
+    "url": "https://bilbaohiria.com/bilbao/pista-hielo-tobogan-bilbao-2026-precios-horario"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:00",
+   "kind": "fiesta",
+   "title": "Fiestas de San Andrés (Eibar): torneo de cortadores de troncos y bertsolaris",
+   "place": "Plaza Errebal y Untzaga, Eibar",
+   "text": "Aizkolaris cortando troncos en Errebal y, a la vez, bertsolaris y trikitilaris en Untzaga: herri kirolak en estado puro.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Blog Euskaltel",
+    "url": "https://blog.euskaltel.com/fiestas-san-andres-en-eibar/"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:30",
+   "kind": "fiesta",
+   "title": "Fiestas de San Andrés (Azkoitia): herri kirolak",
+   "place": "Herriko Plaza, Azkoitia",
+   "text": "Deporte rural vasco en la plaza el día grande, con talos y txistorra bajo los soportales y pelota a las 16:00.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Blog Euskaltel",
+    "url": "https://blog.euskaltel.com/fiestas-san-andres-en-azkoitia/"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "time": "19:00-21:00 (encendido a las 20:00)",
+   "kind": "fiesta",
+   "title": "Encendido de las luces de Navidad de Bilbao",
+   "place": "Gran Vía 37, Bilbao",
+   "text": "Villancicos con RockTronics y la escuela Kodály, saludo del alcalde y encendido; después, música junto al árbol de la Plaza Elíptica.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Bilbao Hiria",
+    "url": "https://bilbaohiria.com/bilbao/encendido-luces-navidad-bilbao-2026-programa"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "time": "19:30",
+   "kind": "teatro",
+   "title": "ABAO Bilbao Opera: Il barbiere di Siviglia (última función)",
+   "place": "Palacio Euskalduna, Bilbao",
+   "text": "Última oportunidad de ver la comedia de Rossini en italiano con ABAO, en su 75º aniversario.",
+   "price": "29-300 €",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/11/21/abao-bilbao-opera-il-barbiere-di-siviglia-/webkklik00-detalle/es/"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:30-13:30 y 16:00-19:00",
+   "kind": "plan",
+   "title": "Martes gratis en el Museo Diocesano de Arte Sacro",
+   "place": "Plaza de la Encarnación, Bilbao",
+   "text": "Orfebrería, escultura y pintura religiosa vasca en un antiguo convento de Atxuri; los martes la entrada es libre.",
+   "price": "Gratis",
+   "source": {
+    "name": "Blog Euskaltel",
+    "url": "https://blog.euskaltel.com/museos-gratis-bilbao"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "time": "11:00-19:00",
+   "kind": "plan",
+   "title": "Martes gratis en el Itsasmuseum",
+   "place": "Muelle Ramón de la Sota, Bilbao",
+   "text": "Museo marítimo en el antiguo astillero Euskalduna, con grúa Carola y barcos: la historia de la ría para enseñarla a quien viene de fuera.",
+   "price": "Gratis los martes",
+   "couple": true,
+   "source": {
+    "name": "Turismo Euskadi",
+    "url": "https://turismo.euskadi.eus/es/museos/museo-maritimo-ria-de-bilbao/webtur00-content/es/"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "until": "2027-01-08",
+   "time": "Desde el anochecer",
+   "kind": "plan",
+   "title": "Luces de Navidad de Bilbao",
+   "place": "Centro de Bilbao",
+   "text": "Tras el encendido, paseo gratuito por la nueva iluminación de Gran Vía y los árboles de Moyúa, Arriaga e Indautxu.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Bilbao Hiria",
+    "url": "https://bilbaohiria.com/bilbao/luces-navidad-bilbao-2026-encendido-horario"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "time": "19:30",
+   "kind": "concierto",
+   "title": "Bitartean heldu eskutik, 25 urte: Kirmen Uribe y Mikel Urdangarin",
+   "place": "Espacio Foyer, Teatro Arriaga, Bilbao",
+   "text": "Poesía y música para celebrar los 25 años de uno de los libros más queridos de la poesía vasca contemporánea.",
+   "price": "18 €",
+   "couple": true,
+   "source": {
+    "name": "Teatro Arriaga",
+    "url": "https://www.teatroarriaga.eus/programacion/bitartean-heldu-eskutik-25-urte/?lang=en"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "time": "19:30",
+   "kind": "concierto",
+   "title": "Organo Kontzertuak: «Diálogo entre tiempos» (bicentenario de Arriaga)",
+   "place": "Palacio Euskalduna, Bilbao",
+   "text": "Saxo de Iñaki Bermúdez, coro Cor Cererols y órgano para homenajear al compositor bilbaíno Juan Crisóstomo de Arriaga.",
+   "price": "18,50 €",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/02/ciclo-organo-kontzertuak-2026-garaien-arteko-solasaldia-inaki-bermudez-/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "time": "19:30",
+   "kind": "teatro",
+   "title": "The Book of Mormon (estreno de la temporada en Bilbao)",
+   "place": "Teatro Arriaga, Bilbao",
+   "text": "Musical de los creadores de South Park, en cartel hasta el 30 de diciembre; recomendado para mayores de 16 años.",
+   "price": "35-69 €",
+   "source": {
+    "name": "Teatro Arriaga",
+    "url": "https://www.teatroarriaga.eus/programacion/the-book-of-mormon/?lang=en"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "until": "2026-12-04",
+   "time": "19:30",
+   "kind": "concierto",
+   "title": "BOS: Mozart y la Sinfonía en re menor de Franck",
+   "place": "Auditorio del Palacio Euskalduna, Bilbao",
+   "text": "La Sinfónica de Bilbao con Chloé van Soeterstède, el pianista Curtis Phil Hsu y el organista Mikel Ansola.",
+   "price": "15-34 €; menores de 30: 6-11 € (en taquilla)",
+   "couple": true,
+   "source": {
+    "name": "Bilbao Orkestra Sinfonikoa",
+    "url": "https://www.bilbaorkestra.eus/wp-content/uploads/2026/06/Programa-temporada-26_27_V2-web.pdf"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "time": "20:00",
+   "kind": "concierto",
+   "title": "Anne Etchegoyen: KCANTÁ",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Canciones en euskera, corso, bretón, occitano y otras lenguas minoritarias: encaja de lleno con una pareja italiana curiosa.",
+   "price": "22-32 €",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/03/kcanta-/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "time": "21:00 (por confirmar)",
+   "kind": "concierto",
+   "title": "Talco (acústico)",
+   "place": "Sala Nave 9, Bilbao",
+   "text": "La banda de ska-punk de Venecia, en un concierto acústico promocional gratuito: guiño ideal para tu pareja italiana.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "La Ganzúa",
+    "url": "https://www.laganzua.net/conciertos/talco-bilbao-1018220"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:00-14:00 y 16:00-19:30",
+   "kind": "plan",
+   "title": "Viernes gratis en el Museo Arqueológico de Bizkaia",
+   "place": "Arkeologi Museoa, Calzadas de Mallona, Bilbao",
+   "text": "En el Casco Viejo: prehistoria e historia de Bizkaia con entrada libre los viernes, ideal antes de arrancar el puente.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Blog Euskaltel",
+    "url": "https://blog.euskaltel.com/museos-gratis-bilbao"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "until": "2026-12-08",
+   "time": "10:30-20:00 (8 de diciembre hasta las 18:00)",
+   "kind": "feria",
+   "title": "Durangoko Azoka, Feria del Libro y Disco Vasco",
+   "place": "Landako Gunea, Durango",
+   "text": "61ª edición de la gran feria del libro y disco en euskera: 1.098 novedades y 311 actos. Imprescindible para descubrir la cultura vasca.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Blog Euskaltel",
+    "url": "https://blog.euskaltel.com/durangoko-azoka/"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "time": "17:00-22:00",
+   "kind": "feria",
+   "title": "Apertura del Mercado de Navidad de Doña Casilda",
+   "place": "Parque de Doña Casilda, Bilbao",
+   "text": "Hasta 35 casetas de madera con artesanía, comida y decoración navideña; abre el 4 de diciembre y sigue hasta el 5 de enero.",
+   "price": "Consulta la tarifa en su web",
+   "couple": true,
+   "source": {
+    "name": "Bilbao Hiria",
+    "url": "https://bilbaohiria.com/bilbao/mercado-navidad-bilbao-2026-casetas-dona-casilda/"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "time": "18:30-19:30",
+   "kind": "fiesta",
+   "title": "Amalur Fest (Orduña): Aiara Dantza Taldea",
+   "place": "Foru Plaza, Orduña",
+   "text": "Primer festival de mitología vasca, con txakoli y folclore; en Orduña baila Aiara Dantza Taldea en la plaza.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/04/amalur-fest-2026-aiara-dantza-taldea/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "time": "19:00",
+   "kind": "concierto",
+   "title": "Gaztejazz Bilbon: Thalatha + Aiama Quartet",
+   "place": "Bilborock, Bilbao",
+   "text": "Arranque del ciclo de jazz joven de Bilbao en la antigua iglesia reconvertida en sala de conciertos, con dos formaciones emergentes.",
+   "price": "Gratis (con invitación)",
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/04/programa-gaztejazz-bilbon-2026/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "10:00-14:00",
+   "kind": "feria",
+   "title": "Mercado agrícola del Arenal",
+   "place": "Tinglados del Arenal, Bilbao",
+   "text": "Productores de caserío con verdura, queso, pan y miel junto a la ría; buen paseo matinal antes del pintxo en el Casco Viejo.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Mercadillos.org",
+    "url": "https://mercadillos.org/es/bilbao/mercadillo-agricola-arenal-bilbao"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "10:30",
+   "kind": "experiencia",
+   "title": "Bilboats: Navegando Bilbao",
+   "place": "Salida junto al Ayuntamiento, Bilbao",
+   "text": "Paseo circular en barco por la ría para ver el Guggenheim, el Euskalduna y los puentes desde el agua.",
+   "price": "14 €; reducida: 10 €",
+   "couple": true,
+   "source": {
+    "name": "Blog Euskaltel",
+    "url": "https://blog.euskaltel.com/paseos-barco-ria-bilbao/"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "17:00",
+   "kind": "experiencia",
+   "title": "Campeonato de Bertsolaris de Euskal Herria: semifinal",
+   "place": "Bilbao Arena, Miribilla, Bilbao",
+   "text": "Amets Arzallus, Miren Artetxe y otros cuatro bertsolaris improvisan versos cantados: la experiencia más vasca que se puede enseñar.",
+   "price": "22 €",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/05/bertso-txapelketa/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "20:00",
+   "kind": "teatro",
+   "title": "Lamine Thior: «Más que palabras»",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Humor, improvisación y juegos de palabras con el público; cada función es distinta.",
+   "price": "20 €",
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/05/lamine-thior-mas-que-palabras-/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "20:30",
+   "kind": "concierto",
+   "title": "La Fabulosa y Decadente Mambo Express",
+   "place": "Sala Santana 27, Bolueta, Bilbao",
+   "text": "La orquesta de mambo y ritmos latinos con invitados: una noche para bailar sin parar.",
+   "price": "15 €",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/05/la-fabulosa-y-decadente-mambo-express/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "21:30",
+   "kind": "concierto",
+   "title": "48280",
+   "place": "Bilboko Kafe Antzokia, Bilbao",
+   "text": "Concierto en euskera en el Kafe Antzokia, sala de referencia de la música vasca en la calle San Vicente.",
+   "price": "10-14 €",
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/05/48280-+-zilibito-records/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "until": "2026-12-08",
+   "time": "19:00",
+   "kind": "teatro",
+   "title": "Pero no se lo digas",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Comedia con Agustín Jiménez, Sara Escudero y César Camino: confesiones absurdas entre whiskies, para el puente.",
+   "price": "20-26 €",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/06/pero-no-se-lo-digas-/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "19:00",
+   "kind": "concierto",
+   "title": "The Sadies + Terra Lightfoot",
+   "place": "Bilboko Kafe Antzokia, Bilbao",
+   "text": "Doble cartel norteamericano: el country-rock psicodélico de The Sadies y el rock con alma de Terra Lightfoot.",
+   "price": "18-22 €",
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/06/the-sadies-+-terra-lightfoot/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "19:00 (otra sesión a las 16:00)",
+   "kind": "concierto",
+   "title": "Ara Malikian",
+   "place": "Palacio Euskalduna, Bilbao",
+   "text": "El violinista mezcla Bach y Paganini con rock, flamenco y melodías de Oriente Medio, con mucho humor en escena.",
+   "price": "52-82 €",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/06/ara-malikian-6-diciembre-euskalduna-bilbao-/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "19:30",
+   "kind": "concierto",
+   "title": "Mikkey Dee with Friends + Negra Calavera",
+   "place": "Sala Santana 27, Bolueta, Bilbao",
+   "text": "El batería de Motörhead (hoy en Scorpions) repasa los clásicos de la banda de Lemmy con amigos.",
+   "price": "35 €",
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/06/entradas-mikkey-dee-with-friends-6-de-diciembre-bilbao-/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "time": "22:00",
+   "kind": "teatro",
+   "title": "Óscar Terol: «Terol existe»",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Nuevo espectáculo de Terol: humor descarado sobre la IA, la tecnología y los conflictos lejanos que acaban colándose en el día a día.",
+   "price": "20-24 €",
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/07/oscar-terol-terol-existe-/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "time": "19:00",
+   "kind": "teatro",
+   "title": "Ballet de Kiev: «El Cascanueces»",
+   "place": "Palacio Euskalduna, Bilbao",
+   "text": "El clásico navideño de Chaikovski para cerrar el puente de la Inmaculada con ballet.",
+   "price": "38-60 €",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/08/ballet-de-kiev-el-cascanueces-/z12-detalle/es"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:30",
+   "kind": "concierto",
+   "title": "Jay Wheeler",
+   "place": "Bilbao Arena Miribilla, Bilbao",
+   "text": "El cantante puertorriqueño de reguetón romántico y R&B trae su gira a Miribilla.",
+   "price": "Desde 73,50 €",
+   "source": {
+    "name": "La Ganzúa",
+    "url": "https://www.laganzua.net/conciertos/jay-wheeler-bilbao-1017572"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "time": "21:00",
+   "kind": "concierto",
+   "title": "Hard GZ (segunda fecha)",
+   "place": "Sala Santana 27, Bolueta, Bilbao",
+   "text": "El rapero gallego repite en Bilbao tras agotar la primera fecha: rap directo y letras afiladas.",
+   "price": "Desde 29,80 €",
+   "source": {
+    "name": "La Ganzúa",
+    "url": "https://www.laganzua.net/conciertos/hard-gz-segunda-fecha-bilbao-1014949"
+   }
+  }
+ ],
+ "jobs": [
+  {
+   "kind": "oposicion",
+   "status": "abierta",
+   "title": "Auxiliar Administrativo del Estado (C2) · OEP 2026",
+   "org": "Administración General del Estado (Secretaría de Estado de Función Pública)",
+   "text": "BOE 26-11-2026 (BOE-A-2026-24839): 1.450 plazas (1.309 generales, 141 discapacidad). Ejercicio único tipo test: temario, psicotécnicos, actividad administrativa y ofimática; 110 minutos.",
+   "requirements": [
+    "Graduado en ESO (o en condiciones de obtenerlo al acabar el plazo)",
+    "Nacionalidad española o de la UE (con excepciones)",
+    "16 años cumplidos: cumples",
+    "Tasa 11,66 € (exenciones para demandantes de empleo y otros)",
+    "Plazo: 20 días hábiles desde el 27-11-2026 (hacia el 28-12; confirmar festivos)"
+   ],
+   "how": "Solo por internet: servicio IPS del Punto de Acceso General, modelo 790 y pago electrónico de la tasa.",
+   "source": {
+    "name": "BOE · Resolución de 24-11-2026, Secretaría de Estado de Función Pública",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839"
+   },
+   "deadline": "2026-12-28"
+  },
+  {
+   "kind": "oposicion",
+   "status": "proxima",
+   "title": "Cuerpo de Auxilio Judicial (OEP 2026) · País Vasco",
+   "org": "Ministerio de Justicia",
+   "text": "OEP 2026 (RD 387/2026): 335 plazas; a 30-11 sin convocatoria en el BOE ni en mjusticia.gob.es (esperada dic 2026-feb 2027). De la anterior (PJC/1549/2025), plantilla provisional publicada el 24-11.",
+   "requirements": [
+    "ESO, Graduado Escolar o equivalente (grupo C2)",
+    "Nacionalidad española y 18 años cumplidos (según la web del Ministerio)",
+    "Dos tests: 100 preguntas de temario y 50 de caso práctico",
+    "Examen previsto hacia septiembre-octubre de 2027",
+    "Plazas del País Vasco, tasa y perfil de euskera: confirmar en la convocatoria"
+   ],
+   "how": "Vigila BOE, mjusticia.gob.es y justizia.eus; inscripción telemática en 20 días hábiles tras publicarse.",
+   "source": {
+    "name": "Ministerio de Justicia · Auxilio Judicial",
+    "url": "https://www.mjusticia.gob.es/es/ciudadania/empleo-publico/acceso-convocatorias-perfiles/auxilio-judicial"
+   }
+  },
+  {
+   "kind": "oposicion",
+   "status": "proxima",
+   "title": "Auxiliar administrativo/a de servicios generales · Trapagaran",
+   "org": "Ayuntamiento de Trapagaran",
+   "text": "1 plaza C2, concurso-oposición. Bases en el BOB del 20-07-2026; a 29-11 sigue pendiente el anuncio en BOE, así que el plazo de instancias aún no se ha abierto.",
+   "requirements": [
+    "Grupo C2: titulación exacta, confirmar en las bases",
+    "Perfil lingüístico PL2P: euskera preceptivo (requisito imprescindible)",
+    "Plazo: 20 días hábiles tras el anuncio en BOE (confirmar en las bases)",
+    "Tasa y nacionalidad: confirmar en las bases"
+   ],
+   "how": "Vigila el BOE y la web municipal de empleo público; inscripción según las bases.",
+   "source": {
+    "name": "BOB 20-07-2026 · Bases Trapagaran",
+    "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/07/20/II-3930_cas.pdf"
+   }
+  },
+  {
+   "kind": "oposicion",
+   "status": "en-curso",
+   "title": "Auxiliar administrativo/a (3 plazas) · Getxo Kirolak",
+   "org": "Getxo Kirolak (organismo autónomo del Ayuntamiento de Getxo)",
+   "text": "3 plazas de personal laboral. Bases en el BOB del 24-09-2026 y BOE del 02-10-2026; instancias hasta el 02-11, ya cerrado. Faltan listas de admitidas y examen.",
+   "requirements": [
+    "Grupo C2 / auxiliar administrativo: titulación exacta, confirmar en las bases",
+    "Euskera: no consta en la fuente; confirmar en las bases",
+    "Plazo cerrado el 02-11-2026",
+    "Tasa y nacionalidad: confirmar en las bases"
+   ],
+   "how": "Plazo cerrado. Sigue listas y fecha de examen en la web de Getxo Kirolak y en el IVAP.",
+   "source": {
+    "name": "Opo Bizkaia · Ayuntamientos",
+    "url": "https://www.opobizkaia.com/ayuntamientos"
+   }
+  },
+  {
+   "kind": "oposicion",
+   "status": "en-curso",
+   "title": "Personal de Apoyo · Gobierno Vasco",
+   "org": "Gobierno Vasco (Administración General)",
+   "text": "117 plazas turno libre (112 generales, 5 discapacidad), concurso-oposición, sin titulación exigida. Recepción, correspondencia, almacén. Plazo cerrado el 16-09; primera prueba prevista en enero de 2027.",
+   "requirements": [
+    "No se exige titulación; la ESO suma 7,20 puntos de mérito",
+    "Euskera: 107 plazas generales exigen PL1; 5 sin perfil",
+    "Tasa 8,18 €",
+    "Oposición (30 temas, hasta 100 puntos) más concurso (hasta 45)"
+   ],
+   "how": "Plazo cerrado el 16-09-2026. Vigila listas de admitidas y fecha de examen en la sede de empleo público de euskadi.eus.",
+   "source": {
+    "name": "BOPV · Orden de 30-07-2026, Agrupación Profesional de Personal de Apoyo",
+    "url": "https://www.euskadi.eus/bopv2/datos/2026/08/2603653a.shtml"
+   }
+  },
+  {
+   "kind": "oposicion",
+   "status": "proxima",
+   "title": "Subalterno/a (Grupo E) · UPV/EHU",
+   "org": "UPV/EHU",
+   "text": "10 plazas de funcionariado de carrera, Escala Subalterna, concurso-oposición: 9 de acceso libre (6 con PL2, 3 con PL1) y 1 para discapacidad. Bases en el BOPV nº 144 (30-07-2026).",
+   "requirements": [
+    "Certificado de Escolaridad",
+    "Perfil lingüístico: PL2 (6 plazas) o PL1 (3 plazas), preceptivo",
+    "Tasa de 20,68 €",
+    "Plazo de solicitud y fecha de examen: confirmar en las bases generales"
+   ],
+   "how": "Consulta el plazo en las bases generales (base 5.1) y en la web de la UPV/EHU antes de inscribirte.",
+   "source": {
+    "name": "BOPV nº 144 · Resolución del rector de 15-07-2026 (Grupo E)",
+    "url": "https://www.euskadi.eus/bopv2/datos/2026/07/2603395a.pdf"
+   }
+  },
+  {
+   "kind": "oposicion",
+   "status": "en-curso",
+   "title": "Auxiliar de Biblioteca · Diputación Foral de Bizkaia",
+   "org": "Diputación Foral de Bizkaia",
+   "text": "Bases en el BOB del 12-06-2026 (corrección el 10-07). Plazo cerrado el 13-08-2026 para auxiliar de biblioteca: 4 plazas (3 libres, 1 discapacidad). Faltan listas y examen; la OPE 2026 suma 69 plazas.",
+   "requirements": [
+    "ESO, Graduado Escolar, FP1 o equivalente",
+    "Euskera: B2; preceptivo en 1 plaza libre, no preceptivo en las otras 2",
+    "Plazo cerrado: vigila listas de admitidas y fecha de examen",
+    "Nacionalidad y tasa: confirmar en las bases"
+   ],
+   "how": "Plazo cerrado. Sigue listas y exámenes en la web de empleo público de la Diputación y en Bizkaia Gazteak; contacto Oep-epe@bizkaia.eus.",
+   "source": {
+    "name": "Bizkaia Gazteak · Dipu Auxiliar de Biblioteca",
+    "url": "https://gazteak.bizkaia.eus/es/-/dipu-liburutegiko-laguntzaile"
+   }
+  },
+  {
+   "kind": "oposicion",
+   "status": "en-curso",
+   "title": "Celador/a y Operario/a de servicios · Osakidetza",
+   "org": "Osakidetza",
+   "text": "OPE de subalternos (Resolución 468/2026): plazo cerrado el 22-04-2026; examen en junio. Faltan plantilla definitiva y resultados. La 2.ª fase de la OPE (exámenes 6-27 nov) no incluye celador ni operario.",
+   "requirements": [
+    "Certificación de años cursados: ESO o equivalente",
+    "Euskera no obligatorio para celador/a; puntúa como mérito en el concurso",
+    "7 % de destinos reservado a discapacidad",
+    "Resolución 468/2026, BOPV nº 54 (20-03-2026)"
+   ],
+   "how": "Plazo cerrado. Sigue plantillas, notas y la fase de concurso en la web de la OPE de Osakidetza.",
+   "source": {
+    "name": "BOPV · Resolución 468/2026 de Osakidetza (subalternos)",
+    "url": "https://www.euskadi.eus/bopv2/datos/2026/03/2601239a.shtml"
+   }
+  },
+  {
+   "kind": "bolsa",
+   "title": "Bolsa de interinos · Auxilio Judicial (Euskadi)",
+   "org": "Gobierno Vasco · Administración de Justicia",
+   "text": "Bolsa de interinos de Auxilio Judicial que se abre periódicamente: última apertura en octubre de 2024 y reordenación en noviembre de 2025. No consta plazo abierto ahora.",
+   "requirements": [
+    "ESO o equivalente",
+    "Nacionalidad española y mayoría de edad",
+    "Euskera: la web no lo menciona; confirmar en las bases",
+    "Fechas de apertura: confirmar en las bases"
+   ],
+   "how": "Vigila justizia.eus (buscador de convocatorias) o llama al 945 019 132 / infoadmjustizia@euskadi.eus; hay oficina en Bilbao.",
+   "source": {
+    "name": "Justizia.eus · Bolsa de trabajo",
+    "url": "https://www.justizia.eus/bolsa-de-trabajo/webjus00-contentgen/es/"
+   }
+  },
+  {
+   "kind": "ayuda",
+   "status": "abierta",
+   "title": "Gaztelagun 2026 · ayuda al alquiler joven",
+   "org": "Gobierno Vasco · Alokabide",
+   "text": "Pago mensual de parte del alquiler de vivienda libre a jóvenes de 18 a 35 años (cumples). Cubre habitaciones y subarriendo. Orden urgente mantiene pagos en 2026; borrador para hacerla permanente en 2027.",
+   "amount": "Hasta el 60 % de la renta, máx. 300 €/mes",
+   "requirements": [
+    "18 a 35 años (se extingue al cumplir 36)",
+    "6 meses de residencia efectiva e ininterrumpida en Euskadi",
+    "Ingresos brutos individuales entre 3.000 y 30.000 € al año",
+    "Contrato de alquiler de vivienda libre como domicilio habitual, sin parentesco hasta 3.er grado con el arrendador",
+    "Renta inicial máxima 900 € en Bilbao, pagada por transferencia",
+    "Incompatible con VPP en alquiler, RGI, IMV y PCV"
+   ],
+   "deadline": "2026-12-31",
+   "how": "Sede electrónica de Euskadi (Mi carpeta) o con cita en Zuzenean o Alokabide; adjunta contrato y justificantes de pago.",
+   "source": {
+    "name": "BOPV · Orden de 5-06-2026 (Gaztelagun)",
+    "url": "https://www.euskadi.eus/bopv2/datos/2026/06/2602608a.shtml"
+   }
+  },
+  {
+   "kind": "ayuda",
+   "title": "Subvención HABE para estudiar euskera",
+   "org": "Gobierno Vasco · HABE",
+   "text": "Ayuda fija por nivel superado en euskaltegi homologado (curso 2025-2026; segundo turno se resuelve antes del 14-12-2026). Útil para el perfil lingüístico de las oposiciones. Edad: sin límite, cumples.",
+   "amount": "A1 600 €, A2 800 €, B1 900 €, B2 1.000 €, C1 700 € (nacidos desde 1996), C2 100 € (máx. matrícula pagada)",
+   "requirements": [
+    "Matrícula entre 01-06-2025 y 30-09-2026 en euskaltegi homologado",
+    "Haber superado el nivel o acreditarlo",
+    "No estar escolarizada con financiación pública",
+    "Cada nivel se subvenciona una sola vez",
+    "Plazo de solicitud: confirmar en las bases"
+   ],
+   "how": "Formulario online en euskadi.eus con identificación electrónica, o presencial con cita en HABE Bilbao. Dudas: ikasle-laguntzak@habe.eus, 943 022600.",
+   "source": {
+    "name": "Euskadi.eus · Subvenciones 2026 para estudiantes de euskera",
+    "url": "https://www.euskadi.eus/ayuda_subvencion/2026/subvenciones-de-2026-para-estudiantes-de-euskera/web01-tramite/es/"
+   }
+  },
+  {
+   "kind": "ayuda",
+   "status": "permanente",
+   "title": "Etxebide · registro de demandantes de vivienda protegida",
+   "org": "Gobierno Vasco · Etxebide",
+   "text": "Inscripción necesaria para entrar en los sorteos de VPO y alojamientos dotacionales en alquiler. Próximas adjudicaciones en Bizkaia: Bilbao-Txurdinaga (72), Bolueta (144), Sestao, Getxo, Sopela. Cumples la edad.",
+   "amount": "Acceso a vivienda protegida en alquiler (renta según promoción e ingresos)",
+   "requirements": [
+    "Mayor de edad",
+    "Al menos un solicitante empadronado 3 años en la CAV",
+    "Ingresos ponderados máx. 59.568,32 €; en alquiler no hay mínimo general",
+    "No tener vivienda en propiedad, superficie o usufructo (con excepciones)",
+    "Cada promoción abre su propio plazo y puede fijar tramos de ingresos"
+   ],
+   "how": "Inscríbete en Etxebide (apartado Cómo solicitar vivienda) y vigila los plazos de cada promoción en su web.",
+   "source": {
+    "name": "Etxebide · Requisitos para alquiler",
+    "url": "https://www.etxebide.euskadi.eus/tramitar-solicitud-vivienda/requisitos/webetxe00-tipoalq/es/"
+   }
+  },
+  {
+   "kind": "ayuda",
+   "status": "permanente",
+   "title": "Gazte 70 y Gazte Oro (Barik, menores de 26)",
+   "org": "Consorcio de Transportes de Bizkaia · Bizkaibus",
+   "text": "Abonos Barik para menores de 26: Gazte 70 (70 viajes en 30 días) y Gazte Oro (ilimitado 30 días). Valen en Bizkaibus, Metro Bilbao, Euskotren y Tranvía. Cumples la edad.",
+   "amount": "50 % de reducción hasta 31-12-2026 (aviso Bizkaibus)",
+   "requirements": [
+    "Menor de 26 años",
+    "Empadronada en un municipio de Bizkaia",
+    "Tarjeta Barik personalizada",
+    "Uso personal e intransferible"
+   ],
+   "how": "Cárgalo en tu tarjeta Barik personalizada; consulta puntos de recarga y oficinas en la web de Bizkaibus.",
+   "source": {
+    "name": "Bizkaibus · Tarifas",
+    "url": "https://www.bizkaia.eus/es/web/bizkaibus/tarifas"
+   }
+  },
+  {
+   "kind": "ayuda",
+   "status": "permanente",
+   "title": "Gazte-txartela · descuentos para jóvenes",
+   "org": "Gobierno Vasco · Gazteaukera",
+   "text": "Tarjeta con unos 2.000 descuentos en Euskadi (cultura, deporte, transporte, formación, salud, turismo), cupones anuales, sorteos y seguro de viaje gratuito. Cumples la edad.",
+   "amount": "Descuentos variables; precio de la tarjeta: confirmar en la web",
+   "requirements": [
+    "Tener entre 14 y 29 años (caduca al cumplir 30)",
+    "Estar empadronada en la Comunidad Autónoma Vasca",
+    "No hace falta ser estudiante"
+   ],
+   "how": "Solicítala en Gazteaukera; el procedimiento y el precio exactos, en sus preguntas frecuentes.",
+   "source": {
+    "name": "Gazteaukera · ¿Qué es Gazte-txartela?",
+    "url": "https://www.gazteaukera.euskadi.eus/que-es-gazte-txartela/webgaz00-gtxarte0/es/"
+   }
+  }
+ ],
+ "elections": {
+  "title": "Elecciones generales 29-N",
+  "date": "2026-11-29",
+  "status": "El PP ganó las generales con 132 escaños (134 con UPN-PP) y suma con Vox, que logra 52, una mayoría absoluta de 186 diputados; el PSOE cae a 116 y pasa a la oposición. PP y Vox negocian desde hoy la investidura de Feijóo, y las nuevas Cortes se constituyen el 23 de diciembre.",
+  "euskadi": "EH Bildu fue la más votada en la CAV (31,3%), pero el PSE-EE logra más escaños (7 frente a 6); el PNV baja a 3 y pierde su grupo en el Congreso, y el PP mantiene 2.",
+  "polls": {
+   "name": "Resultados provisionales (Ministerio del Interior) vía Infobae (EFE)",
+   "date": "2026-11-29",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/29/el-pp-de-feijoo-gana-las-elecciones-y-podra-formar-gobierno-con-vox-con-una-amplia-mayoria/",
+   "items": [
+    {
+     "party": "PP",
+     "value": 32.54,
+     "seats": "132"
+    },
+    {
+     "party": "PSOE",
+     "value": 28.87,
+     "seats": "116"
+    },
+    {
+     "party": "Vox",
+     "value": 16.0,
+     "seats": "52"
+    },
+    {
+     "party": "ERC",
+     "value": null,
+     "seats": "11"
+    },
+    {
+     "party": "Frente Amplio",
+     "value": 4.9,
+     "seats": "10"
+    },
+    {
+     "party": "EH Bildu",
+     "value": null,
+     "seats": "7"
+    },
+    {
+     "party": "Junts",
+     "value": null,
+     "seats": "5"
+    },
+    {
+     "party": "Adelante Andalucía",
+     "value": null,
+     "seats": "4"
+    },
+    {
+     "party": "PNV",
+     "value": null,
+     "seats": "3"
+    },
+    {
+     "party": "BNG",
+     "value": null,
+     "seats": "3"
+    },
+    {
+     "party": "Compromís",
+     "value": null,
+     "seats": "3"
+    },
+    {
+     "party": "UPN-PP",
+     "value": null,
+     "seats": "2"
+    },
+    {
+     "party": "Coalición Canaria",
+     "value": null,
+     "seats": "2"
+    }
+   ]
+  },
+  "keyDates": [
+   {
+    "date": "2026-12-04",
+    "text": "Escrutinio general y recuento del voto exterior (CERA)"
+   },
+   {
+    "date": "2026-12-07",
+    "text": "Último día para cerrar el escrutinio general"
+   },
+   {
+    "date": "2026-12-16",
+    "text": "Fecha límite para proclamar a los electos"
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Constitución del Congreso y el Senado"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "id": "2026-11-30-luces-navidad-gran-via",
+   "section": "bilbao",
+   "weight": 2,
+   "title": "Bilbao enciende hoy la Navidad y corta la Gran Vía ocho horas",
+   "dek": "Aburto activa a las 20:00 el alumbrado de los 153 árboles de Gran Vía. El tráfico estará cortado entre la plaza Elíptica y Mazarredo de 15:00 a 23:00.",
+   "figure": {
+    "value": "153",
+    "label": "árboles iluminados"
+   },
+   "place": "Bilbao",
+   "body": [
+    "Bilbao estrena esta tarde su iluminación navideña. El alcalde, Juan Mari Aburto, pulsará el botón a las 20:00 en la Gran Vía, acompañado por niños y niñas de la escuela Kodály. Este año las luces son de tono champán y visten los 153 árboles de la avenida.",
+    "Para el acto, la Gran Vía quedará cerrada al tráfico entre la plaza Elíptica y la alameda Mazarredo aproximadamente de 15:00 a 23:00. Además, el tramo de Marqués del Puerto entre Colón de Larreategui y Gran Vía se cortará de 18:00 a 23:00, y el Ayuntamiento ocupará sus plazas de aparcamiento.",
+    "Los parkings de la zona también se ven afectados. En el del edificio Granada no se podrá entrar ni salir de 18:00 a 21:00, igual que en el de Inbisa. En el de la plaza Jado, los coches que salgan hacia Marqués del Puerto tendrán que circular en sentido contrario, hacia Colón de Larreategui, guiados por personal de tráfico.",
+    "Bilbobus desviará las líneas que pasan por Gran Vía y Marqués del Puerto, así que conviene mirar la app o los carteles de las paradas antes de coger el autobús. La Policía Municipal puede ampliar o adelantar los cortes según la cantidad de gente que acuda.",
+    "A partir de esta noche, el alumbrado se encenderá a diario de 18:00 a 22:00 y seguirá así hasta el 8 de enero."
+   ],
+   "keys": [
+    "Encendido a las 20:00",
+    "Gran Vía cortada de 15:00 a 23:00",
+    "Bilbobus con desvíos",
+    "Luces hasta el 8 de enero"
+   ],
+   "why": "Si vuelves del trabajo por el centro esta tarde, evita Gran Vía en coche o en Bilbobus y ve andando o en metro; si quieres ver el encendido, está a un paseo del Casco Viejo.",
+   "sources": [
+    {
+     "name": "BilbaoHiria",
+     "url": "https://bilbaohiria.com/bilbao/cortes-trafico-bilbao-encendido-luces-navidad-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-bilbao-bizkaia-voto-29n",
+   "section": "bilbao",
+   "weight": 1,
+   "title": "El PSE gana en Bilbao y en Bizkaia, donde el PNV pierde terreno en su feudo",
+   "dek": "Los socialistas fueron los más votados en la capital y en el territorio, por menos de 2.000 votos sobre EH Bildu. El PNV queda tercero en Bilbao.",
+   "figure": {
+    "value": "80,05%",
+    "label": "participación en Bizkaia"
+   },
+   "place": "Bilbao",
+   "thread": {
+    "id": "elecciones-29n",
+    "label": "Elecciones 29-N"
+   },
+   "body": [
+    "El PSE-EE fue la lista más votada en Bilbao el 29-N, según Naiz y Deia, que sitúan al PNV como tercera fuerza en la capital vizcaína, por detrás también de EH Bildu. Las cifras detalladas del municipio no han podido consultarse en las páginas de resultados.",
+    "En el conjunto de Bizkaia, con el 99,79% escrutado, el PSE logró 205.511 votos (28,48%) y 3 escaños, apenas por delante de EH Bildu, con 203.644 (28,23%) y 2 diputados. El PNV obtuvo 149.675 votos (20,74%) y mantiene sus 2 escaños, pese a perder unos 14.500 votos; el PP sube a 103.054 (14,28%) y conserva 1. Vox se quedó en el 3,48% y Frente Amplio en el 2,67%, sin representación.",
+    "La participación en el territorio alcanzó el 80,05%, casi 15 puntos más que en 2023 y la más alta desde 1977, según Naiz. Los socialistas ganaron además en Barakaldo, Basauri, Erandio, Portugalete, Santurtzi, Sestao y Leioa; EH Bildu en Bermeo, Galdakao, Gernika, Mungia, Sopela y Durango, y el PP solo fue primero en Getxo."
+   ],
+   "keys": [
+    "PSE, primera fuerza en Bilbao",
+    "PNV, tercero en la capital",
+    "Bizkaia: PSE 3, Bildu 2, PNV 2, PP 1"
+   ],
+   "why": "El mapa del voto en Bilbao es la primera pista de cómo puede llegar el PNV a las municipales de mayo.",
+   "sources": [
+    {
+     "name": "Naiz",
+     "url": "https://www.naiz.eus/en/info/noticia/20261129/el-pse-se-impone-a-eh-bildu-por-un-estrecho-margen-en-bizkaia-el-pnv-se-derrumba-en-su-feudo"
+    },
+    {
+     "name": "Deia",
+     "url": "https://www.deia.eus/politica/2026/11/29/psoe-gana-bilbao-pnv-tercera-eh-bildu-11809294.html"
+    },
+    {
+     "name": "Deia",
+     "url": "https://www.deia.eus/politica/2026/11/29/emerge-refugio-psoe-pnv-eh-bilbu-11809482.html"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/eh-bildu-crece-en-un-pais-vasco-que-condena-al-pnv-sin-grupo-propio-en-el-congreso-por-primera-vez-en-su-historia-no-hemos-sabido-como-entrar-en-el-debate/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-zorrozaurre-juzgados-pabellones",
+   "section": "bilbao",
+   "weight": 1,
+   "title": "Zorrozaurre espera a los jueces para derribar sus pabellones ocupados",
+   "dek": "La Comisión Gestora tiene cuatro demandas abiertas para recuperar naves en el centro de la isla, y cada sentencia puede tardar de seis a ocho meses.",
+   "figure": {
+    "value": "4",
+    "label": "demandas sin sentencia"
+   },
+   "place": "Zorrozaurre, Bilbao",
+   "thread": {
+    "id": "vivienda",
+    "label": "Crisis de la vivienda"
+   },
+   "body": [
+    "La transformación de Zorrozaurre suma otro retraso. La Comisión Gestora de la isla mantiene cuatro procesos judiciales para recuperar pabellones de la zona central, que todavía hay que derribar, descontaminar y urbanizar. Los juzgados admitieron las demandas en septiembre y ninguna tiene aún sentencia; cada fallo puede tardar entre seis y ocho meses.",
+    "Antes de llegar al juzgado, la ley obliga desde abril de 2025 a intentar una negociación extrajudicial. La Comisión envió burofaxes dirigidos a un «ocupante no identificado» a naves sin timbre ni puerta, nadie los recogió y, tras un mes, se dio el intento por fallido. Nadie sabe cuántas personas viven en esos pabellones y, según la Comisión, algunos ocupantes cobran a otros por dormir allí.",
+    "El gerente, Juan Carlos Sinde, advierte de que si un juez ordena el desalojo habrá que tener licencias, permisos ambientales, la empresa de derribo y las máquinas listas ese mismo día, porque un solo día de retraso permitiría nuevas ocupaciones. El Ayuntamiento vació a finales del año pasado sus naves de Lancor y Consonni, donde vivían unos 100 jóvenes, pero no ofrece soluciones en edificios privados.",
+    "En juego está la unidad de ejecución 2, con 167.405 metros cuadrados pendientes, frente a la unidad 1, ya muy avanzada. Es el segundo frenazo del año para la isla, después de que el tranvía hasta Zorrozaurre se aplazara a 2027."
+   ],
+   "keys": [
+    "Cuatro demandas desde septiembre",
+    "Sentencias en 6-8 meses",
+    "167.405 m² pendientes"
+   ],
+   "why": "Zorrozaurre es uno de los grandes barrios nuevos con vivienda de Bilbao: cada retraso alarga lo que tardarán en salir esos pisos.",
+   "sources": [
+    {
+     "name": "BilbaoHiria",
+     "url": "https://bilbaohiria.com/bilbao/zorrozaurre-okupas-juicios-desalojo-pabellones"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-biansi-prision-provisional",
+   "section": "bilbao",
+   "weight": 1,
+   "title": "Prisión sin fianza para el acusado de matar a Biansi en Bilbao",
+   "dek": "El hombre, de 47 años y con orden de alejamiento vigente, pasó a disposición judicial el sábado. Es el primer asesinato machista de 2026 en la CAV.",
+   "figure": {
+    "value": "50",
+    "label": "mujeres asesinadas este año"
+   },
+   "place": "Bilbao",
+   "body": [
+    "El hombre de 47 años detenido por la muerte de su expareja, Biansi, en Bilbao, está en prisión provisional comunicada y sin fianza. Pasó a disposición judicial el sábado por la tarde, después de permanecer desde el jueves en dependencias de la Ertzaintza.",
+    "La mujer, de 34 años, fue atacada con un cuchillo delante de sus hijos, de 4 y 6 años, y murió de madrugada en el Hospital de Cruces. El agresor tenía antecedentes por violencia machista y una orden de alejamiento en vigor; la Ertzaintza seguía el caso y lo tenía clasificado como de riesgo «básico».",
+    "Es el primer asesinato machista del año en la comunidad autónoma vasca y, según el recuento citado por Orain, ya son 50 las mujeres asesinadas en el Estado en 2026. Hubo concentraciones de repulsa el viernes y el sábado en Bilbao y Vitoria-Gasteiz."
+   ],
+   "keys": [
+    "Prisión provisional sin fianza",
+    "Tenía orden de alejamiento",
+    "Riesgo valorado como «básico»"
+   ],
+   "why": "Si tú o alguien cercano necesita ayuda, el 016 es gratuito, atiende las 24 horas y no deja rastro en la factura.",
+   "sources": [
+    {
+     "name": "Orain (EITB)",
+     "url": "https://orain.eus/es/actualidad/sociedad/2026/11/28/el-presunto-asesino-biansi-la-espera-pasar-disposicion-judicial/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-tiempo-semana-bilbao",
+   "section": "bilbao",
+   "weight": 1,
+   "title": "Semana tranquila en Bilbao hasta que vuelva la lluvia el jueves",
+   "dek": "El lunes llega con sol y hasta 16 grados, el martes sigue seco aunque nublado y el jueves regresa la lluvia débil.",
+   "figure": {
+    "value": "16°",
+    "label": "máxima del lunes"
+   },
+   "place": "Bilbao",
+   "body": [
+    "Tras un domingo electoral pasado por agua, Bilbao arranca la semana con tiempo estable. Euskalmet prevé para hoy alguna nube residual y alguna gota suelta a primera hora, pero después se abrirán claros con viento sur y por la tarde solo habrá nubes altas, sin lluvia. Los termómetros irán de 9 a 16 grados; la Aemet da una horquilla parecida, de 7 a 17.",
+    "El martes 1 de diciembre seguirá la tregua: cielo nuboso pero sin precipitaciones, según la Aemet. En el conjunto del Cantábrico se esperan nieblas matinales que se disiparán y vientos flojos.",
+    "El cambio llegará el jueves 3, con un 65 % de probabilidad de lluvia débil y la cota de nieve en torno a los 1.200 metros, así que en los montes altos de Bizkaia podría volver a blanquear."
+   ],
+   "keys": [
+    "Lunes seco, 9-16 °C",
+    "Martes nublado sin lluvia",
+    "Jueves: 65 % de lluvia débil"
+   ],
+   "why": "Aprovecha lunes y martes para recados a pie y deja el paraguas a mano a partir del jueves.",
+   "sources": [
+    {
+     "name": "BilbaoHiria (Euskalmet y Aemet)",
+     "url": "https://bilbaohiria.com/bilbao/tiempo-bilbao-bizkaia-hoy-domingo-29-noviembre-2026-euskalmet"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/29/la-semana-arranca-con-tiempo-estable-y-soleado-salvo-densas-nieblas-en-el-interior/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-euskadi-resultados-29n",
+   "section": "euskadi",
+   "weight": 2,
+   "title": "EH Bildu gana en votos en Euskadi, el PSE en escaños y el PNV pierde su grupo en el Congreso",
+   "dek": "EH Bildu supera el 31% pero logra 6 diputados frente a los 7 del PSE-EE. El PNV cae a 3 y se queda sin representación en Álava; Vox y Frente Amplio no sacan escaño.",
+   "figure": {
+    "value": "31,3%",
+    "label": "voto de EH Bildu"
+   },
+   "place": "Euskadi",
+   "thread": {
+    "id": "elecciones-29n",
+    "label": "Elecciones 29-N"
+   },
+   "body": [
+    "EH Bildu fue la fuerza más votada en la comunidad autónoma vasca, con el 31,32% de los votos y más de 420.000 apoyos, pero el reparto de escaños favoreció al PSE-EE: los socialistas, con el 27,58%, obtienen 7 de los 18 diputados vascos y la coalición abertzale 6, uno más que en 2023. El PNV baja de 5 a 3 escaños y el PP vasco conserva sus 2, con el 14,07% de los votos.",
+    "Para el PNV es un resultado histórico en negativo: por primera vez desde la restauración democrática no tendrá grupo propio en el Congreso, fue el único partido con escaño que perdió votos respecto a 2023 y se queda sin diputado por Álava. Aitor Esteban admitió que ha sido un mal resultado y avisó de que tocará hacer frente a «un gobierno duro»; el lehendakari Imanol Pradales calificó los datos de malos «sin paliativos».",
+    "Por territorios, en Bizkaia (8 escaños) el PSE logra 3, EH Bildu 2, PNV 2 y PP 1; en Gipuzkoa (6) EH Bildu gana con más del 38% y saca 3, por 2 del PSE y 1 del PNV; y en Álava (4) el PSE suma 2, EH Bildu 1 y PP 1. Vox se queda en el 3,46% y Frente Amplio en el 2,47%, ambos sin representación en Euskadi; Sumar había obtenido un escaño en 2023.",
+    "La participación en la CAV rondó el 79,7%, casi 15 puntos más que hace tres años. Eneko Andueza (PSE) habló de un resultado «espectacular», Arnaldo Otegi prometió construir una «primavera vasca» frente a lo que llamó el invierno de la derecha, y el PP vasco de Javier de Andrés se presentó como alternativa. Según Infobae, 16 de los 18 diputados vascos pertenecen a partidos que apoyaron la investidura de Sánchez.",
+    "Otegi analizará los resultados este lunes a las 17.30 en Donostia. Las próximas citas en Euskadi son las elecciones municipales y forales de mayo de 2027, donde el PNV se juega sus principales instituciones."
+   ],
+   "keys": [
+    "PSE-EE 7, EH Bildu 6, PNV 3, PP 2",
+    "EH Bildu, más votada con el 31,3%",
+    "PNV sin grupo propio por primera vez",
+    "Participación cercana al 80%"
+   ],
+   "why": "El reparto vasco anticipa la pelea por las diputaciones y ayuntamientos, incluido Bilbao, en mayo de 2027.",
+   "sources": [
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/el-pp-gana-las-elecciones-en-espana-y-suma-mayor%C3%ADa-absoluta-con-Vox/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/euskadi-resultados-las-elecciones-generales-del-29-noviembre-2026/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/eh-bildu-crece-en-un-pais-vasco-que-condena-al-pnv-sin-grupo-propio-en-el-congreso-por-primera-vez-en-su-historia-no-hemos-sabido-como-entrar-en-el-debate/"
+    },
+    {
+     "name": "Infobae (Europa Press)",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/29/el-pse-gana-en-escanos-en-euskadi-eh-bildu-es-la-mas-votada-y-el-pnv-pierde-el-grupo/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/aitor-esteban-ha-sido-un-mal-dia-nosotros-eso-ha-quedado-claro/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/eneko-andueza-valora-el-resultado-espectacular-del-pse-ee-en-euskadi/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/arnaldo-otegi-ante-su-invierno-vamos-construir-la-primavera-vasca/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/29/temas-del-dia-de-efe-espana-del-lunes-30-de-noviembre/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-cruces-record-trasplantes",
+   "section": "euskadi",
+   "weight": 2,
+   "title": "Cruces bate su récord con más de 200 trasplantes de riñón este año",
+   "dek": "El hospital de Barakaldo suma 201 trasplantes renales en 2026, 50 más que hace un año a estas alturas, y Osakidetza lo sitúa entre los cinco primeros de Europa.",
+   "figure": {
+    "value": "201",
+    "label": "trasplantes renales en 2026"
+   },
+   "place": "Barakaldo",
+   "thread": {
+    "id": "sanidad",
+    "label": "Sanidad"
+   },
+   "body": [
+    "El Hospital Universitario Cruces cerrará 2026 como su mejor año en trasplantes de riñón. Ya lleva 201, cuando en la misma época del año pasado contaba 151, lo que supone alrededor de un 30 % más de actividad. Según Osakidetza, esa cifra lo coloca en el grupo de los cinco centros europeos con más trasplantes renales, junto a Helsinki, Oslo, Toulouse y Lyon.",
+    "De los 201 injertos, 18 llegaron de donantes vivos y nueve fueron para pacientes infantiles. Cruces es el único hospital de Euskadi que hace este tipo de trasplante: desde 1979 acumula 5.370.",
+    "Parte del aumento se explica por un cambio de protocolo. Según el jefe de Trasplante de Urología, Jorge García-Olaverri, el hospital aprovecha ahora riñones que antes se descartaban gracias a máquinas de perfusión y a una preparación del órgano antes del implante.",
+    "En julio, Cruces hizo además el primer trasplante renal con robot de Euskadi, a un paciente de 50 años que recibió el riñón de un donante vivo. Osakidetza tiene robots quirúrgicos en seis hospitales y opera con ellos a más de 1.500 personas al año.",
+    "Detrás está también la generosidad de las familias: Euskadi registra 65,3 donantes por millón de habitantes, por encima de la media estatal de 52,7, según la Organización Nacional de Trasplantes."
+   ],
+   "keys": [
+    "201 trasplantes en 2026",
+    "Top 5 europeo según Osakidetza",
+    "Primer trasplante con robot en julio",
+    "65,3 donantes por millón"
+   ],
+   "why": "Hacerte donante es gratis y rápido: basta con decírselo a tu familia o pedir la tarjeta de donante de Osakidetza.",
+   "sources": [
+    {
+     "name": "BilbaoHiria",
+     "url": "https://bilbaohiria.com/bizkaia/hospital-cruces-record-trasplantes-rinon-2026-europa"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-aeropuerto-loiu-ampliacion",
+   "section": "euskadi",
+   "weight": 1,
+   "title": "Aena prepara la ampliación de la terminal de Calatrava en Loiu",
+   "dek": "El aeropuerto, pensado para 4,5 millones de pasajeros, rozará los 8 millones este año. La reforma debe respetar el edificio para no repetir el pleito del Zubizuri.",
+   "figure": {
+    "value": "8 mill.",
+    "label": "pasajeros en 2026"
+   },
+   "place": "Loiu",
+   "body": [
+    "Aena busca ingenieros para ampliar La Paloma, la terminal del aeropuerto de Bilbao diseñada por Santiago Calatrava. El plan prevé duplicar las pasarelas de embarque y agrandar un 52 % la plataforma de aviones, con la nueva terminal en servicio a comienzos de 2032. En septiembre ya licitó la gestión integral de las obras.",
+    "La terminal abrió en 2000 para 4,5 millones de viajeros, superó los 7 millones en 2025 y cerrará 2026 cerca de los 8. El plan de inversiones de Aena para 2027-2031 calcula unos 8,57 millones de pasajeros en 2031, por encima de lo que admite hoy el edificio.",
+    "La condición es que la reforma respete el carácter de la obra, para evitar otro choque con el arquitecto. Calatrava ya demandó al Ayuntamiento por la pasarela que une su Zubizuri con las torres de Isozaki; perdió en primera instancia en 2007, pero la Audiencia de Bizkaia le dio la razón en lo esencial en 2009 y le reconoció 30.000 euros."
+   ],
+   "keys": [
+    "Nueva terminal en 2032",
+    "Doble de pasarelas",
+    "Riesgo de pleito con Calatrava"
+   ],
+   "why": "Si viajas a Italia desde Loiu, las obras llegarán en los próximos años, pero el objetivo es acabar con las colas de embarque en temporada alta.",
+   "sources": [
+    {
+     "name": "BilbaoHiria",
+     "url": "https://bilbaohiria.com/bizkaia/ampliacion-aeropuerto-bilbao-calatrava-pleito-zubizuri"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-pp-gana-mayoria-absoluta-vox",
+   "section": "espana",
+   "weight": 3,
+   "title": "El PP gana el 29-N y suma con Vox una mayoría absoluta de 186 escaños",
+   "dek": "Feijóo será, salvo sorpresa, el próximo presidente: el PP logra 132 diputados (134 con UPN) y Vox sube a 52. El PSOE cae a 116 en unas elecciones con la participación más alta del siglo.",
+   "figure": {
+    "value": "186",
+    "label": "escaños PP, UPN y Vox"
+   },
+   "place": "Madrid",
+   "thread": {
+    "id": "elecciones-29n",
+    "label": "Elecciones 29-N"
+   },
+   "body": [
+    "El Partido Popular de Alberto Núñez Feijóo ganó las elecciones generales del domingo 29 de noviembre con el 32,54% de los votos y 132 escaños, cinco menos que en 2023, según el recuento provisional difundido por EFE con el 99,5% escrutado y sin el voto exterior. A esos diputados se suman los 2 de la coalición UPN-PP en Navarra. Vox se dispara hasta el 16% y 52 escaños, 19 más que hace tres años, e iguala su mejor marca, la de noviembre de 2019.",
+    "Juntos, PP, UPN-PP y Vox reúnen 186 diputados, diez por encima de los 176 que marcan la mayoría absoluta en un Congreso de 350. El PSOE de Pedro Sánchez se queda en el 28,87% y 116 escaños (cinco menos), pierde unos tres puntos y pasa a la oposición tras ocho años en La Moncloa. En el Senado el PP obtiene 128 de los 209 escaños en juego y, con los 23 de designación autonómica, llega a 151, 17 por encima de la mayoría absoluta, según EFE.",
+    "El resto del hemiciclo queda muy fragmentado: ERC sube a 11 escaños, Frente Amplio (la candidatura de Ada Colau que sustituye a Sumar) baja a 10 con un 4,9%, EH Bildu logra 7, Junts cae a 5, Adelante Andalucía entra con 4, y PNV, BNG y Compromís se quedan con 3 cada uno. Coalición Canaria obtiene 2. Podemos, con apenas un 0,3%, se queda sin diputados con sus siglas, y el PNV pierde por primera vez su grupo propio.",
+    "La participación rozó el 79,5% de los residentes en España, la más alta de este siglo y a unas décimas del récord de 1982, según EFE. Esa movilización benefició sobre todo a PP y Vox, según el análisis de Infobae, que también destaca que el CIS de José Félix Tezanos fue el sondeo que más se alejó del resultado real.",
+    "Los datos aún pueden moverse ligeramente: el voto de los españoles residentes en el extranjero (CERA) se cuenta desde el viernes 4 de diciembre en las juntas electorales, y las cifras definitivas llegarán con el escrutinio general. Diputados y senadores tomarán posesión el 23 de diciembre, cuando se constituyan las nuevas Cortes."
+   ],
+   "keys": [
+    "PP 132 + UPN-PP 2 + Vox 52 = 186 escaños",
+    "PSOE baja a 116 y pasa a la oposición",
+    "Participación cercana al 79,5%, máxima del siglo",
+    "Podemos se queda fuera del Congreso"
+   ],
+   "why": "Cambia el Gobierno que decidirá sobre vivienda, empleo público y oposiciones estatales en los próximos años.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/29/el-pp-de-feijoo-gana-las-elecciones-y-podra-formar-gobierno-con-vox-con-una-amplia-mayoria/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/29/las-claves-del-29n-de-la-mayoria-absoluta-al-record-de-participacion/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/30/las-elecciones-generales-de-espana-en-graficos-la-victoria-del-pp-el-crecimiento-de-vox-la-caida-del-psoe-y-la-izquerda-la-desaparicion-de-podemos/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/las-10-grandes-dudas-que-se-han-resuelto-en-la-noche-electoral-el-partido-mas-votado-las-sorpresas-las-decepciones-y-los-descalabros/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/el-pp-gana-las-elecciones-en-espana-y-suma-mayor%C3%ADa-absoluta-con-Vox/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-pp-vox-negociacion-investidura",
+   "section": "espana",
+   "weight": 2,
+   "title": "PP y Vox abren la negociación para investir a Feijóo con la vista puesta en el 23 de diciembre",
+   "dek": "Abascal aspira a entrar en el Gobierno y a que su programa figure en el pacto. Las Cortes se constituyen el 23 de diciembre y la investidura podría llegar entre finales de año y comienzos de 2027.",
+   "figure": {
+    "value": "23 dic",
+    "label": "se constituyen las Cortes"
+   },
+   "place": "Madrid",
+   "thread": {
+    "id": "elecciones-29n",
+    "label": "Elecciones 29-N"
+   },
+   "body": [
+    "Con la mayoría absoluta asegurada entre ambos, PP y Vox tienen ahora en sus manos la formación del nuevo Gobierno. Feijóo celebró en la sede de Génova haber «derribado el muro» de Sánchez y prometió gobernar para todos, mientras que Santiago Abascal resumió la noche con un «misión cumplida». Según Infobae, las conversaciones entre las dos formaciones para la investidura arrancan este lunes 30 de noviembre.",
+    "Vox llega a la mesa reforzado. Infobae apunta que Abascal pedirá una vicepresidencia y negociará el reparto de ministerios, aunque asegura que él no busca cargos, y que quiere ver su programa reflejado en el acuerdo. La llamada «prioridad nacional», eje de su campaña, ya fue innegociable en los pactos autonómicos con el PP en Extremadura, Castilla y León, Aragón y Andalucía. Feijóo no ha aclarado qué carteras estaría dispuesto a ceder.",
+    "El calendario está marcado por ley. El escrutinio general empieza el 4 de diciembre, la proclamación de electos llegará entre el 8 y el 16 de diciembre y el Congreso y el Senado se constituyen el 23 de diciembre a las 10.00, según El Independiente. Después, el rey abre la ronda de consultas. En la primera votación de investidura hacen falta 176 síes; si no, 48 horas después basta con más votos a favor que en contra.",
+    "Las lecturas de la prensa difieren. Para eldiario.es, España «gira a la derecha» y se cierra el ciclo político de Sánchez; su director, Ignacio Escolar, titula su columna recordando que ninguna mayoría es eterna. En el lado conservador, El Español abre con que los españoles «echan» a Sánchez, El Independiente celebra con un «esta vez sí» que Feijóo pueda ser investido tras quedarse a las puertas en 2023, y El Debate ya repasa qué leyes podrían derogar PP y Vox al llegar a La Moncloa.",
+    "El escenario más favorable situaría la investidura entre finales de diciembre y los primeros meses de 2027, según El Independiente. Si en dos meses desde la primera votación nadie obtiene la confianza del Congreso, habría que repetir elecciones, algo improbable con 186 escaños sumados."
+   ],
+   "keys": [
+    "Negociación PP-Vox desde este lunes",
+    "Vox aspira a una vicepresidencia",
+    "Escrutinio general desde el 4 de diciembre",
+    "Cortes constituidas el 23 de diciembre"
+   ],
+   "why": "De este pacto saldrán las prioridades del nuevo Gobierno en vivienda, empleo y función pública.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/pp-y-vox-suman-mayoria-absoluta-tras-un-participacion-historica-y-podran-formar-gobierno-mientras-pedro-sanchez-deja-en-el-aire-su-futuro/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/frente-amplio-pierde-mas-de-la-mitad-de-los-votantes-de-sumar-y-no-logra-superar-las-predicciones-del-cis-en-las-elecciones-generales-29-n/"
+    },
+    {
+     "name": "El Independiente",
+     "url": "https://www.elindependiente.com/espana/2026/11/29/calendario-29n-fechas-clave-investidura/"
+    },
+    {
+     "name": "El Independiente",
+     "url": "https://www.elindependiente.com/espana/2026/11/29/esta-vez-si-feijoo-gana-otra-vez-las-generales-y-suma-con-abascal-para-ser-investido-presidente/"
+    },
+    {
+     "name": "eldiario.es",
+     "url": "https://www.eldiario.es/politica/espana-gira-derecha-acaba-ciclo-politico-sanchez_129_13702987.html"
+    },
+    {
+     "name": "eldiario.es",
+     "url": "https://www.eldiario.es/escolar/mayoria-dura_132_13704235.html"
+    },
+    {
+     "name": "El Español",
+     "url": "https://www.elespanol.com/espana/politica/20261130/espanoles-echan-sanchez-pp-feijoo-gana-escanos-abascal-lleva-vox-diputados/1003744476962_0.html"
+    },
+    {
+     "name": "El Debate",
+     "url": "https://www.eldebate.com/espana/20261129/pp-vox-derogaran-primeras-medidas-llegar-moncloa_486482.html"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/feijoo-asegura-gobernara-todas-las-personas-se-vayan-tranquilos-la-cama/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-psoe-izquierda-derrota",
+   "section": "espana",
+   "weight": 2,
+   "title": "Sánchez encaja la derrota sin aclarar su futuro y la izquierda a su izquierda se desploma",
+   "dek": "El PSOE retrocede a 116 escaños; Frente Amplio se queda en 10 con un 4,9% y Podemos desaparece del Congreso. Irene Montero deja la política institucional.",
+   "figure": {
+    "value": "4,9%",
+    "label": "voto de Frente Amplio"
+   },
+   "place": "Madrid",
+   "thread": {
+    "id": "elecciones-29n",
+    "label": "Elecciones 29-N"
+   },
+   "body": [
+    "Pedro Sánchez reconoció la victoria del PP sin poner en duda el resultado y dijo que este final será también «un nuevo principio», pero no aclaró si dejará la dirección del PSOE. En la sede de Ferraz pidió esperanza a los suyos y aseguró que volverán a gobernar antes de lo que muchos creen. Los socialistas pierden cinco escaños y unos tres puntos respecto a 2023.",
+    "Según Infobae, en el partido se da por casi seguro que Sánchez acabará dejando el liderazgo, aunque la decisión no será inmediata: la idea sería mantenerse hasta las autonómicas y municipales del 23 de mayo de 2027 y convocar un congreso para elegir sucesor antes del verano. El PSOE resiste en algunos territorios: el PSC es el más votado en Cataluña y los socialistas ganan en Navarra, Álava y Bizkaia.",
+    "A su izquierda el golpe es mayor. Frente Amplio, la candidatura encabezada por Ada Colau que relevó a Sumar, se queda en el 4,9% y 10 escaños (13 contando a Compromís), frente a los 31 que logró Sumar en 2023. Infobae atribuye la caída al voto útil hacia el PSOE, al auge de fuerzas territoriales como BNG, ERC o Adelante Andalucía y a la confusión con la papeleta de Frente Obrero. Colau admitió que la izquierda no supo responder en positivo a la ola de cambio y pidió trabajar unidos desde ya.",
+    "Podemos firma su peor resultado: un 0,3% y ningún diputado con sus siglas, por detrás incluso de Se Acabó La Fiesta. Hace diez años tenía 71 escaños. Irene Montero no logró acta por Madrid y anunció que deja también su escaño en el Parlamento Europeo. El partido solo tendrá dos diputadas elegidas en otras listas: una con Compromís en Alicante y otra con ERC en Barcelona.",
+    "En Euskadi, el coordinador de Frente Amplio, Lander Martínez, aseguró que no bajarán los brazos y que harán oposición a un Gobierno de PP y Vox. Infobae prevé dimisiones y una reorganización en ese espacio político en las próximas semanas."
+   ],
+   "keys": [
+    "PSOE: 116 escaños (−5)",
+    "Frente Amplio: 10 escaños, 4,9%",
+    "Podemos sale del Congreso",
+    "Montero deja la política institucional"
+   ],
+   "why": "La izquierda entra en una etapa de reorganización que marcará la campaña municipal de mayo en Bilbao y Bizkaia.",
+   "sources": [
+    {
+     "name": "eldiario.es",
+     "url": "https://www.eldiario.es/politica/pedro-sanchez-pierde-ocho-anos-gobierno-queda-aire-liderazgo-psoe_1_13703562.html"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/pp-y-vox-suman-mayoria-absoluta-tras-un-participacion-historica-y-podran-formar-gobierno-mientras-pedro-sanchez-deja-en-el-aire-su-futuro/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/frente-amplio-pierde-mas-de-la-mitad-de-los-votantes-de-sumar-y-no-logra-superar-las-predicciones-del-cis-en-las-elecciones-generales-29-n/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/irene-montero-se-queda-sin-escano-y-podemos-firma-la-cronica-de-una-muerte-anunciada-no-tendra-sin-diputados-con-sus-siglas-en-el-congreso/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/sanchez-pide-esperanza-tras-la-derrota-volveremos-gobernar-antes-lo-creen/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/ada-colau-la-izquierda-no-ha-sabido-responder-en-positivo-ante-la-ola-pedia-un-cambio/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/irene-montero-deja-la-politica-su-escano-en-europa-tras-no-lograr-entrar-en-el-congreso/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/30/lander-martinez-frente-amplio-no-baja-los-brazos-hara-frente-un-gobierno-pp-vox/"
+    },
+    {
+     "name": "El Independiente",
+     "url": "https://www.elindependiente.com/espana/2026/11/29/elecciones-generales-29n-resultados-pedro-sanchez-fracasa-remontada-pierde-gobierno/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-hijas-zapatero-declaran",
+   "section": "espana",
+   "weight": 2,
+   "title": "Las hijas de Zapatero declaran hoy como investigadas en el caso Plus Ultra",
+   "dek": "Laura y Alba Rodríguez comparecen ante el juez Calama en la Audiencia Nacional, que sospecha que su empresa, What The Fav, sirvió para repartir dinero del entramado.",
+   "figure": {
+    "value": "3",
+    "label": "delitos que se les atribuyen"
+   },
+   "place": "Madrid",
+   "thread": {
+    "id": "tribunales-psoe",
+    "label": "Casos judiciales del PSOE"
+   },
+   "body": [
+    "Al día siguiente de las elecciones generales, la Audiencia Nacional vuelve a poner el foco judicial en el entorno del expresidente socialista José Luis Rodríguez Zapatero. Sus hijas, Laura y Alba Rodríguez, están citadas este lunes desde las 9.00 como investigadas por el magistrado José Luis Calama, que instruye el llamado caso Plus Ultra. La citación se les notificó en septiembre, mucho antes del 29-N.",
+    "Según la información publicada por El Debate, la Fiscalía Anticorrupción les atribuye organización criminal, tráfico de influencias y blanqueo de capitales. Las dos figuran como administradoras solidarias de What The Fav, una agencia de marketing digital que el juez considera una pieza \"instrumental\" en la redistribución de fondos, según la agenda de EFE.",
+    "La investigación apunta a que Análisis Relevante, la consultora de Julio Martínez, socio de Zapatero y también investigado, pagó a What The Fav 239.755 euros de los 423.779 que había recibido de otras sociedades bajo sospecha. Entre los clientes que aparecen en la causa están la aerolínea Plus Ultra, rescatada con dinero público durante la pandemia, e Inteligencia Prospectiva. La tesis del juez es que existía una estructura con Zapatero como principal beneficiario y contratos de asesoría presuntamente ficticios para ocultar el dinero.",
+    "Zapatero ya declaró como investigado y defendió que la empresa de sus hijas presta servicios reales y que ellas no actuaron como testaferros. En aquella declaración, de la que eldiario.es publicó los audios, aseguró que no intervino en el rescate de Plus Ultra. El juez rechazó que los abogados de Vox, Manos Limpias, Hazte Oír y Valores estuvieran presentes hoy; el PP encabeza la acusación popular unificada.",
+    "El caso seguirá abierto durante meses: Infobae recordaba este mes que la instrucción se prolongará previsiblemente hasta mayo de 2027. Lo que digan hoy Laura y Alba puede pesar en la decisión del juez sobre si las mantiene como investigadas o archiva su parte."
+   ],
+   "keys": [
+    "Audiencia Nacional",
+    "Juez Calama",
+    "What The Fav",
+    "Blanqueo de capitales"
+   ],
+   "why": "Si preparas Auxilio Judicial, este caso es un ejemplo de manual de cómo funciona una instrucción en la Audiencia Nacional: citación como investigado, acusación popular y secreto de sumario.",
+   "sources": [
+    {
+     "name": "El Debate",
+     "url": "https://www.eldebate.com/espana/20261130/hijas-zapatero-declaran-imputadas-ante-juez-investiga-red-trafico-influencias-liderada-padre_486610.html"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/29/temas-del-dia-de-efe-espana-del-lunes-30-de-noviembre/"
+    },
+    {
+     "name": "elDiario.es",
+     "url": "https://www.eldiario.es/politica/audios-declaracion-zapatero-juez-no-intervine-rescate-plus-ultra-incuestionable_1_13315287.html"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/13/el-entorno-de-zapatero-un-telefono-intervenido-en-miami-y-el-rastro-de-millones-de-euros-las-claves-que-mantendran-vivo-el-caso-plus-ultra-hasta-mayo-de-2027/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-record-detenidos-yihadismo",
+   "section": "espana",
+   "weight": 1,
+   "title": "España suma 115 detenidos por yihadismo este año, la cifra más alta desde 2004",
+   "dek": "Cada vez son más jóvenes y hay más menores; Interior prevé reforzar la alerta antiterrorista en Navidad.",
+   "figure": {
+    "value": "115",
+    "label": "detenidos por yihadismo en 2026"
+   },
+   "place": "España",
+   "body": [
+    "Policía Nacional y Guardia Civil han arrestado a 115 personas por terrorismo yihadista hasta el 19 de noviembre, según datos de Interior que publica The Objective. Es el registro más alto desde 2004, el año del 11-M, y si el ritmo se mantiene el año podría cerrar con un récord histórico.",
+    "La mayoría se dedica a captar, radicalizar y difundir propaganda del Dáesh, y los investigadores alertan de que los detenidos son cada vez más jóvenes, con bastantes menores. El 20 de noviembre la Guardia Civil detuvo a cuatro personas en San Sebastián, Vilanova i la Geltrú, Fuengirola y Melilla que, según EFE, usaban la inteligencia artificial para afinar sus mensajes de radicalización, en una operación con apoyo del CNI y el FBI.",
+    "España mantiene el nivel 4 de alerta sobre 5 desde junio de 2015, y para mediados de diciembre se espera un nivel 4 reforzado por la campaña navideña: más policía en estaciones y zonas con aglomeraciones, controles aleatorios de vehículos y vigilancia especial de infraestructuras críticas."
+   ],
+   "keys": [
+    "Nivel 4 de alerta",
+    "Más menores radicalizados",
+    "Uso de IA",
+    "Detención en Donostia"
+   ],
+   "why": "En diciembre verás más agentes en el metro, Abando y las zonas de compras: forma parte del refuerzo navideño de la alerta.",
+   "sources": [
+    {
+     "name": "The Objective",
+     "url": "https://theobjective.com/espana/2026-11-30/fuerzas-seguridad-115-yihadistas-mayor-cifra-2004/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/20/cuatro-detenidos-en-espana-por-yihadismo-que-usaban-la-ia-para-la-radicalizacion/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-fuerza-internacional-gaza",
+   "section": "mundo",
+   "weight": 2,
+   "title": "Israel da luz verde a la entrada de la fuerza internacional que debe desarmar a Hamás en Gaza",
+   "dek": "El gabinete de seguridad aprueba un despliegue piloto de 200 militares de la Fuerza Internacional de Estabilización, prevista en la tregua de hace un año.",
+   "figure": {
+    "value": "200",
+    "label": "militares en la fase piloto"
+   },
+   "place": "Jerusalén / Gaza",
+   "thread": {
+    "id": "gaza",
+    "label": "Guerra de Gaza"
+   },
+   "body": [
+    "El gabinete de seguridad israelí aprobó el domingo un proyecto piloto para que la Fuerza Internacional de Estabilización (ISF) entre por primera vez en la Franja de Gaza. Israel firmó además el acuerdo que fija el estatuto legal de esas tropas, un paso que el director de la Junta de Paz, Nikolai Mladenov, calificó de crítico hacia la desmilitarización del territorio. El despliegue inicial será de 200 militares, aunque no hay fecha concreta.",
+    "La fuerza estaba prevista en el alto el fuego pactado hace un año entre Israel y Hamás con mediación de Estados Unidos, y el Consejo de Seguridad de la ONU aprobó su mandato en noviembre de 2025. Su tarea sería garantizar la seguridad en una transición política, supervisar el desarme de Hamás y acompañar la retirada del Ejército israelí, que hoy controla cerca del 65 % de la Franja.",
+    "Marruecos, Indonesia, Kazajistán, Kosovo y Albania se comprometieron a aportar soldados, y Egipto y Jordania entrenarán a la policía palestina. En octubre se formó a 500 militares marroquíes. El plan presentado a la ONU calcula 2.450 millones de dólares para seis meses y una base en Rafah para 5.000 efectivos.",
+    "El acuerdo llega con la tregua estancada. Israel insiste en que no se retirará ni permitirá la reconstrucción hasta que Hamás entregue las armas, mientras el grupo palestino acepta el desarme solo a cambio de la retirada israelí. Los ataques continúan: el domingo murieron dos jóvenes de 16 y 24 años en bombardeos contra tiendas de campaña, según EFE.",
+    "Ahora queda por ver cuándo llegan los primeros soldados y si la fuerza consigue arrancar un desarme que ninguna de las dos partes ha querido ejecutar primero."
+   ],
+   "keys": [
+    "200 soldados en fase piloto",
+    "Base prevista en Rafah",
+    "Tregua estancada"
+   ],
+   "why": "Es el primer paso real del plan de paz en un año: de que funcione depende que empiece la reconstrucción de Gaza.",
+   "sources": [
+    {
+     "name": "Infobae (Europa Press)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/29/israel-aprueba-la-entrada-de-la-fuerza-de-estabilizacion-en-gaza-para-desarmar-a-hamas/"
+    },
+    {
+     "name": "Infobae (Europa Press)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/30/la-junta-de-paz-celebra-la-firma-del-acuerdo-de-israel-para-desplegar-la-fuerza-internacional-en-gaza/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/29/israel-mata-a-dos-jovenes-de-16-y-24-anos-en-sendos-ataques-a-tiendas-de-campana-en-gaza/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-minas-ormuz",
+   "section": "mundo",
+   "weight": 1,
+   "title": "Minas en Ormuz: EEUU destruye un dron naval iraní e Irán asegura que ya van tres petroleros alcanzados",
+   "dek": "La tensión en el estrecho por el que pasa buena parte del petróleo mundial sube un escalón y empuja el Brent hacia los 100 dólares.",
+   "figure": {
+    "value": "3",
+    "label": "petroleros alcanzados, según Irán"
+   },
+   "place": "Estrecho de Ormuz",
+   "thread": {
+    "id": "guerra-iran",
+    "label": "Guerra con Irán"
+   },
+   "body": [
+    "El Mando Central de Estados Unidos (CENTCOM) informó de que un avión estadounidense destruyó el domingo una embarcación no tripulada de la Guardia Revolucionaria iraní que, según Washington, iba a sembrar minas en el estrecho de Ormuz. EEUU sostiene que las rutas principales siguen limpias y que más de 4.000 mercantes han cruzado bajo su protección en los últimos meses.",
+    "Irán dio su versión: dos petroleros, uno de ellos con más de dos millones de barriles, chocaron con minas cerca de Khasab (Omán) y en el este del estrecho, y después anunció el incendio de un tercero junto a la isla omaní de Ghanam. Teherán culpa a los buques de usar una ruta \"ilegal\" trazada por EEUU; no se han dado datos de víctimas ni de daños, y estas cifras no están confirmadas de forma independiente.",
+    "La guerra empezó a finales de febrero con la ofensiva de EEUU e Israel contra Irán; un memorando de junio no logró frenar los combates y Washington mantiene un bloqueo naval. El riesgo en Ormuz es una de las razones por las que el Brent ronda de nuevo los 100 dólares, lo que alimenta la inflación y las subidas de tipos en Europa."
+   ],
+   "keys": [
+    "Dron naval destruido",
+    "Versión iraní sin confirmar",
+    "Brent cerca de 100 $"
+   ],
+   "why": "Lo que pasa en Ormuz acaba en el precio de la gasolina, la luz y, vía inflación, en el euríbor.",
+   "sources": [
+    {
+     "name": "Infobae (Europa Press)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/30/el-ejercito-de-eeuu-destruye-un-dron-naval-irani-que-intentaba-colocar-minas-en-el-estrecho-de-ormuz/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/america/mundo/2026/11/29/iran-dijo-que-dos-buques-cisterna-chocaron-con-minas-navales-en-el-estrecho-de-ormuz-al-atravesar-una-ruta-no-autorizada/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/mas-madera-para-el-euribor-sube-en-noviembre-al-331-y-eleva-en-1240-euros-anuales-el-coste-medio-de-las-hipotecas-tras-dispararse-un-49-en-un-ano/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-ataques-kiev-dnipro",
+   "section": "mundo",
+   "weight": 1,
+   "title": "Rusia castiga la red eléctrica de Kiev con el frío y Ucrania responde contra refinerías rusas",
+   "dek": "Dos muertos en un fin de semana de ataques cruzados con más de mil drones; Kiev tiene que suspender sus exportaciones de electricidad.",
+   "figure": {
+    "value": "1.017",
+    "label": "drones derribados, según Moscú"
+   },
+   "place": "Kiev / Dnipro",
+   "thread": {
+    "id": "ucrania",
+    "label": "Guerra de Ucrania"
+   },
+   "body": [
+    "Un bombardeo ruso sobre Kiev el domingo mató a una mujer y dejó cuatro heridos, entre ellos un niño de cinco años. El alcalde, Vitali Klitschko, avisó de daños en infraestructuras críticas y de posibles cortes de luz y agua justo cuando bajan las temperaturas. Ucrania tuvo que suspender sus exportaciones de electricidad y disparó las importaciones a su máximo diario desde junio.",
+    "En la noche siguiente, más de 40 ataques con drones alcanzaron la región de Dnipropetrovsk: en Dnipro murió una persona en un bloque de viviendas y un niño de seis años resultó herido. Jersón recibió siete bombas aéreas que dañaron centros médicos y edificios residenciales, según los gobernadores regionales.",
+    "Ucrania, por su parte, golpeó una estación de bombeo de petróleo en Samara y la refinería de Novoshájtinsk, en Rostov. Moscú afirma haber derribado 1.017 drones ucranianos en una sola noche, cifra no verificable. Mientras, Kiev ha rechazado la propuesta rusa de incluir la industria petrolera en la tregua marítima del mar Negro."
+   ],
+   "keys": [
+    "Cortes de luz en Kiev",
+    "Muerto en Dnipro",
+    "Ataques a refinerías rusas"
+   ],
+   "why": "La guerra entra en su quinto invierno y la energía vuelve a ser el arma principal de ambos bandos.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/america/mundo/2026/11/29/rusia-bombardeo-infraestructuras-criticas-en-kiev-y-genero-cortes-de-energia-al-menos-un-muerto-y-cuatro-heridos/"
+    },
+    {
+     "name": "Infobae (Europa Press)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/30/al-menos-un-muerto-y-cuatro-heridos-incluido-un-nino-en-una-oleada-de-ataques-rusos-contra-ucrania/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-albania-protestas",
+   "section": "mundo",
+   "weight": 1,
+   "title": "Albania encadena fines de semana de disturbios: 61 heridos y un diputado alcanzado por una bala de goma",
+   "dek": "La «Revolución de los Flamencos», nacida contra un resort de lujo del fondo de Jared Kushner, exige ya la dimisión de Edi Rama.",
+   "figure": {
+    "value": "61",
+    "label": "heridos el sábado en Tirana"
+   },
+   "place": "Tirana (Albania)",
+   "body": [
+    "Miles de personas volvieron a salir a la calle en Tirana el sábado, Día de la Independencia, para pedir la dimisión del primer ministro socialista Edi Rama. La policía, con más de 2.000 agentes desplegados, usó gas lacrimógeno y cañones de agua; parte de los manifestantes lanzó piedras y cócteles molotov. Sanidad contabilizó 61 heridos: 25 policías, 22 manifestantes, 6 periodistas y 6 transeúntes, entre otros.",
+    "Entre los heridos está el diputado opositor Kliti Hoti, del Partido Democrático, que recibió una bala de goma en la espalda y tuvo que ser operado. El ministro del Interior pidió suspender al agente e investigar un uso desproporcionado de la fuerza. El domingo hubo nuevos choques, con al menos diez heridos más.",
+    "Las protestas arrancaron en mayo en Zvërnec contra un complejo turístico de lujo ligado a Affinity Partners, el fondo de Jared Kushner, en una zona protegida donde paran los flamencos, y desde octubre las lideran estudiantes que piden matrículas más baratas. Rama, en el poder desde 2013, ofreció diálogo, pero los jóvenes respondieron exigiendo su marcha."
+   ],
+   "keys": [
+    "Protesta estudiantil",
+    "Proyecto de Kushner",
+    "Bala de goma a un diputado"
+   ],
+   "why": "Es una revuelta liderada por gente de tu edad, que empezó por un resort y ha acabado poniendo contra las cuerdas a un gobierno candidato a entrar en la UE.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/america/mundo/2026/11/29/tension-en-albania-un-diputado-opositor-fue-herido-por-la-policia-durante-las-protestas-contra-el-primer-ministro/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/28/miles-de-manifestantes-vuelven-a-tomar-las-calles-en-albania-en-el-dia-de-la-independencia/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-suiza-referendum-armas",
+   "section": "mundo",
+   "weight": 1,
+   "title": "Suiza aprueba en referéndum abrir la venta de armas a países occidentales pese a su neutralidad",
+   "dek": "El 54,3 % vota sí; en la misma jornada los suizos prohíben los petardos más ruidosos y rechazan subir el IVA para pagar pensiones.",
+   "figure": {
+    "value": "54,3 %",
+    "label": "sí a flexibilizar"
+   },
+   "place": "Berna (Suiza)",
+   "body": [
+    "Los suizos aprobaron el domingo, con un 54,3 % de votos a favor, relajar las reglas de exportación de armamento. La reforma permite vender armas a 36 países occidentales aunque estén en guerra y elimina el veto a que otros Estados reexporten material suizo. El Gobierno mantiene la potestad de bloquear ventas por interés nacional, y Ucrania seguirá sin poder recibir armas suizas, ni directa ni indirectamente.",
+    "La reforma la impulsaban el Gobierno, la mayoría del Parlamento y la industria, que se quejaba de perder clientes. Sus detractores, que reunieron 50.000 firmas para forzar la votación, temen que las armas acaben en zonas de guerra y que se erosione la tradición de neutralidad del país.",
+    "En la misma jornada, un 55,2 % rechazó subir el IVA para financiar una paga extra a los jubilados aprobada en 2024, lo que obliga al Gobierno a buscar unos 4.700 millones de euros. También se rechazó la tributación igual para parejas casadas o no y se aprobó, con un 59,8 %, prohibir los fuegos artificiales de mayor estruendo."
+   ],
+   "keys": [
+    "36 países",
+    "Ucrania sigue excluida",
+    "Adiós a los petardos ruidosos"
+   ],
+   "why": "Hasta la Suiza neutral se está rearmando: un síntoma más de cómo la guerra ha cambiado Europa.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/29/suiza-aprueba-en-referendum-flexibilizar-la-normativa-para-la-exportacion-de-armamento/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/america/mundo/2026/11/29/los-suizos-aprobaron-flexibilizar-las-exportaciones-de-armas-y-rechazaron-subir-impuestos-para-destinarlos-a-pensiones/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-italia-reacciona-voto-espana",
+   "section": "italia",
+   "weight": 2,
+   "title": "Meloni celebra la victoria de Feijóo y Abascal y Roma lee el 29-N en clave europea",
+   "dek": "La primera ministra italiana felicitó a los «amigos» del PP y Vox y se ofreció a colaborar; Salvini y Tajani también festejaron, mientras la izquierda italiana calló.",
+   "figure": {
+    "value": "186",
+    "label": "escaños PP, UPN y Vox"
+   },
+   "place": "Roma",
+   "body": [
+    "Las generales españolas del domingo se siguieron desde Roma casi como un asunto doméstico. Giorgia Meloni felicitó a Alberto Núñez Feijóo y a Santiago Abascal, a los que llamó amigos, por el resultado del centroderecha, calificó la alta participación como una buena señal de salud democrática para toda Europa y les deseó buen trabajo, dispuesta a colaborar «en interés de las dos naciones», según recogió ANSA.",
+    "El resto de la coalición de gobierno se repartió los afectos según su familia europea. Antonio Tajani (Forza Italia), vicepresidente y ministro de Exteriores, llamó por teléfono a Feijóo y habló de una gran victoria de los populares europeos. Matteo Salvini (Lega) celebró la derrota de Pedro Sánchez y presentó a Vox como aliado de su grupo en Estrasburgo, los Patriotas, alabando su línea sobre fronteras e inmigración. Según ANSA, la oposición de izquierdas italiana guardó silencio.",
+    "Los números que manejan los medios italianos: el PP logra 132 escaños (32,5 %), que con los 2 de UPN suman 134; Vox sube a 52 escaños (16 %, 19 más que hace tres años) y el PSOE se queda en 116. Juntos, PP, UPN y Vox alcanzan 186 diputados, por encima de la mayoría absoluta de 176, con una participación récord en torno al 78-79 %. Donald Trump calificó la derrota de Sánchez de «gran noticia».",
+    "El diario digital Open apunta a la otra derivada: un Gobierno del PP con Vox podría abrir una grieta en la Comisión Europea. La jefa de los socialistas en la Eurocámara, la española Iratxe García, sondea a sus socios para romper con el PPE de Manfred Weber si este sigue apoyándose en la extrema derecha, lo que dejaría tocada a Ursula von der Leyen. La delegación italiana es la más numerosa del grupo socialista, así que el Partido Democrático tendrá mucho que decir.",
+    "Lo que viene: las conversaciones para investir a Feijóo y, en Bruselas, varios plazos sensibles, como el fin del mandato de Roberta Metsola al frente del Parlamento a mediados de enero y la reelección de António Costa en primavera. Para Meloni, que ya gobierna con una alianza parecida, el resultado español refuerza su papel de puente entre conservadores y populares."
+   ],
+   "keys": [
+    "Meloni felicita a PP y Vox",
+    "Salvini: Vox, aliado en los Patriotas",
+    "Riesgo de crisis en la Comisión"
+   ],
+   "why": "Es el mismo 29-N que acaba de votar en Bilbao, visto desde el país de su pareja: así se entiende por qué en Italia se habla tanto de las elecciones españolas.",
+   "sources": [
+    {
+     "name": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html"
+    },
+    {
+     "name": "Open",
+     "url": "https://www.open.online/2026/11/30/spagna-elezioni-sanchez-europa/"
+    },
+    {
+     "name": "Il Post",
+     "url": "https://www.ilpost.it/2026/11/29/risultati-elezioni-spagna-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-italia-gana-davis",
+   "section": "italia",
+   "weight": 2,
+   "title": "Italia gana a la España de Alcaraz y suma su cuarta Copa Davis seguida",
+   "dek": "El dobles Musetti-Vavassori decidió la final de Bolonia (2-1) ante Alcaraz y Granollers; nadie encadenaba cuatro títulos desde los años setenta.",
+   "figure": {
+    "value": "4",
+    "label": "Davis seguidas"
+   },
+   "place": "Bolonia",
+   "body": [
+    "Italia ganó el domingo en el BolognaFiere Arena la final de la Copa Davis ante España por 2-1 y levanta el trofeo por cuarto año consecutivo (2023, 2024, 2025 y 2026) y por quinta vez en su historia. Ninguna selección encadenaba cuatro títulos desde los Estados Unidos de Arthur Ashe, que ganaron cinco seguidos entre 1968 y 1972 con otro formato.",
+    "Lorenzo Musetti abrió la serie remontando a Rafael Jódar (6-7, 6-2, 6-1) en más de tres horas. Carlos Alcaraz empató al ganar a Flavio Cobolli por 6-2 y 7-6, aunque el italiano llegó a salvar dos bolas de partido y a ir por delante en el desempate.",
+    "Todo se decidió en el dobles. El capitán Filippo Volandri repitió con Musetti, junto a Andrea Vavassori en lugar de Matteo Berrettini, y David Ferrer apostó por Alcaraz con Marcel Granollers. Los italianos ganaron 6-2 y 7-5 en 1 hora y 41 minutos: España tuvo una bola de set con 5-4 en la segunda manga, pero Italia la salvó y rompió en el 5-5.",
+    "Italia ganó sin Jannik Sinner, que no juega desde que conquistó Wimbledon el 12 de julio y fue operado de la rodilla el 24 de noviembre en Finlandia. Volandri, con cuatro Davis, entra en el grupo de capitanes más laureados. Para Alcaraz, que el 22 de noviembre había ganado por primera vez las ATP Finals de Turín, era su primera final de Davis; Ferrer deja la capitanía y España sigue sin el título desde 2019.",
+    "Musetti dedicó la victoria a los jóvenes tenistas y Sinner celebró en redes el triunfo de sus compañeros con un «increíble». El tenis italiano cierra así otro año como número uno del ranking de naciones."
+   ],
+   "keys": [
+    "Final 2-1 en Bolonia",
+    "Musetti, héroe doble",
+    "Cuarto título seguido sin Sinner"
+   ],
+   "why": "Fue un Italia-España: en casa de Haizea seguro que hubo pique, y esta vez ganó el lado de su pareja.",
+   "sources": [
+    {
+     "name": "Il Post",
+     "url": "https://www.ilpost.it/2026/11/29/italia-finale-coppa-davis-spagna-alcaraz-cobolli-musetti-berrettini/"
+    },
+    {
+     "name": "ANSA",
+     "url": "https://ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/29/la-finale-di-coppa-davis-il-doppio-e-decisivo.-musetti-e-vavassori-sfidano-granollers-e-alcaraz_7dd75615-d982-4935-8e0d-81d0135ef0b0.html"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/29/italia-gana-su-quinta-copa-davis-la-cuarta-consecutiva/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-sondeo-patrimoniale",
+   "section": "italia",
+   "weight": 1,
+   "title": "Más de la mitad de los italianos apoyaría un impuesto a las grandes fortunas",
+   "dek": "Un sondeo de Only Numbers sitúa el apoyo a la «patrimoniale» en el 51,8 %, con los votantes de Fratelli d'Italia divididos.",
+   "figure": {
+    "value": "51,8%",
+    "label": "a favor del impuesto"
+   },
+   "place": "Roma",
+   "body": [
+    "El 51,8 % de los italianos está a favor de un impuesto sobre el patrimonio, según una encuesta del instituto Only Numbers para RealPolitik presentada por la socióloga Alessandra Ghisleri y publicada este lunes por Open. El dato llega en pleno debate sobre los presupuestos de 2027, con un Gobierno que siempre ha rechazado esta figura.",
+    "Los electores de la oposición son mayoritariamente favorables, mientras que los más contrarios son los de la Lega y Forza Italia. Los votantes de Fratelli d'Italia, el partido de Meloni, están partidos: 47,6 % en contra y 40,6 % a favor. Un 12 % de los encuestados, concentrado entre los 30 y los 60 años, teme acabar pagándolo aunque no sea rico.",
+    "Entre quienes se oponen, el 35,5 % cree injusto gravar bienes que ya tributaron y el 23,8 % teme una fuga de capitales. Sobre el umbral, el 43,7 % lo fijaría en patrimonios de 5 a 10 millones de euros; según la asociación de banca privada Aipb, en esa franja hay unos 31.000 hogares en Italia."
+   ],
+   "keys": [
+    "Encuesta Only Numbers",
+    "FdI, dividido",
+    "Umbral preferido: 5-10 millones"
+   ],
+   "why": "El debate sobre gravar a los más ricos también está en España, y comparar cómo lo ven los italianos ayuda a entender la política del país de su pareja.",
+   "sources": [
+    {
+     "name": "Open",
+     "url": "https://www.open.online/2026/11/30/patrimoniale-sondaggi-italiani-favorevoli/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-pensiones-diciembre",
+   "section": "italia",
+   "weight": 1,
+   "title": "Las pensiones de diciembre se cobran desde el martes, con la paga extra incluida",
+   "dek": "Correos italiano abona el 1 de diciembre en cuenta y escalona el pago en efectivo por apellidos hasta el día 7; la Manovra 2027 trae cambios en la edad de jubilación.",
+   "figure": {
+    "value": "1 dic",
+    "label": "cobro de pensiones"
+   },
+   "place": "Italia",
+   "thread": {
+    "id": "manovra-2027",
+    "label": "Manovra 2027"
+   },
+   "body": [
+    "Los pensionistas italianos recibirán la mensualidad de diciembre el martes 1, primer día hábil del mes, en cuentas bancarias, BancoPosta y tarjetas Postepay. Quien cobra en efectivo en las oficinas de Poste Italiane (solo hasta 1.000 euros netos) tiene turnos por apellido: A-B el día 1, C-D el 2, E-K el 3, L-O el 4, P-R el 5 por la mañana y S-Z el 7. La paga extra (tredicesima) se abona de oficio.",
+    "Para 2027, los presupuestos que se tramitan en el Parlamento elevan la edad ordinaria de jubilación a 67 años y un mes desde el 1 de enero, y la anticipada exigirá 42 años y 11 meses cotizados a los hombres y 41 y 11 a las mujeres. Se crea un fondo de 850 millones anuales para salidas anticipadas, cuyos requisitos se fijarán más adelante.",
+    "La pensión mínima subirá de 619,80 a 631,43 euros al mes con la revalorización provisional del 3,2 %, porque el Gobierno no renueva el plus extraordinario del 1,3 %. Los mayores de 75 años con pensiones de hasta 28.000 euros recibirían además una ayuda única de 300 euros para gastos sanitarios, pendiente de la aprobación final de la ley."
+   ],
+   "keys": [
+    "Pago el 1 de diciembre",
+    "Jubilación a 67 años y 1 mes",
+    "Mínima: 631,43 €"
+   ],
+   "why": "Si los suegros o abuelos de su pareja cobran pensión en Italia, este es el calendario y lo que cambia con los presupuestos.",
+   "sources": [
+    {
+     "name": "Fanpage",
+     "url": "https://www.fanpage.it/economia/pensioni-quando-arrivano-i-pagamenti-di-dicembre-2026-il-calendario-di-poste-italiane-e-le-ultime-novita/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-pagos-tarjeta-efectivo",
+   "section": "italia",
+   "weight": 1,
+   "title": "Italia sigue siendo de efectivo, aunque cada vez menos",
+   "dek": "Por primera vez en la zona euro se paga más con tarjeta que con billetes en las tiendas, pero en Italia el efectivo todavía gana a la tarjeta.",
+   "figure": {
+    "value": "49%",
+    "label": "pagos en efectivo"
+   },
+   "place": "Italia",
+   "body": [
+    "El último estudio del Banco Central Europeo sobre hábitos de pago, recogido por Il Post el domingo, muestra que en 2026 la tarjeta ya supera al efectivo en número de pagos en comercios de la zona euro: 45 % frente a 44 %, más un 9 % con el móvil. En valor, el adelantamiento ya se había producido en 2022.",
+    "Italia va algo por detrás: el efectivo sigue usándose en el 49 % de los pagos en tienda y la tarjeta en el 43 %. Solo si se suma el móvil los pagos electrónicos llegan al 50 % y superan por poco a los billetes. Aun así, desde 2019 el peso del efectivo casi se ha reducido a la mitad y el de la tarjeta casi se ha triplicado.",
+    "De los 21 países del euro, en 10 el efectivo aún gana a la tarjeta, y en 5 si se cuenta el móvil; Italia está en el primer grupo pero ya no en el segundo. Otro cambio: el importe medio pagado con tarjeta ha bajado en diez años de 49 a 35 euros, señal de que ya se usa también para el café o el periódico."
+   ],
+   "keys": [
+    "Estudio del BCE",
+    "Tarjeta 43 %, efectivo 49 %",
+    "El móvil inclina la balanza"
+   ],
+   "why": "Si viaja a Italia, conviene llevar algo de efectivo: allí el billete todavía manda más que en España.",
+   "sources": [
+    {
+     "name": "Il Post",
+     "url": "https://www.ilpost.it/2026/11/29/pagamenti-elettronici-superato-contanti-2026-sondaggio-bce/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-baricco-guadalajara",
+   "section": "italia",
+   "weight": 1,
+   "title": "Baricco abre el gran salón literario de Guadalajara con Italia como invitada de honor",
+   "dek": "El escritor turinés recibió la Medalla Carlos Fuentes y rindió homenaje a Umberto Eco, diez años después de su muerte, en la mayor feria del libro en español.",
+   "figure": {
+    "value": "40ª",
+    "label": "edición de la FIL"
+   },
+   "place": "Guadalajara (México)",
+   "body": [
+    "Alessandro Baricco inauguró el Salón Literario Carlos Fuentes de la Feria Internacional del Libro de Guadalajara, cuya 40.ª edición tiene a Italia como país invitado de honor. En el auditorio Juan Rulfo recibió la Medalla Carlos Fuentes de manos de la viuda del escritor, Silvia Lemus, y conversó con la novelista Valeria Luiselli y el periodista Leonardo Curzio. Al público mexicano le dijo que los italianos quieren a sus escritores, pero no de una forma tan bonita.",
+    "Por la tarde, en el Pabellón Italia, Baricco homenajeó a Umberto Eco, fallecido hace diez años, al que describió como alguien para quien saber era un placer además de un deber. Se proyectó el documental de Davide Ferrario sobre su biblioteca privada, con más de 30.000 volúmenes y unos 1.500 libros raros y antiguos.",
+    "El tributo sigue el 3 de diciembre con «El nombre de la rosa» de Jean-Jacques Annaud y el 5 con Milo Manara, que presentará su adaptación en cómic de la novela en dos tomos. Este lunes Baricco vuelve al pabellón para hablar de la lectura colectiva de Dostoievski que en junio reunió a 30.000 personas en más de 300 lugares de Roma."
+   ],
+   "keys": [
+    "Italia, invitada de honor",
+    "Medalla Carlos Fuentes",
+    "Homenaje a Eco"
+   ],
+   "why": "Un plan cultural que une el español y el italiano: Baricco y Eco son buenas lecturas para compartir en pareja.",
+   "sources": [
+    {
+     "name": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/fil-guadalajara-baricco-apre-il-salone-carlos-fuentes-e-omaggia-eco_61ec7139-90a7-4a21-a2b8-1ac72db000bb.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-euribor-noviembre",
+   "section": "economia",
+   "weight": 2,
+   "title": "El euríbor cierra noviembre en el 3,31 %, su máximo del año, y encarece la hipoteca media unos 100 euros al mes",
+   "dek": "El índice ha subido un 49 % en un año y los analistas no creen que haya tocado techo: el BCE apunta a otra subida de tipos en diciembre.",
+   "figure": {
+    "value": "3,31 %",
+    "label": "euríbor de noviembre"
+   },
+   "place": "Madrid",
+   "body": [
+    "El euríbor a doce meses, la referencia de la mayoría de hipotecas variables en España, cierra noviembre en torno al 3,311 %, según el dato provisional que se confirma hoy. Supera el 3,239 % de octubre, marca el máximo del año y está más de un punto por encima de hace doce meses, un alza del 49 %.",
+    "Para quien revise su hipoteca ahora, el golpe es notable. Según los cálculos de Kelisto recogidos por Infobae, una hipoteca media con revisión anual pagará unos 103 euros más al mes, alrededor de 1.240 euros al año; EFE estima unos 90 euros mensuales. Por cada 100.000 euros pendientes, la cuota sube unos 58 euros. Con revisión semestral, el aumento ronda los 50 euros al mes.",
+    "Detrás está el Banco Central Europeo. Los mercados dan por hecho que en diciembre subirá los tipos un cuarto de punto, hasta dejar la facilidad de depósito en el 2,75 %, y no descartan llegar al 3 % en 2027. La inflación de la eurozona tocó el 4 % en octubre, empujada en parte por el petróleo: la tensión en Oriente Medio ha devuelto el Brent a la zona de los 100 dólares.",
+    "Las hipotecas nuevas tampoco escapan: el tipo fijo medio ha subido casi un 14 % en un año y las mixtas acumulan un 13 % más en 2026. Kelisto prevé que el euríbor acabe el año entre el 3,2 % y el 3,4 %, mientras HelpMyCash lo sitúa cerca del 3,5 % en diciembre.",
+    "La subida llega además con la luz cara: el mercado mayorista va camino de cerrar su noviembre más caro desde 2021, por encima de 160 euros por megavatio hora, según EFE."
+   ],
+   "keys": [
+    "+49 % en un año",
+    "+103 €/mes la hipoteca media",
+    "BCE sube en diciembre"
+   ],
+   "why": "Si algún día piensas comprar piso en Bilbao, el euríbor marca cuánto pagarás; y aunque alquiles, las subidas de tipos también acaban empujando los alquileres.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/mas-madera-para-el-euribor-sube-en-noviembre-al-331-y-eleva-en-1240-euros-anuales-el-coste-medio-de-las-hipotecas-tras-dispararse-un-49-en-un-ano/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/29/temas-del-dia-de-efe-espana-del-lunes-30-de-noviembre/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-nvidia-semana-washington",
+   "section": "economia",
+   "weight": 1,
+   "title": "Nvidia encara una semana clave en Washington: gran conferencia y Jensen Huang ante el Congreso",
+   "dek": "La compañía celebra su GTC en la capital mientras su jefe responde por el presunto desvío de chips de IA a China.",
+   "figure": {
+    "value": "150,49 $",
+    "label": "cierre del viernes"
+   },
+   "place": "Washington (EEUU)",
+   "thread": {
+    "id": "nvidia-huang",
+    "label": "Nvidia y Jensen Huang"
+   },
+   "body": [
+    "Nvidia celebra desde hoy y hasta el 3 de diciembre su conferencia GTC, por primera vez en Washington. Pero la atención está en Jensen Huang: el martes comparece a puerta cerrada ante el Comité de Asuntos Exteriores de la Cámara de Representantes y el jueves ante el Comité Bancario del Senado, que vigila los controles a la exportación de tecnología. Por eso la conferencia principal del martes la dará el vicepresidente Ian Buck.",
+    "Los congresistas investigan un posible desvío de chips de IA a China. Huang dimitió el 12 de noviembre tras conocerse al menos tres relaciones extramatrimoniales, una de ellas con una exdirectiva de la singapurense Megaspeed a la que la inteligencia estadounidense vincula con Pekín. El consejo lo restituyó por unanimidad el 23 de noviembre, con el respaldo de Trump y las críticas de los demócratas Schumer y Jeffries.",
+    "La acción vivió una montaña rusa: cayó hasta 125,53 dólares el 20 de noviembre, casi la mitad de su máximo de octubre, rebotó más de un 30 % tras el regreso de Huang y cerró el viernes en 150,49 dólares. Como Nvidia pesa mucho en los índices, lo que pase esta semana se notará también en los fondos indexados que siguen al S&P 500 o al Nasdaq."
+   ],
+   "keys": [
+    "GTC en Washington",
+    "Huang ante el Congreso",
+    "Chips y China"
+   ],
+   "why": "Si tienes o piensas tener un fondo indexado, Nvidia es una de sus mayores piezas: sus sustos se notan en tu cartera.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/29/nvidia-celebra-esta-semana-su-gran-conferencia-mientras-huang-comparece-ante-el-congreso/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-cyber-monday-estafas",
+   "section": "sociedad",
+   "weight": 1,
+   "title": "Cyber Monday: tiendas fantasma hechas con IA y falsas PS5, las trampas que más circulan hoy",
+   "dek": "Los expertos no ven fraudes nuevos, sino los de siempre a más velocidad; el 017 de Incibe atiende gratis a las víctimas.",
+   "figure": {
+    "value": "45.445",
+    "label": "fraudes online en 2025"
+   },
+   "place": "España",
+   "body": [
+    "El último día de la gran campaña de compras dispara también los intentos de estafa. Miguel López, director para el sur de Europa de Barracuda Networks, explica a Infobae que no hay ataques inéditos, sino que los habituales se aceleran. Incibe registró 45.445 incidentes de fraude online en España en 2025, un 19 % más que el año anterior, y más de la mitad fueron phishing.",
+    "Entre los engaños más repetidos están los correos falsos de paquetería, tiendas creadas en minutos con IA que desaparecen tras la campaña, ofertas de PlayStation 5 que nunca llegan aprovechando la escasez tras el estreno de GTA VI, vídeos falsos de famosos y hasta entrevistas de trabajo inventadas para robar datos. Se han detectado más de 4.000 dominios nuevos ligados a estas fechas, y uno de cada cinco es sospechoso.",
+    "Los consejos: desconfiar de las prisas, mirar reseñas y seguidores de la cuenta que anuncia la oferta, pagar con tarjeta virtual y no fiarse del candado del navegador. Si ya has picado, llama al 017, bloquea la tarjeta con el banco, cambia contraseñas y denuncia aunque no hayas perdido dinero."
+   ],
+   "keys": [
+    "Phishing de paquetería",
+    "Tiendas falsas con IA",
+    "Teléfono 017"
+   ],
+   "why": "Si hoy compras algo online, revisa la web dos veces y paga con tarjeta virtual: es lo que más te protege.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/30/miguel-lopez-experto-en-ciberseguridad-sobre-el-cyber-monday-no-es-que-haya-ataques-novedosos-lo-que-sucede-es-que-se-aceleran-los-que-ya-existen/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-euro-7-coches",
+   "section": "sociedad",
+   "weight": 1,
+   "title": "La norma Euro 7 ya se aplica: los coches nuevos tendrán que medir frenos y garantizar su batería",
+   "dek": "Desde este fin de semana ningún modelo nuevo se homologa sin cumplirla; los coches que ya circulan no tienen que cambiar nada.",
+   "figure": {
+    "value": "2.000 €",
+    "label": "sobrecoste según fabricantes"
+   },
+   "place": "Unión Europea",
+   "body": [
+    "Desde el 29 de noviembre ningún modelo nuevo de turismo o furgoneta puede homologarse en la UE si no cumple la norma Euro 7. A partir del 29 de noviembre de 2027 tendrán que cumplirla todos los coches nuevos que se vendan; camiones y autobuses llegarán en 2028 y 2029. La norma no es retroactiva, así que los vehículos que ya circulan no se ven afectados.",
+    "Los límites de gases de escape apenas cambian respecto a Euro 6, pero por primera vez se controlan las partículas que sueltan los frenos (3 mg/km para eléctricos puros, 7 mg/km para la mayoría de coches de combustión e híbridos) y, desde 2028, el desgaste de neumáticos. Las baterías deberán conservar al menos el 80 % de su capacidad durante cinco años o 100.000 km, y cada coche tendrá un pasaporte ambiental digital.",
+    "La Comisión Europea calcula que encarecerá cada coche entre 90 y 150 euros, pero la patronal ACEA eleva la cifra a unos 2.000 euros, y en España el sector avisa de que lo notarán más los utilitarios baratos. Ecologistas como Transport & Environment critican que se rebajó la propuesta original tras la presión de fabricantes y de países como Francia e Italia."
+   ],
+   "keys": [
+    "No afecta a coches usados",
+    "Control de frenos",
+    "Garantía de batería"
+   ],
+   "why": "Si piensas sacarte el carné y comprar coche, los nuevos serán algo más caros pero con la batería garantizada; tu coche de segunda mano no tiene que cambiar.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/la-norma-euro-7-entra-en-vigor-este-29-de-noviembre-que-cambia-en-los-coches-y-furgonetas-nuevos-y-como-afecta-a-los-que-ya-circulan/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-bertsolaris-semifinal-miribilla",
+   "section": "cultura",
+   "weight": 2,
+   "title": "El Campeonato de Bertsolaris llega a Bilbao el sábado con la última semifinal",
+   "dek": "Nerea Ibarzabal ganó la semifinal de Gasteiz con 760,5 puntos. El 5 de diciembre, Miribilla decide quién completa la lista de la final de Iruñea.",
+   "figure": {
+    "value": "5 dic",
+    "label": "semifinal en Miribilla"
+   },
+   "place": "Bilbao",
+   "body": [
+    "La segunda ronda de semifinales del Campeonato de Bertsolaris de Euskal Herria termina este sábado, 5 de diciembre, en el polideportivo de Miribilla. Subirán al escenario Alaia Martin, Amets Arzallus, Miren Artetxe, Nerea Elustondo, Oihana Iguaran y Xabat Illarregi.",
+    "El pasado sábado, en el polideportivo Mendizorrotza de Gasteiz, más de 2.000 personas vieron ganar a Nerea Ibarzabal con 760,5 puntos. Le siguieron Sustrai Colina (735), Beñat Gaztelumendi (734), Ane Labaka (714,5), Aitor Bizkarra (714) y Maddi Ane Txoperena (702,5). Una semana antes, en Donostia, el vencedor fue Aitor Mendiluze.",
+    "En esta fase compiten 18 bertsolaris y solo siete pasan a la final, sumando los puntos de sus dos semifinales. A ellos se une Maialen Lujanbio, campeona en 2022, que tiene la plaza asegurada.",
+    "La gran final será el 20 de diciembre en el Navarra Arena de Iruñea. El campeonato se celebra cada cuatro años y es uno de los acontecimientos culturales más multitudinarios en euskera."
+   ],
+   "keys": [
+    "Semifinal en Miribilla el 5 dic",
+    "Ibarzabal ganó en Gasteiz",
+    "Siete plazas para la final",
+    "Final el 20 dic en Iruñea"
+   ],
+   "why": "Si nunca has ido a un saio de bertsos, Miribilla está a un paso del Casco Viejo y es una buena ocasión para estrenarte.",
+   "sources": [
+    {
+     "name": "Naiz",
+     "url": "https://www.naiz.eus/info/noticia/20261128/nerea-ibarzabalek-hegan-egin-du-gasteizko-saioan"
+    },
+    {
+     "name": "Naiz",
+     "url": "https://www.naiz.eus/info/noticia/20261119/txapelketak-koska-bat-gora-egingo-du-donostian-gasteizen-eta-bilbon"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-durangoko-azoka-2026",
+   "section": "cultura",
+   "weight": 1,
+   "title": "La Azoka de Durango crece a cinco días y 311 actos",
+   "dek": "La feria del libro y el disco vasco abre el viernes 4 en Landako Gunea con 1.098 novedades y conciertos cada noche.",
+   "figure": {
+    "value": "1.098",
+    "label": "novedades editoriales y musicales"
+   },
+   "place": "Durango",
+   "body": [
+    "La Durangoko Azoka se celebrará del viernes 4 al martes 8 de diciembre en Landako Gunea, un día más que el año pasado. Habrá 311 actos, 38 más que en 2025, aunque al repartirse en cinco jornadas salen a unos 62 por día.",
+    "La feria presentará 1.098 novedades: 681 libros, 177 trabajos musicales, 57 revistas y 156 publicaciones de otros formatos.",
+    "Las noches tendrán conciertos: Txopet y Beire el viernes, Mikosis y TOC el sábado, Peiremans el domingo y Verde Prato, Silitia y Malakias el lunes 7."
+   ],
+   "keys": [
+    "Del 4 al 8 de diciembre",
+    "311 actos",
+    "Conciertos nocturnos"
+   ],
+   "why": "Es el plan del puente: en tren de Euskotren desde Bilbao llegas a Durango en menos de una hora.",
+   "sources": [
+    {
+     "name": "BilbaoHiria",
+     "url": "https://bilbaohiria.com/bizkaia/durangoko-azoka-2026-fechas-programa-conciertos/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-niko-vazquez-ia-bilbao",
+   "section": "cultura",
+   "weight": 1,
+   "title": "Niko Vázquez, de MCD, resucita con IA el Bilbao gris de los 80",
+   "dek": "El fundador del grupo punk publica cada día un vídeo generado con inteligencia artificial sobre la ciudad industrial y ya suma más de 6,5 millones de visualizaciones.",
+   "figure": {
+    "value": "6,5 M",
+    "label": "visualizaciones en redes"
+   },
+   "place": "Bilbao",
+   "body": [
+    "Niko Vázquez, fundador de M.C.D. y figura del punk vasco de los 80, se ha convertido en un fenómeno en redes con vídeos hechos con inteligencia artificial que recrean el Bilbao gris de 1975 a 1985: fábricas en la ría, bares y discotecas que ya no existen. Entre Instagram y Facebook supera los 6,5 millones de visualizaciones.",
+    "El proyecto empezó hace tres años con imágenes fijas creadas con herramientas como Midjourney, que dieron lugar en 2023 al libro «Make Bilbao GrAI Again». Ahora las anima imitando el grano y la luz del cine de aquellas décadas; cada pieza de unos 30 segundos le lleva tres o cuatro horas.",
+    "Algunas son tan realistas que se han tomado por fotos auténticas, como una en la que unos gabarreros remolcan el Titanic bajo el Puente Colgante. También parodia tópicos vascos, como una excursión al Pagasarri que acaba en el Himalaya. Vázquez, que también tocó en Cancer Moon, diseñó portadas para Eskorbuto o La Polla Records."
+   ],
+   "keys": [
+    "Un vídeo al día",
+    "Más de 6,5 millones de visitas",
+    "Bilbao de 1975 a 1985"
+   ],
+   "why": "Es una forma divertida de ver cómo era tu barrio cuando tus padres tenían tu edad, pero recuerda que son imágenes inventadas, no fotos reales.",
+   "sources": [
+    {
+     "name": "BilbaoHiria",
+     "url": "https://bilbaohiria.com/bilbao/niko-vazquez-mcd-videos-ia-bilbao-anos-80/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-cerebro-predice-amistades",
+   "section": "ciencia",
+   "weight": 1,
+   "title": "Tu cerebro intuye qué amistades nacerán (y cuáles se romperán) con seis meses de antelación",
+   "dek": "Un estudio con universitarios de Brown concluye que nuestros «errores» al imaginar quién es amigo de quién anticipan cómo cambiará el grupo.",
+   "figure": {
+    "value": "6 meses",
+    "label": "de antelación"
+   },
+   "place": "Providence (EEUU)",
+   "body": [
+    "Investigadores de la Universidad Brown siguieron durante un curso a unos 200 estudiantes de primer año, a los que preguntaron seis veces, de octubre a mayo, quiénes eran sus amigos y qué amistades creían que existían entre los demás. Una amistad solo contaba si ambos la declaraban por separado. El trabajo, dirigido por Oriel FeldmanHall con Alice Xia como autora principal, se publica en Science Advances.",
+    "El hallazgo sorprende: cuando alguien creía por error que dos compañeros eran amigos, era más probable que esa amistad surgiera después; y cuando pasaba por alto una amistad real, esta tendía a enfriarse. De media, esos fallos predecían los cambios unas tres veces mejor que el azar, y el 25 % más fino llegaba a ser unas 15 veces más preciso.",
+    "Los autores creen que el cerebro no solo retrata el grupo tal como es, sino como espera que sea. El estudio tiene límites: es una sola promoción en un solo curso y muestra una asociación, no un mecanismo demostrado."
+   ],
+   "keys": [
+    "Universidad Brown",
+    "Science Advances",
+    "200 estudiantes"
+   ],
+   "why": "Esa corazonada de que dos personas de tu cuadrilla acabarán juntas igual no es cotilleo, sino tu cerebro haciendo predicciones.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/salud/ciencia/2026/11/27/el-cerebro-puede-predecir-nuevas-amistades-hasta-seis-meses-antes-segun-un-estudio/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-athletic-numancia-real-madrid",
+   "section": "deportes",
+   "weight": 2,
+   "title": "El Athletic visita Soria en Copa antes de recibir a un Madrid tocado",
+   "dek": "Los de Terzic juegan mañana a las 21:00 ante el Numancia a partido único y el domingo a las 16:15 reciben en San Mamés a un Real Madrid que acaba de perder con el Alavés.",
+   "figure": {
+    "value": "6 dic",
+    "label": "Athletic-Madrid en San Mamés"
+   },
+   "place": "Bilbao",
+   "thread": {
+    "id": "athletic",
+    "label": "Athletic Club"
+   },
+   "body": [
+    "El Athletic vuelve hoy a Lezama con dos citas en seis días. Mañana, martes 1 de diciembre, a las 21:00, se juega el pase en la segunda eliminatoria de la Copa del Rey en Los Pajaritos de Soria ante el Numancia, a partido único. Edin Terzic da hoy rueda de prensa a las 13:30, tras el entrenamiento de las 10:30.",
+    "La gran duda es la defensa. Yuri Berchiche, de 36 años, pidió el cambio en Málaga por molestias musculares y Yeray Álvarez no llegó del todo recuperado, según el propio Terzic. Siguen lesionados Dani Vivian, que apunta a volver para el Madrid, Maroan Sannadi, Gorka Guruzeta y Unai Egiluz.",
+    "Íñigo Ruiz de Galarreta vio en Málaga lo que las estadísticas cuentan como su quinta amarilla, pero una de ellas fue anulada por Competición, así que podrá jugar ante el Real Madrid. Eso sí, la próxima tarjeta en Liga le costará un partido.",
+    "El Real Madrid de José Mourinho llega a San Mamés, el domingo 6 de diciembre a las 16:15 (jornada 15), después de perder 1-2 en el Bernabéu contra el Alavés. Esa derrota cortó una racha de diez victorias seguidas y Jude Bellingham terminó expulsado por doble amarilla.",
+    "En la defensa rojiblanca, Aymeric Laporte mantiene su peso pese al error que dio vida al Málaga: ha sido titular en 11 de los 12 partidos de Liga que ha disputado."
+   ],
+   "keys": [
+    "Copa: Numancia-Athletic, mar 21:00",
+    "Athletic-Madrid, dom 16:15",
+    "Dudas de Yuri y Yeray",
+    "Galarreta, disponible"
+   ],
+   "why": "Si quieres ver el partido del Madrid con ambiente, el domingo a las 16:15 los bares del Casco Viejo se llenan pronto: reserva o llega con tiempo.",
+   "sources": [
+    {
+     "name": "BilbaoHiria",
+     "url": "https://bilbaohiria.com/deportes/yuri-berchiche-lesion-yeray-numancia-athletic-copa/"
+    },
+    {
+     "name": "BilbaoHiria",
+     "url": "https://bilbaohiria.com/deportes/galarreta-tarjeta-alaves-real-madrid-sancion/"
+    },
+    {
+     "name": "BilbaoHiria",
+     "url": "https://bilbaohiria.com/deportes/laporte-athletic-error-malaga-real-madrid/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/15/el-real-madrid-visitara-san-mames-el-domingo-6-de-diciembre-a-las-1615/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/28/1-2-el-alaves-corta-la-racha-de-victorias-seguidas-de-un-madrid-que-acaba-con-10/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-alaves-bernabeu-real-sociedad-sevilla",
+   "section": "deportes",
+   "weight": 1,
+   "title": "El Alavés asalta el Bernabéu y la Real cae 2-4 ante el Sevilla",
+   "dek": "Fin de semana de contrastes para los vascos: el equipo de Quique Sánchez Flores gana 1-2 al Madrid, mientras el Sevilla golea en Anoeta.",
+   "figure": {
+    "value": "1-2",
+    "label": "Alavés en el Bernabéu"
+   },
+   "place": "Madrid y Donostia",
+   "body": [
+    "El Alavés firmó el sábado una de las sorpresas de la temporada al ganar 1-2 en el Santiago Bernabéu. Toni Martínez adelantó a los vitorianos en el minuto 22 y Ángel Pérez amplió en el 60; Mbappé recortó en el 69, pero el Madrid no logró empatar y acabó con diez por la expulsión de Bellingham.",
+    "El triunfo, el tercero seguido del Alavés entre Liga y Copa, corta la racha de diez victorias consecutivas del equipo de José Mourinho, que dominó la posesión pero no supo transformarla.",
+    "En Anoeta, la Real Sociedad de Pellegrino Matarazzo perdió 2-4 contra el Sevilla de Luis García Plaza, que se consolida en puestos europeos. Félix Correia y Rubén Vargas pusieron el 0-2; Luka Sučić y Dani Díaz acercaron a los txuri-urdin, pero Fofana e Isaac Romero, este en la última jugada, sentenciaron. Matarazzo calificó de «inaceptable» encajar tantos goles. La Real visita el sábado al Villarreal (18:30)."
+   ],
+   "keys": [
+    "Alavés gana 1-2 en Madrid",
+    "Fin a 10 victorias del Madrid",
+    "Real Sociedad 2-4 Sevilla",
+    "Real-Villarreal, sáb 18:30"
+   ],
+   "why": "El tropiezo del Madrid llega justo antes de su visita a San Mamés, así que el domingo promete ser más abierto.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/28/1-2-el-alaves-corta-la-racha-de-victorias-seguidas-de-un-madrid-que-acaba-con-10/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/29/2-4-el-sevilla-asalta-anoeta-y-se-afianza-en-puestos-europeos/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-santurtzi-bilbao-javi-guerra",
+   "section": "deportes",
+   "weight": 1,
+   "title": "Javi Guerra gana la Santurtzi-Bilbao a los 43 años",
+   "dek": "El veterano maratoniano suma la carrera más popular de la Margen Izquierda tres semanas después de ganar la Behobia. En mujeres venció la keniana Brenda Jepchumba.",
+   "figure": {
+    "value": "43",
+    "label": "años del ganador"
+   },
+   "place": "Santurtzi-Bilbao",
+   "body": [
+    "Javi Guerra se impuso ayer en la 38.ª edición de la Santurtzi-Bilbao, tres semanas después de llevarse la Behobia-San Sebastián. A sus 43 años, el atleta encadena así las dos grandes clásicas populares del otoño vasco. En categoría femenina ganó la keniana Brenda Jepchumba.",
+    "La prueba, de 15 kilómetros homologados, salió a las 11:00 del polideportivo Mikel Trueba de Santurtzi, cruzó Portugalete, Sestao y Barakaldo y terminó frente al Guggenheim. La organización esperaba unos 4.000 corredores, frente a casi 3.000 en 2025.",
+    "La carrera se celebra el último domingo de noviembre desde 1989, salvo el año de la pandemia. El año pasado ganaron Abderrahmane Aferdi (42:41) e Irene Pelayo."
+   ],
+   "keys": [
+    "Guerra, doblete Behobia-Santurtzi",
+    "Jepchumba gana en mujeres",
+    "15 km hasta el Guggenheim"
+   ],
+   "why": "Si te pica el gusanillo, la Herri Krosa y la Santurtzi-Bilbao son las carreras populares más accesibles de Bizkaia; apunta la de 2027.",
+   "sources": [
+    {
+     "name": "BilbaoHiria",
+     "url": "https://bilbaohiria.com/deportes/santurce-bilbao-2026-javi-guerra-brenda-jepchumba"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-f1-gp-catar-antonelli",
+   "section": "deportes",
+   "weight": 1,
+   "title": "Antonelli gana en Catar tras la mala suerte de Russell; Alonso abandona",
+   "dek": "El italiano de Mercedes, ya campeón del mundo, logra su décima victoria. Russell perdió la cabeza por un trozo de poliestireno y Alonso se retiró en la vuelta 37.",
+   "figure": {
+    "value": "10",
+    "label": "victorias de Antonelli"
+   },
+   "place": "Lusail (Catar)",
+   "body": [
+    "Kimi Antonelli (Mercedes) ganó ayer el Gran Premio de Catar, penúltima cita del Mundial, y sumó su décima victoria del año. Su compañero George Russell, que salía desde la pole, fue segundo a 31,4 segundos, y Oscar Piastri (McLaren) completó el podio por delante de Max Verstappen.",
+    "La carrera se le torció a Russell en la segunda vuelta, cuando enganchó en la curva 2 un trozo de poliestireno de un cartel publicitario. El daño aerodinámico le obligó a parar en la vuelta 35 para quitarlo, sin conseguirlo del todo, y perdió más de diez segundos que aprovechó Antonelli.",
+    "Para los españoles fue un día para olvidar: Fernando Alonso abandonó en la vuelta 37, su noveno abandono del año según EFE, y Carlos Sainz terminó 15.º con el Williams. Norris fue quinto tras salir con penalización; Leclerc y Hamilton, sexto y séptimo."
+   ],
+   "keys": [
+    "Antonelli, 10.ª victoria",
+    "Russell, 2.º tras el incidente",
+    "Alonso abandona, Sainz 15.º"
+   ],
+   "why": "Si tu pareja sigue la F1, hoy tiene tema: un italiano de Mercedes ya campeón del mundo y con diez victorias este año.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/29/antonelli-aprovecha-la-mala-fortuna-de-russell-y-logra-en-catar-su-decima-victoria/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/29/antonelli-aprovecha-el-gafe-de-russell-y-alonso-firma-en-catar-su-noveno-abandono/"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  {
+   "section": "bilbao",
+   "tag": "Vivienda",
+   "comarca": "bi",
+   "text": "El convenio para derribar 80 viviendas en 27 portales del Peñaskal está en exposición pública hasta finales de diciembre; los vecinos tendrán preferencia para 84 pisos sociales en Iturrigorri.",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bilbao/penascal-bilbao-derribo-fase-1-realojo-iturrigorri"
+   },
+   "id": "2026-11-30-b01"
+  },
+  {
+   "section": "bilbao",
+   "tag": "Tribunales",
+   "comarca": "bi",
+   "text": "El Juzgado de Instrucción 1 de Bilbao reabre la denuncia de torturas de Beatriz Etxebarria tras su detención por la Guardia Civil en 2011, un caso por el que Estrasburgo condenó a España en 2014.",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bilbao/beatriz-etxebarria-denuncia-torturas-guardia-civil-reabierta-bilbao/"
+   },
+   "id": "2026-11-30-b02"
+  },
+  {
+   "id": "2026-11-30-b03",
+   "section": "euskadi",
+   "tag": "EH Bildu",
+   "text": "Arnaldo Otegi analiza hoy a las 17.30 en Donostia los resultados de EH Bildu, que fue la fuerza más votada en la CAV y suma 7 diputados en el Congreso.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/11/29/temas-del-dia-de-efe-espana-del-lunes-30-de-noviembre/"
+   }
+  },
+  {
+   "section": "euskadi",
+   "tag": "Tribunales",
+   "comarca": "mi",
+   "text": "La Audiencia de Bizkaia revocó la absolución de un juzgado de Barakaldo y obliga a Alvise Pérez a pagar 20.000 euros a un vecino al que acusó sin pruebas de llevar explosivos en su coche.",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bizkaia/alvise-perez-condena-audiencia-bizkaia-20000-euros-barakaldo"
+   },
+   "id": "2026-11-30-b04"
+  },
+  {
+   "section": "euskadi",
+   "tag": "Navidad",
+   "comarca": "md",
+   "text": "La noria de 24 metros vuelve al muelle Evaristo Churruca de Las Arenas hasta el 6 de enero; el viaje cuesta 5 euros. Getxo enciende sus luces el jueves 3.",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bizkaia/noria-getxo-navidad-2026-precio-las-arenas/"
+   },
+   "id": "2026-11-30-b05"
+  },
+  {
+   "section": "euskadi",
+   "tag": "Metro",
+   "comarca": "md",
+   "text": "Getxo abre un paso peatonal accesible desde la calle Cristóbal Colón al metro de Neguri; su parte de la obra acaba a mediados de enero, pero la apertura depende de Euskotren.",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bizkaia/getxo-acceso-peatonal-metro-neguri-cristobal-colon"
+   },
+   "id": "2026-11-30-b06"
+  },
+  {
+   "section": "euskadi",
+   "tag": "Impuestos",
+   "comarca": "ar",
+   "text": "Galdakao cobrará desde el 1 de enero una tasa turística de 1,75 a 6,50 euros por noche, con un máximo de seis noches; los menores de 18 años quedan exentos.",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bizkaia/tasa-turistica-galdakao-tarifas-exenciones-2027"
+   },
+   "id": "2026-11-30-b07"
+  },
+  {
+   "section": "euskadi",
+   "tag": "Vivienda",
+   "comarca": "ar",
+   "text": "Basauri cambia el destino de 36 pisos en San Fausto: 18 de VPO tasada pasan a alquiler social y otros 18 libres, a protección oficial. En el municipio buscaban casa unas 2.000 personas en 2024.",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bizkaia/basauri-peru-san-fausto-bidebieta-pozokoetxe-vivienda-protegida"
+   },
+   "id": "2026-11-30-b08"
+  },
+  {
+   "section": "euskadi",
+   "tag": "Urbanismo",
+   "comarca": "uk",
+   "text": "Plentzia abre 20 días hábiles de alegaciones al plan para 12 viviendas en hilera en Matrallune, en un pueblo donde comprar casa cuesta un 33 % más que la media de Bizkaia.",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bizkaia/plentzia-matrallune-12-viviendas-plan-especial-alegaciones"
+   },
+   "id": "2026-11-30-b09"
+  },
+  {
+   "id": "2026-11-30-b10",
+   "section": "espana",
+   "tag": "Podemos",
+   "text": "Irene Montero deja la política institucional: tras quedarse sin escaño por Madrid, renunciará también a su acta en el Parlamento Europeo. Podemos se queda sin diputados con sus siglas.",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/irene-montero-deja-la-politica-su-escano-en-europa-tras-no-lograr-entrar-en-el-congreso/"
+   }
+  },
+  {
+   "id": "2026-11-30-b11",
+   "section": "espana",
+   "tag": "BNG",
+   "text": "El BNG iguala su máximo histórico con 3 diputados y triplica su representación en el Congreso, mientras Vox sigue sin escaño en Galicia.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/11/30/el-bng-reedita-su-maximo-historico-de-tres-diputados-y-galicia-sigue-infranqueable-para-vox/"
+   }
+  },
+  {
+   "id": "2026-11-30-b12",
+   "section": "espana",
+   "tag": "Andalucismo",
+   "text": "Adelante Andalucía vuelve al Congreso con 4 diputados, a uno de poder formar grupo propio, y es la gran novedad de la nueva Cámara.",
+   "source": {
+    "name": "Infobae",
+    "url": "https://www.infobae.com/espana/2026/11/29/la-novedad-del-congreso-es-adelante-andalucia-que-consigue-representacion-por-primera-vez-este-29-n-el-andalucismo-ha-llegado-cuando-mas-lo-necesitabamos/"
+   }
+  },
+  {
+   "id": "2026-11-30-b13",
+   "section": "espana",
+   "tag": "Cataluña",
+   "text": "Por primera vez Vox supera a Junts en votos en Cataluña, donde ERC duplica a los de Puigdemont y el PSC vuelve a ser primera fuerza.",
+   "source": {
+    "name": "Infobae",
+    "url": "https://www.infobae.com/espana/2026/11/30/por-primera-vez-vox-supera-a-junts-en-votos-en-cataluna-y-relega-al-partido-de-puigdemont-a-quinta-fuerza-en-la-region/"
+   }
+  },
+  {
+   "id": "2026-11-30-b14",
+   "section": "espana",
+   "tag": "Dana",
+   "text": "Dos bomberos forestales de Buñol declaran hoy como testigos en Catarroja ante la jueza que investiga la gestión de la dana de octubre de 2024 en Valencia.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/11/29/temas-del-dia-de-efe-espana-del-lunes-30-de-noviembre/"
+   }
+  },
+  {
+   "id": "2026-11-30-b15",
+   "section": "mundo",
+   "tag": "Obituario",
+   "text": "Muere a los 85 años en Malibú Mike Love, cofundador de The Beach Boys y voz de «Surfin' USA» y «California Girls». La banda vendió más de 100 millones de discos.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/america/agencias/2026/11/29/muere-a-los-85-anos-mike-love-cofundador-de-the-beach-boys/"
+   }
+  },
+  {
+   "id": "2026-11-30-b16",
+   "section": "mundo",
+   "tag": "Afganistán",
+   "text": "Al menos siete muertos, en su mayoría estudiantes, y 97 heridos por la explosión de un almacén de explosivos para minería junto a una escuela de Asadabad, en Kunar. Los talibanes la atribuyen a una negligencia.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://infobae.com/america/agencias/2026/11/28/al-menos-7-muertos-y-casi-100-heridos-por-explosion-cerca-de-una-escuela-en-afganistan"
+   }
+  },
+  {
+   "id": "2026-11-30-b17",
+   "section": "mundo",
+   "tag": "Israel",
+   "text": "Netanyahu y Gadi Eisenkot terminan sin acuerdo dos horas y media de reunión para un Gobierno de unidad con primer ministro rotatorio. Eisenkot, con el encargo de Herzog, podría presentar igualmente su Ejecutivo a la Knesset.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/america/agencias/2026/11/29/eisenkot-y-netanyahu-concluyen-sin-acuerdo-las-negociaciones-para-formar-un-gobierno-de-unidad-en-israel/"
+   }
+  },
+  {
+   "id": "2026-11-30-b18",
+   "section": "mundo",
+   "tag": "Rusia",
+   "text": "Putin incorpora a su flota el submarino nuclear Perm, armado con misiles hipersónicos Tsirkón, en plena tensión con la OTAN.",
+   "source": {
+    "name": "El Español",
+    "url": "https://www.elespanol.com/observatorio-defensa/20261130/rusia-incorpora-submarino-nuclear-perm-armado-misiles-hipersonicos-tsirkon-eleva-presion-otan/1003744476822_0.html"
+   }
+  },
+  {
+   "id": "2026-11-30-b19",
+   "section": "economia",
+   "tag": "Aranceles",
+   "text": "Los ministros de Comercio de la UE se reúnen hoy en Bruselas, con el representante de EEUU Jamieson Greer por videoconferencia, tras el anuncio de nuevos aranceles de Washington a 14 economías. Bruselas confía en mantener el techo del 15 %.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/america/agencias/2026/11/29/ministros-ue-abordaran-con-representante-de-eeuu-relacion-tras-anuncio-de-nuevos-aranceles/"
+   }
+  },
+  {
+   "id": "2026-11-30-b20",
+   "section": "sociedad",
+   "tag": "Medio ambiente",
+   "text": "Arranca en Ifema (Madrid) el XVIII Congreso Nacional de Medio Ambiente, Conama, con más de 7.000 profesionales hasta el 3 de diciembre.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/11/29/temas-del-dia-de-efe-espana-del-lunes-30-de-noviembre/"
+   }
+  },
+  {
+   "id": "2026-11-30-b21",
+   "section": "sociedad",
+   "tag": "Pena de muerte",
+   "text": "Amnistía Internacional Euskadi celebra hoy a las 18.00 en Bilbao un acto por la jornada internacional contra la pena de muerte.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/11/29/temas-del-dia-de-efe-espana-del-lunes-30-de-noviembre/"
+   },
+   "comarca": "bi"
+  },
+  {
+   "section": "cultura",
+   "tag": "Conciertos",
+   "comarca": "bi",
+   "text": "Fito & Fitipaldis tocará cuatro noches en el Euskalduna con su gira «Aullidos»: 26 y 27 de diciembre y 8 y 9 de enero.",
+   "source": {
+    "name": "BilbaoHiria",
+    "url": "https://bilbaohiria.com/bilbao/fito-fitipaldis-euskalduna-cuatro-conciertos-bilbao-2027/"
+   },
+   "id": "2026-11-30-b22"
+  },
+  {
+   "section": "deportes",
+   "tag": "Pelota",
+   "text": "Laso y Landa arrollan 22-5 a Jaka y Mariezkurrena II en el Campeonato de Parejas.",
+   "source": {
+    "name": "Kirolak EITB",
+    "url": "https://kirolakeitb.eus/es/pelota/pelota-mano/parejas/2026/11/29/el-dominio-laso-landa-no-tiene-piedad-jaka-mariezkurrena-ii-5-22/"
+   },
+   "id": "2026-11-30-b23"
+  },
+  {
+   "section": "deportes",
+   "tag": "Pelota femenina",
+   "text": "Enara Gaminde y Goiuri Zabaleta jugarán la final del Cuatro y Medio de la Emakume Master Cup.",
+   "source": {
+    "name": "Kirolak EITB",
+    "url": "https://kirolakeitb.eus/es/pelota/pelota-mano/emakume-master-cup/2026/11/29/enara-gaminde-goiuri-zabaleta-disputaran-la-final-del-cuatro-medio/"
+   },
+   "id": "2026-11-30-b24"
+  }
+ ]
+}
