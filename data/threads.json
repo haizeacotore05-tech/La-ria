@@ -1,30 +1,60 @@
 {
- "elecciones-29n": {
-  "label": "Elecciones 29-N",
-  "last": "2026-11-30",
+ "metro-bilbao": {
+  "label": "Metro de Bilbao",
+  "last": "2026-12-01",
   "first": "2026-10-08",
-  "count": 139
- },
- "vivienda": {
-  "label": "Crisis de la vivienda",
-  "last": "2026-11-30",
-  "first": "2026-10-08",
-  "count": 99
+  "count": 15
  },
  "sanidad": {
   "label": "Sanidad",
-  "last": "2026-11-30",
+  "last": "2026-12-01",
   "first": "2026-10-08",
-  "count": 26
+  "count": 27
  },
- "tribunales-psoe": {
-  "label": "Casos judiciales del PSOE",
-  "last": "2026-11-30",
+ "elecciones-29n": {
+  "label": "Elecciones 29-N",
+  "last": "2026-12-01",
   "first": "2026-10-08",
-  "count": 18
+  "count": 145
  },
  "gaza": {
   "label": "Guerra de Gaza",
+  "last": "2026-12-01",
+  "first": "2026-10-08",
+  "count": 19
+ },
+ "yemen-huties": {
+  "label": "Guerra en Yemen",
+  "last": "2026-12-01",
+  "first": "2026-11-23",
+  "count": 3
+ },
+ "manovra-2027": {
+  "label": "Manovra 2027",
+  "last": "2026-12-01",
+  "first": "2026-11-24",
+  "count": 5
+ },
+ "nvidia-huang": {
+  "label": "Nvidia y Jensen Huang",
+  "last": "2026-12-01",
+  "first": "2026-11-12",
+  "count": 20
+ },
+ "vivienda": {
+  "label": "Crisis de la vivienda",
+  "last": "2026-12-01",
+  "first": "2026-10-08",
+  "count": 100
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-01",
+  "first": "2026-10-08",
+  "count": 53
+ },
+ "tribunales-psoe": {
+  "label": "Casos judiciales del PSOE",
   "last": "2026-11-30",
   "first": "2026-10-08",
   "count": 18
@@ -41,24 +71,6 @@
   "first": "2026-10-08",
   "count": 50
  },
- "manovra-2027": {
-  "label": "Manovra 2027",
-  "last": "2026-11-30",
-  "first": "2026-11-24",
-  "count": 4
- },
- "nvidia-huang": {
-  "label": "Nvidia y Jensen Huang",
-  "last": "2026-11-30",
-  "first": "2026-11-12",
-  "count": 19
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-11-30",
-  "first": "2026-10-08",
-  "count": 52
- },
  "canarias-migracion": {
   "label": "Migración en Canarias",
   "last": "2026-11-29",
@@ -70,18 +82,6 @@
   "last": "2026-11-28",
   "first": "2026-10-08",
   "count": 16
- },
- "metro-bilbao": {
-  "label": "Metro de Bilbao",
-  "last": "2026-11-26",
-  "first": "2026-10-08",
-  "count": 14
- },
- "yemen-huties": {
-  "label": "Guerra en Yemen",
-  "last": "2026-11-26",
-  "first": "2026-11-23",
-  "count": 2
  },
  "caso-de-gennaro": {
   "label": "Caso De Gennaro",
