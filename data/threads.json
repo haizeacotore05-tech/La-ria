@@ -1,21 +1,63 @@
 {
- "elecciones-29n": {
-  "label": "Elecciones 29-N",
-  "last": "2026-12-02",
-  "first": "2026-10-08",
-  "count": 148
- },
  "metro-bilbao": {
   "label": "Metro de Bilbao",
-  "last": "2026-12-01",
+  "last": "2026-12-03",
   "first": "2026-10-08",
-  "count": 15
+  "count": 16
  },
  "sanidad": {
   "label": "Sanidad",
-  "last": "2026-12-01",
+  "last": "2026-12-03",
   "first": "2026-10-08",
-  "count": 27
+  "count": 28
+ },
+ "tribunales-psoe": {
+  "label": "Casos judiciales del PSOE",
+  "last": "2026-12-03",
+  "first": "2026-10-08",
+  "count": 19
+ },
+ "elecciones-29n": {
+  "label": "Elecciones 29-N",
+  "last": "2026-12-03",
+  "first": "2026-10-08",
+  "count": 149
+ },
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2026-12-03",
+  "first": "2026-10-08",
+  "count": 51
+ },
+ "guerra-iran": {
+  "label": "Guerra con Irán",
+  "last": "2026-12-03",
+  "first": "2026-10-09",
+  "count": 40
+ },
+ "manovra-2027": {
+  "label": "Manovra 2027",
+  "last": "2026-12-03",
+  "first": "2026-11-24",
+  "count": 6
+ },
+ "nvidia-huang": {
+  "label": "Nvidia y Jensen Huang",
+  "last": "2026-12-03",
+  "first": "2026-11-12",
+  "count": 21
+ },
+ "canarias-migracion": {
+  "label": "Migración en Canarias",
+  "last": "2026-12-03",
+  "first": "2026-11-16",
+  "count": 7
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-03",
+  "first": "2026-10-08",
+  "count": 54
  },
  "gaza": {
   "label": "Guerra de Gaza",
@@ -29,53 +71,11 @@
   "first": "2026-11-23",
   "count": 3
  },
- "manovra-2027": {
-  "label": "Manovra 2027",
-  "last": "2026-12-01",
-  "first": "2026-11-24",
-  "count": 5
- },
- "nvidia-huang": {
-  "label": "Nvidia y Jensen Huang",
-  "last": "2026-12-01",
-  "first": "2026-11-12",
-  "count": 20
- },
  "vivienda": {
   "label": "Crisis de la vivienda",
   "last": "2026-12-01",
   "first": "2026-10-08",
   "count": 100
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-01",
-  "first": "2026-10-08",
-  "count": 53
- },
- "tribunales-psoe": {
-  "label": "Casos judiciales del PSOE",
-  "last": "2026-11-30",
-  "first": "2026-10-08",
-  "count": 18
- },
- "guerra-iran": {
-  "label": "Guerra con Irán",
-  "last": "2026-11-30",
-  "first": "2026-10-09",
-  "count": 39
- },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2026-11-30",
-  "first": "2026-10-08",
-  "count": 50
- },
- "canarias-migracion": {
-  "label": "Migración en Canarias",
-  "last": "2026-11-29",
-  "first": "2026-11-16",
-  "count": 6
  },
  "autogobierno": {
   "label": "Autogobierno vasco",
