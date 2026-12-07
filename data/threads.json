@@ -1,21 +1,33 @@
 {
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-12-06",
+  "last": "2026-12-07",
   "first": "2026-10-08",
-  "count": 157
+  "count": 158
  },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2026-12-06",
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-07",
   "first": "2026-10-08",
-  "count": 55
+  "count": 60
  },
  "metro-bilbao": {
   "label": "Metro de Bilbao",
-  "last": "2026-12-06",
+  "last": "2026-12-07",
   "first": "2026-10-08",
-  "count": 18
+  "count": 19
+ },
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2026-12-07",
+  "first": "2026-10-08",
+  "count": 56
+ },
+ "vivienda": {
+  "label": "Crisis de la vivienda",
+  "last": "2026-12-07",
+  "first": "2026-10-08",
+  "count": 103
  },
  "autogobierno": {
   "label": "Autogobierno vasco",
@@ -41,23 +53,11 @@
   "first": "2026-10-08",
   "count": 30
  },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-06",
-  "first": "2026-10-08",
-  "count": 59
- },
  "mundial-2030": {
   "label": "Mundial 2030",
   "last": "2026-12-05",
   "first": "2026-12-05",
   "count": 1
- },
- "vivienda": {
-  "label": "Crisis de la vivienda",
-  "last": "2026-12-05",
-  "first": "2026-10-08",
-  "count": 102
  },
  "tribunales-psoe": {
   "label": "Casos judiciales del PSOE",
