@@ -1,33 +1,51 @@
 {
- "metro-bilbao": {
-  "label": "Metro de Bilbao",
-  "last": "2026-12-08",
+ "elecciones-29n": {
+  "label": "Elecciones 29-N",
+  "last": "2026-12-09",
   "first": "2026-10-08",
-  "count": 20
+  "count": 164
  },
- "mundial-2030": {
-  "label": "Mundial 2030",
-  "last": "2026-12-08",
-  "first": "2026-12-05",
-  "count": 2
+ "gaza": {
+  "label": "Guerra de Gaza",
+  "last": "2026-12-09",
+  "first": "2026-10-08",
+  "count": 21
+ },
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2026-12-09",
+  "first": "2026-10-08",
+  "count": 58
  },
  "sanidad": {
   "label": "Sanidad",
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "first": "2026-10-08",
-  "count": 31
+  "count": 32
+ },
+ "metro-bilbao": {
+  "label": "Metro de Bilbao",
+  "last": "2026-12-09",
+  "first": "2026-10-08",
+  "count": 21
+ },
+ "mundial-2030": {
+  "label": "Mundial 2030",
+  "last": "2026-12-09",
+  "first": "2026-12-05",
+  "count": 3
+ },
+ "nvidia-huang": {
+  "label": "Nvidia",
+  "last": "2026-12-09",
+  "first": "2026-11-12",
+  "count": 26
  },
  "autogobierno": {
   "label": "Autogobierno vasco",
   "last": "2026-12-08",
   "first": "2026-10-08",
   "count": 20
- },
- "elecciones-29n": {
-  "label": "Elecciones 29-N",
-  "last": "2026-12-08",
-  "first": "2026-10-08",
-  "count": 160
  },
  "yemen-huties": {
   "label": "Guerra en Yemen",
@@ -47,23 +65,11 @@
   "first": "2026-10-09",
   "count": 41
  },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2026-12-08",
-  "first": "2026-10-08",
-  "count": 57
- },
  "manovra-2027": {
   "label": "Manovra 2027",
   "last": "2026-12-08",
   "first": "2026-11-24",
   "count": 8
- },
- "nvidia-huang": {
-  "label": "Nvidia y Jensen Huang",
-  "last": "2026-12-08",
-  "first": "2026-11-12",
-  "count": 25
  },
  "athletic": {
   "label": "Athletic Club",
@@ -94,12 +100,6 @@
   "last": "2026-12-05",
   "first": "2026-10-20",
   "count": 10
- },
- "gaza": {
-  "label": "Guerra de Gaza",
-  "last": "2026-12-04",
-  "first": "2026-10-08",
-  "count": 20
  },
  "caso-de-gennaro": {
   "label": "Caso De Gennaro",
