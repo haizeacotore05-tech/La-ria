@@ -1,30 +1,54 @@
 {
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "first": "2026-10-08",
-  "count": 164
+  "count": 167
  },
- "gaza": {
-  "label": "Guerra de Gaza",
-  "last": "2026-12-09",
-  "first": "2026-10-08",
-  "count": 21
+ "guerra-iran": {
+  "label": "Guerra de Irán",
+  "last": "2026-12-10",
+  "first": "2026-10-09",
+  "count": 42
  },
  "ucrania": {
   "label": "Guerra de Ucrania",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "first": "2026-10-08",
-  "count": 58
+  "count": 59
  },
  "sanidad": {
   "label": "Sanidad",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "first": "2026-10-08",
-  "count": 32
+  "count": 33
  },
  "metro-bilbao": {
   "label": "Metro de Bilbao",
+  "last": "2026-12-10",
+  "first": "2026-10-08",
+  "count": 22
+ },
+ "nvidia-huang": {
+  "label": "Nvidia",
+  "last": "2026-12-10",
+  "first": "2026-11-12",
+  "count": 27
+ },
+ "vivienda": {
+  "label": "Crisis de la vivienda",
+  "last": "2026-12-10",
+  "first": "2026-10-08",
+  "count": 104
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-10",
+  "first": "2026-10-08",
+  "count": 62
+ },
+ "gaza": {
+  "label": "Guerra de Gaza",
   "last": "2026-12-09",
   "first": "2026-10-08",
   "count": 21
@@ -34,12 +58,6 @@
   "last": "2026-12-09",
   "first": "2026-12-05",
   "count": 3
- },
- "nvidia-huang": {
-  "label": "Nvidia",
-  "last": "2026-12-09",
-  "first": "2026-11-12",
-  "count": 26
  },
  "autogobierno": {
   "label": "Autogobierno vasco",
@@ -59,29 +77,11 @@
   "first": "2026-12-08",
   "count": 1
  },
- "guerra-iran": {
-  "label": "Guerra con Irán",
-  "last": "2026-12-08",
-  "first": "2026-10-09",
-  "count": 41
- },
  "manovra-2027": {
   "label": "Manovra 2027",
   "last": "2026-12-08",
   "first": "2026-11-24",
   "count": 8
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-08",
-  "first": "2026-10-08",
-  "count": 61
- },
- "vivienda": {
-  "label": "Crisis de la vivienda",
-  "last": "2026-12-07",
-  "first": "2026-10-08",
-  "count": 103
  },
  "canarias-migracion": {
   "label": "Migración en Canarias",
