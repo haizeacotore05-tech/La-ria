@@ -1,15 +1,63 @@
 {
+ "sanidad": {
+  "label": "Sanidad",
+  "last": "2026-12-12",
+  "first": "2026-10-08",
+  "count": 35
+ },
+ "vivienda": {
+  "label": "Crisis de la vivienda",
+  "last": "2026-12-12",
+  "first": "2026-10-08",
+  "count": 107
+ },
+ "puigdemont": {
+  "label": "El regreso de Puigdemont",
+  "last": "2026-12-12",
+  "first": "2026-12-12",
+  "count": 1
+ },
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-12-11",
+  "last": "2026-12-12",
   "first": "2026-10-08",
-  "count": 169
+  "count": 171
+ },
+ "gobierno-israel": {
+  "label": "Nuevo Gobierno en Israel",
+  "last": "2026-12-12",
+  "first": "2026-12-08",
+  "count": 2
  },
  "ucrania": {
   "label": "Guerra de Ucrania",
-  "last": "2026-12-11",
+  "last": "2026-12-12",
   "first": "2026-10-08",
-  "count": 60
+  "count": 61
+ },
+ "francia-presupuesto": {
+  "label": "Presupuestos en Francia",
+  "last": "2026-12-12",
+  "first": "2026-12-12",
+  "count": 1
+ },
+ "manovra-2027": {
+  "label": "Manovra 2027",
+  "last": "2026-12-12",
+  "first": "2026-11-24",
+  "count": 9
+ },
+ "nvidia-huang": {
+  "label": "Nvidia",
+  "last": "2026-12-12",
+  "first": "2026-11-12",
+  "count": 29
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-12",
+  "first": "2026-10-08",
+  "count": 65
  },
  "guerra-iran": {
   "label": "Guerra de Irán",
@@ -17,35 +65,11 @@
   "first": "2026-10-09",
   "count": 43
  },
- "sanidad": {
-  "label": "Sanidad",
-  "last": "2026-12-11",
-  "first": "2026-10-08",
-  "count": 34
- },
  "metro-bilbao": {
   "label": "Metro de Bilbao",
   "last": "2026-12-11",
   "first": "2026-10-08",
   "count": 23
- },
- "nvidia-huang": {
-  "label": "Nvidia",
-  "last": "2026-12-11",
-  "first": "2026-11-12",
-  "count": 28
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-11",
-  "first": "2026-10-08",
-  "count": 63
- },
- "vivienda": {
-  "label": "Crisis de la vivienda",
-  "last": "2026-12-10",
-  "first": "2026-10-08",
-  "count": 104
  },
  "gaza": {
   "label": "Guerra de Gaza",
@@ -70,18 +94,6 @@
   "last": "2026-12-08",
   "first": "2026-11-23",
   "count": 5
- },
- "gobierno-israel": {
-  "label": "Nuevo Gobierno en Israel",
-  "last": "2026-12-08",
-  "first": "2026-12-08",
-  "count": 1
- },
- "manovra-2027": {
-  "label": "Manovra 2027",
-  "last": "2026-12-08",
-  "first": "2026-11-24",
-  "count": 8
  },
  "canarias-migracion": {
   "label": "Migración en Canarias",
