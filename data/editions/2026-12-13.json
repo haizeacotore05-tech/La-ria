@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
  "number": 66,
- "generatedAt": "2026-12-13T06:28:54+01:00",
+ "generatedAt": "2026-12-13T06:29:17+01:00",
  "summary": "Puigdemont ya está en Cataluña, Serbia llora a once muertos, Rusia y Ucrania pactan treguas y Roma vive disturbios contra la carestía.",
  "essentials": [
   {
@@ -37,6 +37,84 @@
    "text": "Mañana lunes hay huelga en Osakidetza en los tres territorios: confirma tu cita antes de ir."
   }
  ],
+ "weekly": {
+  "title": "La semana en 10 minutos",
+  "period": "Del 7 al 13 de diciembre",
+  "items": [
+   {
+    "date": "2026-12-13",
+    "story": "2026-12-13-puigdemont-regreso",
+    "section": "espana",
+    "text": "Puigdemont volvió a Cataluña el sábado tras nueve años en Bélgica y reivindicó la independencia; PP y Vox cargaron contra la amnistía."
+   },
+   {
+    "date": "2026-12-12",
+    "story": "2026-12-12-vox-acuerdo-pp",
+    "section": "espana",
+    "text": "PP y Vox negocian ya en persona el Gobierno de Feijóo, pero Vox avisa de que el pacto no está redactado. Las Cortes se constituyen el 23 de diciembre."
+   },
+   {
+    "date": "2026-12-13",
+    "story": "2026-12-13-pedraz-uco-sanchez",
+    "section": "espana",
+    "text": "El juez Pedraz avaló el informe de la UCO sobre el PSOE y oirá a Cerdán en enero antes de decidir sobre Sánchez, que no está imputado."
+   },
+   {
+    "date": "2026-12-13",
+    "story": "2026-12-13-serbia-explosion-fabrica",
+    "section": "mundo",
+    "text": "Las explosiones en una fábrica de explosivos cerca de Belgrado dejan 11 muertos y más de 1.700 atendidos; la causa sigue sin aclarar."
+   },
+   {
+    "date": "2026-12-13",
+    "story": "2026-12-13-ucrania-treguas-fiestas",
+    "section": "mundo",
+    "text": "Tras ataques con muchas víctimas, Rusia y Ucrania aceptaron treguas en Año Nuevo y la Navidad ortodoxa y un gran canje de prisioneros."
+   },
+   {
+    "date": "2026-12-13",
+    "story": "2026-12-13-israel-disturbios-eisenkot",
+    "section": "mundo",
+    "text": "Israel cambió de Gobierno: Eisenkot relevó a Netanyahu y la semana acabó con protestas enfrentadas y 24 detenidos en Tel Aviv."
+   },
+   {
+    "date": "2026-12-12",
+    "story": "2026-12-12-francia-lecornu-censura",
+    "section": "mundo",
+    "text": "El Gobierno francés impuso el presupuesto sin votación y sobrevivió a las censuras porque la ultraderecha no las apoyó."
+   },
+   {
+    "date": "2026-12-11",
+    "story": "2026-12-11-wall-street-desplome-ia-tipos",
+    "section": "economia",
+    "text": "Semana mala en bolsa: la Fed subió tipos, Nvidia sufrió por las dudas sobre la IA y el S&P 500 perdió cerca de un 3 %."
+   },
+   {
+    "date": "2026-12-13",
+    "story": "2026-12-13-huelga-osakidetza",
+    "section": "euskadi",
+    "text": "Osakidetza encadenó paros territoriales y cierra mañana lunes con huelga en toda Euskadi; la mesa sectorial es el 16."
+   },
+   {
+    "date": "2026-12-13",
+    "story": "2026-12-13-disturbios-roma-carovita",
+    "section": "italia",
+    "text": "Roma acabó la semana con disturbios tras una gran marcha contra la carestía y Meloni: al menos ocho agentes heridos."
+   },
+   {
+    "date": "2026-12-11",
+    "story": "2026-12-11-athletic-rayo-0-5",
+    "section": "deportes",
+    "text": "El Athletic ganó 0-5 en Vallecas y hoy domingo visita al Deportivo a las 16:15 para seguir lanzado."
+   },
+   {
+    "date": "2026-12-13",
+    "story": "2026-12-13-ryanair-bilbao",
+    "section": "bilbao",
+    "text": "Ryanair anuncia que volverá a Loiu a finales de marzo de 2027 con siete rutas, tres a Italia: Turín, Venecia y Cagliari."
+   }
+  ]
+ },
  "weather": {
   "place": "Bilbao",
   "days": [
