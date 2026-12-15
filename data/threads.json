@@ -1,15 +1,45 @@
 {
- "sanidad": {
-  "label": "Sanidad",
-  "last": "2026-12-14",
-  "first": "2026-10-08",
-  "count": 37
- },
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-12-14",
+  "last": "2026-12-15",
   "first": "2026-10-08",
-  "count": 175
+  "count": 178
+ },
+ "sanidad": {
+  "label": "Sanidad",
+  "last": "2026-12-15",
+  "first": "2026-10-08",
+  "count": 38
+ },
+ "vivienda": {
+  "label": "Crisis de la vivienda",
+  "last": "2026-12-15",
+  "first": "2026-10-08",
+  "count": 112
+ },
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2026-12-15",
+  "first": "2026-10-08",
+  "count": 65
+ },
+ "manovra-2027": {
+  "label": "Manovra 2027",
+  "last": "2026-12-15",
+  "first": "2026-11-24",
+  "count": 11
+ },
+ "nvidia-huang": {
+  "label": "Nvidia",
+  "last": "2026-12-15",
+  "first": "2026-11-12",
+  "count": 32
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-15",
+  "first": "2026-10-08",
+  "count": 71
  },
  "autogobierno": {
   "label": "Autogobierno vasco",
@@ -23,12 +53,6 @@
   "first": "2026-12-12",
   "count": 3
  },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2026-12-14",
-  "first": "2026-10-08",
-  "count": 63
- },
  "gobierno-israel": {
   "label": "Nuevo Gobierno en Israel",
   "last": "2026-12-14",
@@ -40,30 +64,6 @@
   "last": "2026-12-14",
   "first": "2026-10-09",
   "count": 44
- },
- "manovra-2027": {
-  "label": "Manovra 2027",
-  "last": "2026-12-14",
-  "first": "2026-11-24",
-  "count": 10
- },
- "nvidia-huang": {
-  "label": "Nvidia",
-  "last": "2026-12-14",
-  "first": "2026-11-12",
-  "count": 31
- },
- "vivienda": {
-  "label": "Crisis de la vivienda",
-  "last": "2026-12-14",
-  "first": "2026-10-08",
-  "count": 110
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-14",
-  "first": "2026-10-08",
-  "count": 70
  },
  "metro-bilbao": {
   "label": "Metro de Bilbao",
