@@ -1,45 +1,51 @@
 {
+ "metro-bilbao": {
+  "label": "Metro de Bilbao",
+  "last": "2026-12-16",
+  "first": "2026-10-08",
+  "count": 25
+ },
+ "sanidad": {
+  "label": "Sanidad",
+  "last": "2026-12-16",
+  "first": "2026-10-08",
+  "count": 39
+ },
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2026-12-16",
+  "first": "2026-10-08",
+  "count": 66
+ },
+ "manovra-2027": {
+  "label": "Manovra 2027",
+  "last": "2026-12-16",
+  "first": "2026-11-24",
+  "count": 12
+ },
+ "nvidia-huang": {
+  "label": "Nvidia",
+  "last": "2026-12-16",
+  "first": "2026-11-12",
+  "count": 33
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-16",
+  "first": "2026-10-08",
+  "count": 73
+ },
  "elecciones-29n": {
   "label": "Elecciones 29-N",
   "last": "2026-12-15",
   "first": "2026-10-08",
   "count": 178
  },
- "sanidad": {
-  "label": "Sanidad",
-  "last": "2026-12-15",
-  "first": "2026-10-08",
-  "count": 38
- },
  "vivienda": {
   "label": "Crisis de la vivienda",
   "last": "2026-12-15",
   "first": "2026-10-08",
   "count": 112
- },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2026-12-15",
-  "first": "2026-10-08",
-  "count": 65
- },
- "manovra-2027": {
-  "label": "Manovra 2027",
-  "last": "2026-12-15",
-  "first": "2026-11-24",
-  "count": 11
- },
- "nvidia-huang": {
-  "label": "Nvidia",
-  "last": "2026-12-15",
-  "first": "2026-11-12",
-  "count": 32
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-15",
-  "first": "2026-10-08",
-  "count": 71
  },
  "autogobierno": {
   "label": "Autogobierno vasco",
@@ -64,12 +70,6 @@
   "last": "2026-12-14",
   "first": "2026-10-09",
   "count": 44
- },
- "metro-bilbao": {
-  "label": "Metro de Bilbao",
-  "last": "2026-12-13",
-  "first": "2026-10-08",
-  "count": 24
  },
  "tribunales-psoe": {
   "label": "Casos judiciales del PSOE",
