@@ -1,51 +1,87 @@
 {
+ "vivienda": {
+  "label": "Crisis de la vivienda",
+  "last": "2026-12-17",
+  "first": "2026-10-08",
+  "count": 113
+ },
  "metro-bilbao": {
   "label": "Metro de Bilbao",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "first": "2026-10-08",
-  "count": 25
+  "count": 26
  },
  "sanidad": {
   "label": "Sanidad",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "first": "2026-10-08",
-  "count": 39
+  "count": 41
  },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2026-12-16",
-  "first": "2026-10-08",
-  "count": 66
- },
- "manovra-2027": {
-  "label": "Manovra 2027",
-  "last": "2026-12-16",
-  "first": "2026-11-24",
-  "count": 12
- },
- "nvidia-huang": {
-  "label": "Nvidia",
-  "last": "2026-12-16",
-  "first": "2026-11-12",
-  "count": 33
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-16",
-  "first": "2026-10-08",
-  "count": 73
+ "mundial-2030": {
+  "label": "Mundial 2030",
+  "last": "2026-12-17",
+  "first": "2026-12-05",
+  "count": 4
  },
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-12-15",
+  "last": "2026-12-17",
   "first": "2026-10-08",
-  "count": 178
+  "count": 179
  },
- "vivienda": {
-  "label": "Crisis de la vivienda",
-  "last": "2026-12-15",
+ "venezuela": {
+  "label": "Venezuela",
+  "last": "2026-12-17",
+  "first": "2026-12-17",
+  "count": 1
+ },
+ "accidente-toledo": {
+  "label": "Accidente de Urda",
+  "last": "2026-12-17",
+  "first": "2026-10-29",
+  "count": 22
+ },
+ "caso-kitchen": {
+  "label": "Caso Kitchen",
+  "last": "2026-12-17",
+  "first": "2026-11-17",
+  "count": 2
+ },
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2026-12-17",
   "first": "2026-10-08",
-  "count": 112
+  "count": 68
+ },
+ "francia-protestas": {
+  "label": "Protestas en Francia",
+  "last": "2026-12-17",
+  "first": "2026-10-20",
+  "count": 21
+ },
+ "manovra-2027": {
+  "label": "Manovra 2027",
+  "last": "2026-12-17",
+  "first": "2026-11-24",
+  "count": 14
+ },
+ "nvidia-huang": {
+  "label": "Nvidia",
+  "last": "2026-12-17",
+  "first": "2026-11-12",
+  "count": 34
+ },
+ "bellas-artes": {
+  "label": "Museo de Bellas Artes",
+  "last": "2026-12-17",
+  "first": "2026-10-08",
+  "count": 7
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-17",
+  "first": "2026-10-08",
+  "count": 74
  },
  "autogobierno": {
   "label": "Autogobierno vasco",
@@ -88,12 +124,6 @@
   "last": "2026-12-12",
   "first": "2026-12-12",
   "count": 1
- },
- "mundial-2030": {
-  "label": "Mundial 2030",
-  "last": "2026-12-09",
-  "first": "2026-12-05",
-  "count": 3
  },
  "yemen-huties": {
   "label": "Guerra en Yemen",
@@ -143,12 +173,6 @@
   "first": "2026-11-12",
   "count": 3
  },
- "caso-kitchen": {
-  "label": "Caso Kitchen",
-  "last": "2026-11-17",
-  "first": "2026-11-17",
-  "count": 1
- },
  "nucleo-nacional": {
   "label": "Núcleo Nacional",
   "last": "2026-11-16",
@@ -160,12 +184,6 @@
   "last": "2026-11-16",
   "first": "2026-11-14",
   "count": 3
- },
- "francia-protestas": {
-  "label": "Protestas en Francia",
-  "last": "2026-11-15",
-  "first": "2026-10-20",
-  "count": 20
  },
  "tubos-reunidos": {
   "label": "Tubos Reunidos",
@@ -202,12 +220,6 @@
   "last": "2026-11-12",
   "first": "2026-11-12",
   "count": 1
- },
- "accidente-toledo": {
-  "label": "Accidente de Urda",
-  "last": "2026-11-11",
-  "first": "2026-10-29",
-  "count": 21
  },
  "protestas-italia": {
   "label": "Protestas en Italia",
@@ -256,12 +268,6 @@
   "last": "2026-10-17",
   "first": "2026-10-08",
   "count": 4
- },
- "bellas-artes": {
-  "label": "Museo de Bellas Artes",
-  "last": "2026-10-17",
-  "first": "2026-10-08",
-  "count": 6
  },
  "juicio-maduro": {
   "label": "Juicio a Maduro",
