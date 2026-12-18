@@ -1,9 +1,33 @@
 {
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2026-12-18",
+  "first": "2026-10-08",
+  "count": 69
+ },
+ "manovra-2027": {
+  "label": "Manovra 2027",
+  "last": "2026-12-18",
+  "first": "2026-11-24",
+  "count": 15
+ },
+ "nvidia-huang": {
+  "label": "Nvidia y Jensen Huang",
+  "last": "2026-12-18",
+  "first": "2026-11-12",
+  "count": 36
+ },
  "vivienda": {
   "label": "Crisis de la vivienda",
-  "last": "2026-12-17",
+  "last": "2026-12-18",
   "first": "2026-10-08",
-  "count": 113
+  "count": 114
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-18",
+  "first": "2026-10-08",
+  "count": 75
  },
  "metro-bilbao": {
   "label": "Metro de Bilbao",
@@ -47,41 +71,17 @@
   "first": "2026-11-17",
   "count": 2
  },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2026-12-17",
-  "first": "2026-10-08",
-  "count": 68
- },
  "francia-protestas": {
   "label": "Protestas en Francia",
   "last": "2026-12-17",
   "first": "2026-10-20",
   "count": 21
  },
- "manovra-2027": {
-  "label": "Manovra 2027",
-  "last": "2026-12-17",
-  "first": "2026-11-24",
-  "count": 14
- },
- "nvidia-huang": {
-  "label": "Nvidia",
-  "last": "2026-12-17",
-  "first": "2026-11-12",
-  "count": 34
- },
  "bellas-artes": {
   "label": "Museo de Bellas Artes",
   "last": "2026-12-17",
   "first": "2026-10-08",
   "count": 7
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-17",
-  "first": "2026-10-08",
-  "count": 74
  },
  "autogobierno": {
   "label": "Autogobierno vasco",
