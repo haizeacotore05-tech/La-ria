@@ -1,27 +1,51 @@
 {
+ "borrasca-diane": {
+  "label": "Borrasca Diane",
+  "last": "2026-12-20",
+  "first": "2026-12-20",
+  "count": 2
+ },
+ "francia-protestas": {
+  "label": "Protestas en Francia",
+  "last": "2026-12-20",
+  "first": "2026-10-20",
+  "count": 23
+ },
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2026-12-20",
+  "first": "2026-10-08",
+  "count": 72
+ },
+ "gaza": {
+  "label": "Guerra de Gaza",
+  "last": "2026-12-20",
+  "first": "2026-10-08",
+  "count": 23
+ },
+ "guerra-iran": {
+  "label": "Guerra de Irán",
+  "last": "2026-12-20",
+  "first": "2026-10-09",
+  "count": 46
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-20",
+  "first": "2026-10-08",
+  "count": 77
+ },
+ "manovra-2027": {
+  "label": "Manovra 2027",
+  "last": "2026-12-20",
+  "first": "2026-11-24",
+  "count": 18
+ },
  "puigdemont": {
   "label": "El regreso de Puigdemont",
   "last": "2026-12-19",
   "first": "2026-12-12",
   "count": 4
- },
- "francia-protestas": {
-  "label": "Protestas en Francia",
-  "last": "2026-12-19",
-  "first": "2026-10-20",
-  "count": 22
- },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2026-12-19",
-  "first": "2026-10-08",
-  "count": 70
- },
- "guerra-iran": {
-  "label": "Guerra de Irán",
-  "last": "2026-12-19",
-  "first": "2026-10-09",
-  "count": 45
  },
  "nvidia-huang": {
   "label": "Nvidia y Jensen Huang",
@@ -34,18 +58,6 @@
   "last": "2026-12-19",
   "first": "2026-10-08",
   "count": 42
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-19",
-  "first": "2026-10-08",
-  "count": 76
- },
- "manovra-2027": {
-  "label": "Manovra 2027",
-  "last": "2026-12-19",
-  "first": "2026-11-24",
-  "count": 16
  },
  "vivienda": {
   "label": "Crisis de la vivienda",
@@ -109,12 +121,6 @@
  },
  "tribunales-psoe": {
   "label": "Casos judiciales del PSOE",
-  "last": "2026-12-13",
-  "first": "2026-10-08",
-  "count": 22
- },
- "gaza": {
-  "label": "Guerra de Gaza",
   "last": "2026-12-13",
   "first": "2026-10-08",
   "count": 22
