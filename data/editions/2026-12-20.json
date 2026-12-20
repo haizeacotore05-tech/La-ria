@@ -1931,5 +1931,70 @@
     "url": "https://www.infobae.com/deportes/2026/12/19/cimbronazo-en-brasil-carlo-ancelotti-evalua-dejar-su-cargo-de-entrenador-al-frente-de-la-seleccion/"
    }
   }
- ]
+ ],
+ "weekly": {
+  "title": "La semana en 10 minutos",
+  "period": "Del lunes 14 al domingo 20 de diciembre",
+  "items": [
+   {
+    "date": "2026-12-14",
+    "story": "2026-12-14-muere-maragall",
+    "section": "espana",
+    "text": "El expresidente de la Generalitat falleció el domingo en su casa, a los 85 años, tras casi dos décadas conviviendo con el alzhéimer. Cataluña le despedirá esta semana."
+   },
+   {
+    "date": "2026-12-14",
+    "story": "2026-12-14-sanchez-feijoo-moncloa",
+    "section": "espana",
+    "text": "El presidente en funciones y el ganador de las elecciones se reúnen hoy a las 10:00 en un clima de desconfianza. El PP quiere un equipo negociador formal para el relevo."
+   },
+   {
+    "date": "2026-12-14",
+    "story": "2026-12-14-huelga-osakidetza",
+    "section": "euskadi",
+    "text": "Cinco sindicatos paran hoy para renovar unas condiciones que dicen llevar cerca de 20 años sin actualizar. Urgencias y tratamientos críticos están garantizados al 100 %."
+   },
+   {
+    "date": "2026-12-14",
+    "story": "2026-12-14-meloni-trump-g20-miami",
+    "section": "italia",
+    "text": "La cumbre arranca hoy con Putin conectado a distancia y Zelenski fuera. Para Italia es además la ocasión de recomponer una relación muy deteriorada con la Casa Blanca."
+   },
+   {
+    "date": "2026-12-14",
+    "story": "2026-12-14-manovra-acuerdo-condono",
+    "section": "italia",
+    "text": "La mayoría pacta cómo encajar el «condono» en las cuentas de 2027. Pensiones, sanidad, escuela y el impuesto a los jóvenes siguen sin cerrar."
+   },
+   {
+    "date": "2026-12-14",
+    "story": "2026-12-14-asia-nvidia-semana",
+    "section": "economia",
+    "text": "El S&P 500 perdió un 3,2 % la semana pasada. Este lunes a primera hora las bolsas asiáticas avanzan en su mayoría."
+   },
+   {
+    "date": "2026-12-15",
+    "story": "2026-12-15-tregua-navidad",
+    "section": "mundo",
+    "text": "Zelenski asegura que cumplirá la pausa de Navidad, Año Nuevo y Navidad ortodoxa. Putin niega en el G20 que haya invadido Ucrania."
+   },
+   {
+    "date": "2026-12-18",
+    "story": "2026-12-18-onu-sin-secretario",
+    "section": "mundo",
+    "text": "EEUU, China y Rusia no se ponen de acuerdo y el mandato de Guterres termina el 31 de diciembre."
+   },
+   {
+    "date": "2026-12-20",
+    "story": "2026-12-20-diane-alarma-roja",
+    "section": "euskadi",
+    "text": "Euskalmet mantiene el nivel máximo para la navegación hasta las 18:00 y alerta naranja por viento y por impacto del oleaje en la costa de Bizkaia y Gipuzkoa."
+   }
+  ]
+ },
+ "deploy": {
+  "ok": true,
+  "at": "2026-12-20T06:33:20+01:00",
+  "log": "main 0aabe01..abe5d27 pushed; ls-remote confirmed"
+ }
 }
