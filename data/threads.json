@@ -1,27 +1,69 @@
 {
  "borrasca-diane": {
   "label": "Borrasca Diane",
-  "last": "2026-12-20",
+  "last": "2026-12-21",
   "first": "2026-12-20",
-  "count": 2
+  "count": 5
+ },
+ "metro-bilbao": {
+  "label": "Metro de Bilbao",
+  "last": "2026-12-21",
+  "first": "2026-10-08",
+  "count": 27
+ },
+ "autogobierno": {
+  "label": "Autogobierno vasco",
+  "last": "2026-12-21",
+  "first": "2026-10-08",
+  "count": 22
+ },
+ "elecciones-29n": {
+  "label": "Elecciones 29-N",
+  "last": "2026-12-21",
+  "first": "2026-10-08",
+  "count": 180
  },
  "francia-protestas": {
   "label": "Protestas en Francia",
-  "last": "2026-12-20",
+  "last": "2026-12-21",
   "first": "2026-10-20",
-  "count": 23
+  "count": 24
  },
  "ucrania": {
   "label": "Guerra de Ucrania",
-  "last": "2026-12-20",
+  "last": "2026-12-21",
   "first": "2026-10-08",
-  "count": 72
+  "count": 73
  },
  "gaza": {
   "label": "Guerra de Gaza",
-  "last": "2026-12-20",
+  "last": "2026-12-21",
   "first": "2026-10-08",
-  "count": 23
+  "count": 24
+ },
+ "manovra-2027": {
+  "label": "Manovra 2027",
+  "last": "2026-12-21",
+  "first": "2026-11-24",
+  "count": 19
+ },
+ "nvidia-huang": {
+  "label": "Nvidia y Jensen Huang",
+  "last": "2026-12-21",
+  "first": "2026-11-12",
+  "count": 39
+ },
+ "sanidad": {
+  "label": "Sanidad",
+  "last": "2026-12-21",
+  "first": "2026-10-08",
+  "count": 43
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-21",
+  "first": "2026-10-08",
+  "count": 78
  },
  "guerra-iran": {
   "label": "Guerra de Irán",
@@ -29,35 +71,11 @@
   "first": "2026-10-09",
   "count": 46
  },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-20",
-  "first": "2026-10-08",
-  "count": 77
- },
- "manovra-2027": {
-  "label": "Manovra 2027",
-  "last": "2026-12-20",
-  "first": "2026-11-24",
-  "count": 18
- },
  "puigdemont": {
   "label": "El regreso de Puigdemont",
   "last": "2026-12-19",
   "first": "2026-12-12",
   "count": 4
- },
- "nvidia-huang": {
-  "label": "Nvidia y Jensen Huang",
-  "last": "2026-12-19",
-  "first": "2026-11-12",
-  "count": 37
- },
- "sanidad": {
-  "label": "Sanidad",
-  "last": "2026-12-19",
-  "first": "2026-10-08",
-  "count": 42
  },
  "vivienda": {
   "label": "Crisis de la vivienda",
@@ -65,23 +83,11 @@
   "first": "2026-10-08",
   "count": 114
  },
- "metro-bilbao": {
-  "label": "Metro de Bilbao",
-  "last": "2026-12-17",
-  "first": "2026-10-08",
-  "count": 26
- },
  "mundial-2030": {
   "label": "Mundial 2030",
   "last": "2026-12-17",
   "first": "2026-12-05",
   "count": 4
- },
- "elecciones-29n": {
-  "label": "Elecciones 29-N",
-  "last": "2026-12-17",
-  "first": "2026-10-08",
-  "count": 179
  },
  "venezuela": {
   "label": "Venezuela",
@@ -106,12 +112,6 @@
   "last": "2026-12-17",
   "first": "2026-10-08",
   "count": 7
- },
- "autogobierno": {
-  "label": "Autogobierno vasco",
-  "last": "2026-12-14",
-  "first": "2026-10-08",
-  "count": 21
  },
  "gobierno-israel": {
   "label": "Nuevo Gobierno en Israel",
