@@ -1,9 +1,39 @@
 {
+ "elecciones-29n": {
+  "label": "Elecciones 29-N",
+  "last": "2026-12-22",
+  "first": "2026-10-08",
+  "count": 181
+ },
+ "guerra-iran": {
+  "label": "Guerra de Irán",
+  "last": "2026-12-22",
+  "first": "2026-10-09",
+  "count": 47
+ },
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2026-12-22",
+  "first": "2026-10-08",
+  "count": 74
+ },
+ "nvidia-huang": {
+  "label": "Nvidia y Jensen Huang",
+  "last": "2026-12-22",
+  "first": "2026-11-12",
+  "count": 40
+ },
  "borrasca-diane": {
   "label": "Borrasca Diane",
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "first": "2026-12-20",
-  "count": 5
+  "count": 6
+ },
+ "manovra-2027": {
+  "label": "Manovra 2027",
+  "last": "2026-12-22",
+  "first": "2026-11-24",
+  "count": 20
  },
  "metro-bilbao": {
   "label": "Metro de Bilbao",
@@ -17,41 +47,17 @@
   "first": "2026-10-08",
   "count": 22
  },
- "elecciones-29n": {
-  "label": "Elecciones 29-N",
-  "last": "2026-12-21",
-  "first": "2026-10-08",
-  "count": 180
- },
  "francia-protestas": {
   "label": "Protestas en Francia",
   "last": "2026-12-21",
   "first": "2026-10-20",
   "count": 24
  },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2026-12-21",
-  "first": "2026-10-08",
-  "count": 73
- },
  "gaza": {
   "label": "Guerra de Gaza",
   "last": "2026-12-21",
   "first": "2026-10-08",
   "count": 24
- },
- "manovra-2027": {
-  "label": "Manovra 2027",
-  "last": "2026-12-21",
-  "first": "2026-11-24",
-  "count": 19
- },
- "nvidia-huang": {
-  "label": "Nvidia y Jensen Huang",
-  "last": "2026-12-21",
-  "first": "2026-11-12",
-  "count": 39
  },
  "sanidad": {
   "label": "Sanidad",
@@ -64,12 +70,6 @@
   "last": "2026-12-21",
   "first": "2026-10-08",
   "count": 78
- },
- "guerra-iran": {
-  "label": "Guerra de Irán",
-  "last": "2026-12-20",
-  "first": "2026-10-09",
-  "count": 46
  },
  "puigdemont": {
   "label": "El regreso de Puigdemont",
