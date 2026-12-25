@@ -1,21 +1,51 @@
 {
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-12-24",
+  "last": "2026-12-25",
   "first": "2026-10-08",
-  "count": 185
+  "count": 187
+ },
+ "autogobierno": {
+  "label": "Autogobierno vasco",
+  "last": "2026-12-25",
+  "first": "2026-10-08",
+  "count": 23
  },
  "ucrania": {
   "label": "Guerra de Ucrania",
-  "last": "2026-12-24",
+  "last": "2026-12-25",
   "first": "2026-10-08",
-  "count": 76
+  "count": 77
+ },
+ "cuba-eeuu": {
+  "label": "EE. UU. y Cuba",
+  "last": "2026-12-25",
+  "first": "2026-12-25",
+  "count": 1
+ },
+ "guerra-iran": {
+  "label": "Guerra de Irán",
+  "last": "2026-12-25",
+  "first": "2026-10-09",
+  "count": 49
  },
  "nvidia-huang": {
   "label": "Nvidia",
-  "last": "2026-12-24",
+  "last": "2026-12-25",
   "first": "2026-11-12",
-  "count": 42
+  "count": 43
+ },
+ "metro-bilbao": {
+  "label": "Metro de Bilbao",
+  "last": "2026-12-25",
+  "first": "2026-10-08",
+  "count": 29
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-25",
+  "first": "2026-10-08",
+  "count": 81
  },
  "tubos-reunidos": {
   "label": "Tubos Reunidos",
@@ -29,18 +59,6 @@
   "first": "2026-10-08",
   "count": 115
  },
- "metro-bilbao": {
-  "label": "Metro de Bilbao",
-  "last": "2026-12-24",
-  "first": "2026-10-08",
-  "count": 28
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-24",
-  "first": "2026-10-08",
-  "count": 80
- },
  "manovra-2027": {
   "label": "Manovra 2027",
   "last": "2026-12-24",
@@ -53,23 +71,11 @@
   "first": "2026-10-08",
   "count": 25
  },
- "guerra-iran": {
-  "label": "Guerra de Irán",
-  "last": "2026-12-23",
-  "first": "2026-10-09",
-  "count": 48
- },
  "borrasca-diane": {
   "label": "Borrasca Diane",
   "last": "2026-12-22",
   "first": "2026-12-20",
   "count": 6
- },
- "autogobierno": {
-  "label": "Autogobierno vasco",
-  "last": "2026-12-21",
-  "first": "2026-10-08",
-  "count": 22
  },
  "francia-protestas": {
   "label": "Protestas en Francia",
