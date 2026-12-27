@@ -1,21 +1,27 @@
 {
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-12-26",
+  "last": "2026-12-27",
   "first": "2026-10-08",
-  "count": 188
+  "count": 189
+ },
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2026-12-27",
+  "first": "2026-10-08",
+  "count": 79
+ },
+ "cuba-eeuu": {
+  "label": "EE. UU. y Cuba",
+  "last": "2026-12-27",
+  "first": "2026-12-25",
+  "count": 2
  },
  "dana": {
   "label": "DANA",
   "last": "2026-12-26",
   "first": "2026-10-20",
   "count": 11
- },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2026-12-26",
-  "first": "2026-10-08",
-  "count": 78
  },
  "guerra-iran": {
   "label": "Guerra de Irán",
@@ -34,12 +40,6 @@
   "last": "2026-12-25",
   "first": "2026-10-08",
   "count": 23
- },
- "cuba-eeuu": {
-  "label": "EE. UU. y Cuba",
-  "last": "2026-12-25",
-  "first": "2026-12-25",
-  "count": 1
  },
  "nvidia-huang": {
   "label": "Nvidia",
