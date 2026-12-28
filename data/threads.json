@@ -1,9 +1,21 @@
 {
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-12-27",
+  "last": "2026-12-28",
   "first": "2026-10-08",
-  "count": 189
+  "count": 191
+ },
+ "tubos-reunidos": {
+  "label": "Tubos Reunidos",
+  "last": "2026-12-28",
+  "first": "2026-10-13",
+  "count": 10
+ },
+ "gaza": {
+  "label": "Guerra de Gaza",
+  "last": "2026-12-28",
+  "first": "2026-10-08",
+  "count": 26
  },
  "ucrania": {
   "label": "Guerra de Ucrania",
@@ -53,12 +65,6 @@
   "first": "2026-10-08",
   "count": 29
  },
- "tubos-reunidos": {
-  "label": "Tubos Reunidos",
-  "last": "2026-12-24",
-  "first": "2026-10-13",
-  "count": 9
- },
  "vivienda": {
   "label": "Crisis de la vivienda",
   "last": "2026-12-24",
@@ -70,12 +76,6 @@
   "last": "2026-12-24",
   "first": "2026-11-24",
   "count": 22
- },
- "gaza": {
-  "label": "Guerra de Gaza",
-  "last": "2026-12-23",
-  "first": "2026-10-08",
-  "count": 25
  },
  "borrasca-diane": {
   "label": "Borrasca Diane",
