@@ -1,33 +1,39 @@
 {
+ "cuba-eeuu": {
+  "label": "EE. UU. y Cuba",
+  "last": "2026-12-29",
+  "first": "2026-12-25",
+  "count": 4
+ },
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-12-28",
+  "last": "2026-12-29",
   "first": "2026-10-08",
-  "count": 191
- },
- "tubos-reunidos": {
-  "label": "Tubos Reunidos",
-  "last": "2026-12-28",
-  "first": "2026-10-13",
-  "count": 10
- },
- "gaza": {
-  "label": "Guerra de Gaza",
-  "last": "2026-12-28",
-  "first": "2026-10-08",
-  "count": 26
+  "count": 192
  },
  "ucrania": {
   "label": "Guerra de Ucrania",
-  "last": "2026-12-27",
+  "last": "2026-12-29",
   "first": "2026-10-08",
-  "count": 79
+  "count": 80
  },
- "cuba-eeuu": {
-  "label": "EE. UU. y Cuba",
-  "last": "2026-12-27",
-  "first": "2026-12-25",
-  "count": 2
+ "autogobierno": {
+  "label": "Autogobierno vasco",
+  "last": "2026-12-29",
+  "first": "2026-10-08",
+  "count": 24
+ },
+ "tubos-reunidos": {
+  "label": "Tubos Reunidos",
+  "last": "2026-12-29",
+  "first": "2026-10-13",
+  "count": 11
+ },
+ "gaza": {
+  "label": "Guerra de Gaza",
+  "last": "2026-12-29",
+  "first": "2026-10-08",
+  "count": 27
  },
  "dana": {
   "label": "DANA",
@@ -46,12 +52,6 @@
   "last": "2026-12-26",
   "first": "2026-10-08",
   "count": 82
- },
- "autogobierno": {
-  "label": "Autogobierno vasco",
-  "last": "2026-12-25",
-  "first": "2026-10-08",
-  "count": 23
  },
  "nvidia-huang": {
   "label": "Nvidia",
