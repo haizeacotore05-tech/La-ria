@@ -1,15 +1,27 @@
 {
  "cuba-eeuu": {
   "label": "Cuba y EE. UU.",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "first": "2026-12-25",
-  "count": 5
+  "count": 7
  },
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "first": "2026-10-08",
-  "count": 193
+  "count": 195
+ },
+ "vivienda": {
+  "label": "Crisis de la vivienda",
+  "last": "2026-12-31",
+  "first": "2026-10-08",
+  "count": 117
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2026-12-31",
+  "first": "2026-10-08",
+  "count": 84
  },
  "ucrania": {
   "label": "Guerra de Ucrania",
@@ -28,18 +40,6 @@
   "last": "2026-12-30",
   "first": "2026-10-08",
   "count": 44
- },
- "vivienda": {
-  "label": "Crisis de la vivienda",
-  "last": "2026-12-30",
-  "first": "2026-10-08",
-  "count": 116
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-30",
-  "first": "2026-10-08",
-  "count": 83
  },
  "tubos-reunidos": {
   "label": "Tubos Reunidos",

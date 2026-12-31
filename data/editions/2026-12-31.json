@@ -1,0 +1,1908 @@
+{
+ "date": "2026-12-31",
+ "number": 84,
+ "generatedAt": "2026-12-31T08:30:00+01:00",
+ "summary": "EE. UU. defiende ante la ONU el ataque a Cuba; Feijóo irá a la investidura el 12 y 13 de enero; alerta naranja por olas en Nochevieja y la inflación baja al 3,5 %.",
+ "essentials": [
+  {
+   "story": "2026-12-31-cuba-onu-trump",
+   "text": "EE. UU. defiende ante la ONU el bombardeo de Cuba y Trump se reserva todas las opciones; La Habana ha roto relaciones y los vuelos siguen alterados."
+  },
+  {
+   "story": "2026-12-31-investidura-cuba-reaccion",
+   "text": "Feijóo irá a su investidura el 12 y 13 de enero; el PSOE critica por «tibia» su reacción ante el ataque a Cuba."
+  },
+  {
+   "story": "2026-12-31-bilbao-olas-nochevieja",
+   "text": "Alerta naranja por olas de más de 5 metros en la costa vasca en Nochevieja y Año Nuevo: evita espigones y paseos marítimos."
+  },
+  {
+   "story": "2026-12-31-bilbao-san-silvestre",
+   "text": "San Silvestre de Bilbao a las 16:30 con cortes de tráfico de 16:00 a 18:00 que afectan a Bilbobus."
+  },
+  {
+   "story": "2026-12-31-ipc-diciembre-35",
+   "text": "La inflación baja al 3,5 % en diciembre, la tasa más baja desde junio, por los carburantes; pensiones +3,5 % y SMI +5,3 % en 2027."
+  },
+  {
+   "story": "2026-12-31-wall-street-30d",
+   "text": "Wall Street cae por tercera sesión seguida: S&P 500 −0,84 % y Nvidia −2,46 %; el Ibex cierra en 19.568 puntos."
+  },
+  {
+   "story": "2026-12-31-bilbao-presupuesto-2027",
+   "text": "Bilbao aprueba un presupuesto de 797 millones para 2027, con vivienda asequible como prioridad."
+  },
+  {
+   "story": "2026-12-31-athletic-depor-copa",
+   "text": "El Athletic juega la Copa ante el Deportivo el 6 de enero a las 18:45."
+  }
+ ],
+ "markets": {
+  "asOf": "Cierre del miércoles 30 de diciembre",
+  "items": [
+   {
+    "name": "MSCI World",
+    "value": "precio sin confirmar",
+    "change": null,
+    "mine": true,
+    "note": "Sin dato verificado"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.331",
+    "change": -0.84,
+    "mine": true
+   },
+   {
+    "name": "Nvidia",
+    "value": "precio sin confirmar",
+    "change": -2.46,
+    "mine": true,
+    "note": "Solo variación"
+   },
+   {
+    "name": "Nasdaq (Composite)",
+    "value": "24.729",
+    "change": -0.83,
+    "mine": true,
+    "note": "Nasdaq 100 no disponible"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "49.962",
+    "change": -0.98,
+    "mine": true
+   },
+   {
+    "name": "Ibex 35",
+    "value": "19.568,1",
+    "change": 0.08
+   },
+   {
+    "name": "Euro/dólar",
+    "value": "1,0599 $",
+    "change": null
+   },
+   {
+    "name": "Brent",
+    "value": "87,1 $",
+    "change": -2.53
+   },
+   {
+    "name": "Euríbor 12 meses",
+    "value": "3,336 %",
+    "change": null,
+    "note": "Media provisional de diciembre"
+   }
+  ],
+  "comment": "Wall Street cerró en rojo por tercera sesión seguida: S&P 500 −0,84 %, Dow −0,98 % y Nasdaq −0,83 %, con Nvidia cayendo un 2,46 % y el bono a diez años en torno al 5,06 %. El Ibex 35 sumó un 0,08 % y cerró en 19.568,1. Descripción de mercado, no consejo de inversión.",
+  "sources": [
+   {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/30/wall-street-cierra-en-rojo-arrastrado-por-las-tecnologicas/"
+   },
+   {
+    "name": "Infobae (Europa Press)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/30/el-ibex-35-fia-los-19600-puntos-a-la-ultima-jornada-del-ano-con-el-crudo-en-87-dolares-el-barril/"
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "kind": "tiempo",
+   "title": "Alerta naranja por olas en Nochevieja",
+   "text": "Euskadi activa la alerta naranja por olas de más de 5 metros hoy y mañana. Evita espigones y paseos junto al mar; consulta Euskalmet.",
+   "when": "31 dic - 1 ene",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/eguraldia/2026/12/30/euskadi-activara-la-alerta-naranja-en-nochevieja-ano-nuevo-olas-mas-5-metros/"
+   }
+  },
+  {
+   "kind": "cortes",
+   "title": "San Silvestre de Bilbao: cortes y Bilbobus",
+   "text": "Salida a las 16:30 en Gordoniz y llegada en plaza Errekalde. Cortes de tráfico de 16:00 a 18:00 aproximadamente.",
+   "when": "Hoy",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/actualidad/sociedad/2026/12/30/afecciones-la-movilidad-en-las-ciudades-vascas-las-carreras-san-silvestre/"
+   }
+  },
+  {
+   "kind": "transporte",
+   "title": "Bilbobus sube a 1,90 € el 1 de enero",
+   "text": "El billete sencillo pasa a 1,90 € y el viaje con Barik a 0,46 €.",
+   "when": "1 ene",
+   "source": {
+    "name": "Bilbaohiria",
+    "url": "https://bilbaohiria.com/bilbao/tarifas-bilbobus-precio-billete-sencillo-barik/"
+   }
+  },
+  {
+   "kind": "transporte",
+   "title": "Metro Bilbao reduce trenes de mañana",
+   "text": "Menos trenes en la hora punta de la mañana por Navidad, hasta el 5 de enero.",
+   "when": "Hasta el 5 ene",
+   "source": {
+    "name": "Bilbaohiria",
+    "url": "https://bilbaohiria.com/bizkaia/horario-metro-bilbao-navidad-frecuencias-hora-punta/"
+   }
+  },
+  {
+   "kind": "otros",
+   "title": "Huelga de riders el 1 de enero",
+   "text": "Unos 45.000 repartidores están convocados a una segunda jornada de huelga; la primera fue el 25 de diciembre.",
+   "when": "1 ene",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026/"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-12-31",
+   "until": "2027-01-24",
+   "time": "10:00-18:00 (viernes y sábado hasta 19:00; domingo hasta 15:00)",
+   "kind": "exposicion",
+   "title": "Museo de Bellas Artes: Balerdi y «Visiones de Ultramar»",
+   "place": "Parque de Doña Casilda, Bilbao",
+   "text": "El museo recién ampliado, con dos temporales; los martes se entra gratis, aunque solo a algunas salas.",
+   "price": "12 €; reducida: 6 €",
+   "source": {
+    "name": "Bilbao Museoa",
+    "url": "https://bilbaomuseoa.eus/en/visit/plan-your-visit"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "until": "2027-01-17",
+   "time": "10:00-19:00 (cerrado lunes; 31 dic hasta 17:00; cerrado 1 ene)",
+   "kind": "exposicion",
+   "title": "Pipilotti Rist, Steve McQueen y Dan Flavin",
+   "place": "Museo Guggenheim, Bilbao",
+   "text": "Las videoinstalaciones de Rist, la muestra de McQueen y las luces de Dan Flavin en la misma visita.",
+   "price": "15 €; estudiantes 18-26 años: 7,50 €",
+   "source": {
+    "name": "Museo Guggenheim Bilbao",
+    "url": "https://www.guggenheim-bilbao.eus/en/hours-and-admission"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "until": "2027-05-23",
+   "time": "10:00-19:00 (domingo 10:00-14:00; martes cerrado)",
+   "kind": "exposicion",
+   "title": "Euskal Museoa: «Euskal Herria en color»",
+   "place": "Plaza Miguel de Unamuno, Casco Viejo, Bilbao",
+   "text": "Autocromos de 1907-1935 en el museo vasco renovado; los miércoles se entra gratis.",
+   "price": "10 €; hasta 26 años y estudiantes: 5 €; miércoles gratis",
+   "source": {
+    "name": "Euskal Museoa",
+    "url": "https://www.euskalmuseoa.eus/es/visita/horarios-y-tarifas/"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "until": "2027-01-06",
+   "time": "11:00-13:30 y 17:00-20:30 (cerrado 1 ene)",
+   "kind": "exposicion",
+   "title": "Exposición de belenes",
+   "place": "Museo de Pasos de Semana Santa, calle Iturribide, Bilbao",
+   "text": "Belenes en el museo de Pasos de Semana Santa, un plan tranquilo y barato; cerrado el 1 de enero.",
+   "price": "2,50 €; menores de 10 años: gratis",
+   "couple": true,
+   "source": {
+    "name": "Radio Nervión",
+    "url": "https://www.radionervion.com/2026/11/27/los-belenes-vuelven-a-bilbao-por-navidad-fechas-horarios-y-precios-de-la-exposicion/"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "until": "2027-01-05",
+   "time": "11:00-14:30 y 17:00-20:30",
+   "kind": "feria",
+   "title": "Gabonart: Feria de Artesanía de Navidad",
+   "place": "Muelle del Arenal, Bilbao",
+   "text": "Puestos de artesanos para comprar regalos junto al Casco Viejo; abierta a diario hasta el 5 de enero.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Blog Euskaltel",
+    "url": "https://blog.euskaltel.com/navidad-bilbao/"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "until": "2027-01-10",
+   "time": "11:00-15:00 y 16:00-22:00 (25 dic y 1 ene desde 12:00; 31 dic hasta 19:00)",
+   "kind": "experiencia",
+   "title": "Pista de hielo y tobogán de Navidad",
+   "place": "El Arenal y muelle de Ripa, Bilbao",
+   "text": "Pista de hielo natural y tobogán con trineos hinchables junto a la ría, abiertos hasta el 10 de enero.",
+   "price": "Pista: 8,50 € la hora (guantes 2,50 €); tobogán: 5 € (doble: 8 €)",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik (Bilbao Gabonak)",
+    "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026110912125896/es_def/index.shtml"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "until": "2027-01-05",
+   "time": "11:00-15:00 y 16:00-23:00",
+   "kind": "experiencia",
+   "title": "Mini tren infantil de Navidad",
+   "place": "Muelle Churruca, Las Arenas, Getxo",
+   "text": "Mini tren para los más pequeños junto a la noria, con los mismos horarios; abierto hasta el 5 de enero.",
+   "price": "3,50 € por viaje",
+   "source": {
+    "name": "Getxo (nota de prensa)",
+    "url": "https://www.getxo.eus/es/oficina-prensa/notas-prensa/notas-prensa/13006"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "until": "2027-01-05",
+   "time": "11:00-15:00 y 16:00-23:00 (hasta el 5 ene)",
+   "kind": "experiencia",
+   "title": "Noria de Navidad de Getxo",
+   "place": "Muelle Churruca, Las Arenas, Getxo",
+   "text": "Noria de 24 metros junto a la ría, con vistas de la desembocadura y el Puente Bizkaia; abierta hasta el 5 de enero.",
+   "price": "5 € por viaje; bono 10 viajes: 4 € cada uno",
+   "couple": true,
+   "source": {
+    "name": "Getxo (nota de prensa)",
+    "url": "https://www.getxo.eus/es/oficina-prensa/notas-prensa/notas-prensa/13006"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "time": "12:00-20:00",
+   "kind": "fiesta",
+   "title": "Tardevieja de Countdown",
+   "place": "Bar La Ola, Getxo",
+   "text": "Fiesta de tarde con DJ para despedir el año antes de la noche, con entrada libre.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Bilbao Hiria",
+    "url": "https://bilbaohiria.com/bilbao/tardeo-bilbao-calles-nochevieja"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "time": "16:30",
+   "kind": "deporte",
+   "title": "San Silvestre Bilbao Rekalde",
+   "place": "Plaza de Rekalde, Bilbao",
+   "text": "Carrera popular de 6,6 km para animar desde la calle; los dorsales adultos están agotados.",
+   "price": "Gratis verla (inscripción 15 €, agotada)",
+   "source": {
+    "name": "Bilbao Hiria",
+    "url": "https://bilbaohiria.com/bilbao/san-silvestre-bilbao-rekalde-2026-horario-recorrido"
+   },
+   "couple": true
+  },
+  {
+   "date": "2026-12-31",
+   "until": "2027-01-05",
+   "time": "17:00-21:00 (viernes y sábado hasta 22:00)",
+   "kind": "feria",
+   "title": "Mercado de Navidad de Doña Casilda",
+   "place": "Parque de Doña Casilda, Bilbao",
+   "text": "35 casetas de artesanía y comida; cerrado el 25 de diciembre y el 1 de enero. El 31 de diciembre abre de 12:00 a 17:30.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik (Bilbao Gabonak)",
+    "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026110912125896/es_def/index.shtml"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "time": "17:00",
+   "kind": "deporte",
+   "title": "San Silvestre Barakaldesa",
+   "place": "Herriko Plaza, Barakaldo",
+   "text": "Carrera de 5,8 km para despedir el año; antes, a las 15:30, la infantil gratuita.",
+   "price": "Gratis verla (inscripción 15 €)",
+   "source": {
+    "name": "Radio Nervión",
+    "url": "https://www.radionervion.com/2026/11/17/la-san-silvestre-barakaldesa-ya-calienta-motores-para-despedir-el-ano-corriendo/"
+   },
+   "couple": true
+  },
+  {
+   "date": "2026-12-31",
+   "until": "2027-01-06",
+   "time": "18:00-00:00",
+   "kind": "plan",
+   "title": "Luces de Navidad de Bilbao",
+   "place": "Centro de Bilbao",
+   "text": "Paseo gratuito entre el túnel de luz de Doña Casilda, el gran árbol de la plaza Elíptica y el Arenal.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Blog Euskaltel",
+    "url": "https://blog.euskaltel.com/navidad-bilbao/"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "until": "2027-01-06",
+   "time": "18:00-22:00",
+   "kind": "experiencia",
+   "title": "Bosque Mágico de Olentzero",
+   "place": "Parque Jauregibarria, Amorebieta-Etxano",
+   "text": "Parque de luz dedicado a Olentzero, el carbonero navideño vasco; entradas online en franjas de 30 minutos.",
+   "price": "6 €",
+   "couple": true,
+   "source": {
+    "name": "Kulturklik",
+    "url": "https://www.kulturklik.euskadi.eus/evento/2026/11/30/programa-bosque-magico-del-olentzero-de-amorebieta-etxano/webkklik00-detalle/es/"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "until": "2027-01-04",
+   "time": "16:30 y 19:30 (4 ene: 12:00)",
+   "kind": "teatro",
+   "title": "TEMPO",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Doble sesión en el Campos Elíseos: 2 y 3 de enero a las 16:30 y 19:30; el 4 de enero, función a las 12:00.",
+   "price": "Desde 30 €",
+   "source": {
+    "name": "Taquilla (Campos Elíseos)",
+    "url": "https://www.taquilla.com/bilbao/teatro-campos-eliseos-antzokia-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "time": "19:00-21:00",
+   "kind": "teatro",
+   "title": "«Gabonetako sekretua», teatro en el mercado",
+   "place": "Mercado de Navidad, Doña Casilda, Bilbao",
+   "text": "Teatro inmersivo de 15 minutos en euskera y castellano, último día el 2 de enero; recoge la entrada el mismo día.",
+   "price": "Gratis",
+   "source": {
+    "name": "Kulturklik (Bilbao Gabonak)",
+    "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026110912125896/es_def/index.shtml"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "until": "2027-01-03",
+   "time": "19:30",
+   "kind": "teatro",
+   "title": "ALL IRON",
+   "place": "Sala BBK, Bilbao",
+   "text": "Montaje sobre identidad y pasión rojiblanca, con la sala convertida en San Mamés; 2 y 3 de enero.",
+   "price": "Desde 20 €",
+   "source": {
+    "name": "Taquilla (Sala BBK)",
+    "url": "https://www.taquilla.com/bilbao/sala-bbk-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "time": "19:30",
+   "kind": "concierto",
+   "title": "ABBA, Queen, Beatles y otros grandes del Pop",
+   "place": "Palacio Euskalduna, Bilbao",
+   "text": "Concierto de grandes éxitos del pop en el Euskalduna.",
+   "price": "Desde 36 €",
+   "couple": true,
+   "source": {
+    "name": "Taquilla (Palacio Euskalduna)",
+    "url": "https://www.taquilla.com/bilbao/palacio-euskalduna-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "time": "20:30",
+   "kind": "teatro",
+   "title": "3 en impro",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Espectáculo de improvisación en el Campos Elíseos.",
+   "price": "Desde 15 €",
+   "source": {
+    "name": "Taquilla (Campos Elíseos)",
+    "url": "https://www.taquilla.com/bilbao/teatro-campos-eliseos-antzokia-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "time": "12:00 y 18:00",
+   "kind": "teatro",
+   "title": "Alí Babá y los 40 ladrones",
+   "place": "Teatro Arriaga, Bilbao",
+   "text": "Ópera familiar de ABAO Txiki en el Arriaga, recomendada a partir de 5 años; también el 4 de enero.",
+   "price": "Desde 6-7 €",
+   "source": {
+    "name": "Taquilla (Teatro Arriaga)",
+    "url": "https://www.taquilla.com/bilbao/teatro-arriaga-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "time": "18:00",
+   "kind": "concierto",
+   "title": "Opereta",
+   "place": "Teatro Barakaldo Antzokia, Barakaldo",
+   "text": "Función de tarde en el Teatro Barakaldo.",
+   "price": "Desde 11,25 €",
+   "source": {
+    "name": "Taquilla (Teatro Barakaldo)",
+    "url": "https://www.taquilla.com/barakaldo/teatro-barakaldo-antzokia"
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "time": "20:00",
+   "kind": "concierto",
+   "title": "Morricone y 100 años de cine",
+   "place": "Palacio Euskalduna, Bilbao",
+   "text": "Música de cine en directo en el Euskalduna; plan sin barrera de idioma.",
+   "price": "Desde 38 €",
+   "couple": true,
+   "source": {
+    "name": "Taquilla (Palacio Euskalduna)",
+    "url": "https://www.taquilla.com/bilbao/palacio-euskalduna-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "time": "19:30",
+   "kind": "concierto",
+   "title": "Homenaje a los pioneros del rock de Bilbao",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Concierto homenaje a los pioneros del rock bilbaíno en el Campos Elíseos; entradas desde 8 euros.",
+   "price": "Desde 8 €",
+   "couple": true,
+   "source": {
+    "name": "Taquilla (Campos Elíseos)",
+    "url": "https://www.taquilla.com/bilbao/teatro-campos-eliseos-antzokia-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "time": "19:30",
+   "kind": "concierto",
+   "title": "DJ Symphonic",
+   "place": "Palacio Euskalduna, Bilbao",
+   "text": "Concierto sinfónico con la Royal Film Concert Orchestra en el Euskalduna; plan sin barrera de idioma.",
+   "price": "Desde 38 €",
+   "couple": true,
+   "source": {
+    "name": "Taquilla (Royal Film Concert Orchestra)",
+    "url": "https://www.taquilla.com/entradas/royal-film-concert-orchestra"
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "time": "20:00",
+   "kind": "concierto",
+   "title": "Johann Strauss",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Concierto dedicado a Johann Strauss en el Campos Elíseos; música sin palabras para empezar el año.",
+   "price": "Desde 61 €",
+   "couple": true,
+   "source": {
+    "name": "Taquilla (Campos Elíseos)",
+    "url": "https://www.taquilla.com/bilbao/teatro-campos-eliseos-antzokia-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "time": "12:30 y 18:30",
+   "kind": "fiesta",
+   "title": "Reyes Magos en Barakaldo: llegada y cabalgata",
+   "place": "Herriko Plaza y centro, Barakaldo",
+   "text": "A mediodía reciben a los Reyes con entrega de la llave de la ciudad; por la tarde, cabalgata por el centro.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Radio Nervión",
+    "url": "https://www.radionervion.com/2026/12/09/barakaldo-ofrece-un-centenar-de-actividades-gratuitas-en-navidad-con-gabonaldia/"
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "time": "18:00",
+   "kind": "fiesta",
+   "title": "Cabalgata de los Reyes Magos de Bilbao",
+   "place": "Gran Vía (Díaz de Haro) hasta el Ayuntamiento, Bilbao",
+   "text": "Sale a las 18:00; Moyua 18:30, plaza Circular 19:00, Ayuntamiento 19:30 con saludo desde el balcón.",
+   "price": "Gratis",
+   "couple": true,
+   "source": {
+    "name": "Bilbao Hiria",
+    "url": "https://bilbaohiria.com/bilbao/cabalgata-olentzero-mari-domingi-bilbao-mungia-reyes-magos"
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "time": "21:30",
+   "kind": "concierto",
+   "title": "Alabama Gospel Choir",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Coro gospel en la noche de Reyes, en el Campos Elíseos.",
+   "price": "Desde 51 €",
+   "couple": true,
+   "source": {
+    "name": "Taquilla (Campos Elíseos)",
+    "url": "https://www.taquilla.com/bilbao/teatro-campos-eliseos-antzokia-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "time": "18:00",
+   "kind": "teatro",
+   "title": "El Cascanueces",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Función de tarde el día de Reyes en el Campos Elíseos.",
+   "price": "Desde 33 €",
+   "couple": true,
+   "source": {
+    "name": "Taquilla (Campos Elíseos)",
+    "url": "https://www.taquilla.com/bilbao/teatro-campos-eliseos-antzokia-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "time": "18:30",
+   "kind": "teatro",
+   "title": "Aquí el enemigo, ¿dígame?",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Función de tarde el día de Reyes en el Campos Elíseos.",
+   "price": "Desde 18 €",
+   "source": {
+    "name": "Taquilla (Campos Elíseos)",
+    "url": "https://www.taquilla.com/bilbao/teatro-campos-eliseos-antzokia-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "time": "19:00",
+   "kind": "teatro",
+   "title": "Bi palillo eta karabina bat",
+   "place": "Teatro Arriaga, Bilbao",
+   "text": "Estreno en euskera de Garmendia y Errasti sobre una familia que llega a un pueblo en fiestas; cupo joven a 5 €.",
+   "price": "18 €; cupo joven: 5 €",
+   "source": {
+    "name": "Teatro Arriaga",
+    "url": "https://www.teatroarriaga.eus/programacion/bi-palillo-eta-karabina-bat/?lang=en"
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "time": "19:30",
+   "kind": "teatro",
+   "title": "El Lago de los Cisnes",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Función de tarde-noche en el Campos Elíseos; plan sin barrera de idioma.",
+   "price": "Desde 33 €",
+   "couple": true,
+   "source": {
+    "name": "Taquilla (Campos Elíseos)",
+    "url": "https://www.taquilla.com/bilbao/teatro-campos-eliseos-antzokia-bilbao"
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "until": "2027-01-10",
+   "time": "8 ene: 21:30; 9 ene: 22:00; 10 ene: 17:00",
+   "kind": "teatro",
+   "title": "Efectiviwonder, de Sergio Fernández «El Monaguillo»",
+   "place": "Teatro Campos Elíseos, Bilbao",
+   "text": "Espectáculo de humor del Monaguillo en el Campos Elíseos, tres funciones a final de semana.",
+   "price": "Desde 23 €",
+   "source": {
+    "name": "Taquilla (Sergio Fernández)",
+    "url": "https://www.taquilla.com/entradas/sergio-fernandez-el-monaguillo"
+   }
+  }
+ ],
+ "jobs": [
+  {
+   "kind": "oposicion",
+   "status": "abierta",
+   "title": "Auxiliar administrativo/a de servicios generales · Trapagaran",
+   "org": "Ayuntamiento de Trapagaran",
+   "text": "Plazo abierto hasta el lunes 4 de enero, según Opo Bizkaia. 1 plaza C2 por concurso-oposición; bases en BOB 20-07-2026 y anuncio en BOE 02-12-2026.",
+   "requirements": [
+    "Grupo C2: titulación exacta, confirmar en las bases",
+    "Euskera PL2P preceptivo (imprescindible)",
+    "20 días hábiles desde el anuncio en BOE",
+    "Tasa y nacionalidad: confirmar en las bases"
+   ],
+   "how": "Lee las bases (BOB 20-07-2026) y el anuncio BOE-A-2026-25326 y presenta la instancia antes del 4-01-2027.",
+   "source": {
+    "name": "Opo Bizkaia · Ayuntamientos",
+    "url": "https://www.opobizkaia.com/ayuntamientos"
+   },
+   "deadline": "2027-01-04"
+  },
+  {
+   "kind": "oposicion",
+   "status": "abierta",
+   "title": "Auxiliar administrativo/a (1 plaza) · Zalla",
+   "org": "Ayuntamiento de Zalla",
+   "text": "Bases en el BOB del 15-12 y anuncio en el BOE del 22-12 (Opo Bizkaia), sin fecha límite publicada. Con 20 días hábiles desde el anuncio, sería hacia el 22-01-2027 (estimación).",
+   "requirements": [
+    "ESO o equivalente (grupo C2)",
+    "Euskera PL2P preceptivo",
+    "Test de 110 preguntas y prueba teórico-práctica",
+    "Tasa de 10 €",
+    "Fecha límite exacta: confirmar en las bases"
+   ],
+   "how": "Lee las bases en el BOB del 15-12 y el anuncio del BOE del 22-12 para confirmar la fecha límite.",
+   "source": {
+    "name": "Opo Bizkaia · Ayuntamientos",
+    "url": "https://www.opobizkaia.com/ayuntamientos"
+   }
+  },
+  {
+   "kind": "oposicion",
+   "status": "en-curso",
+   "title": "Personal de Apoyo · Gobierno Vasco · examen 17 de enero",
+   "org": "Gobierno Vasco (Administración General)",
+   "text": "Listas definitivas en el BOPV del 10-12. Examen el 17 de enero de 2027 en el BEC de Barakaldo, con pruebas a las 10:00 y a las 16:00.",
+   "requirements": [
+    "Solo para quien presentó solicitud antes del 16-09-2026",
+    "Comprueba que apareces en la lista definitiva de admitidas",
+    "Euskera: 107 plazas generales exigen PL1; 5 sin perfil",
+    "Oposición (30 temas) más concurso de méritos"
+   ],
+   "how": "Si te inscribiste, revisa que apareces en la lista definitiva y acude el 17-01-2027 al BEC con tu DNI.",
+   "source": {
+    "name": "BOPV nº 236 (10-12-2026) · Listas definitivas y fechas de examen",
+    "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605258a.pdf"
+   }
+  },
+  {
+   "kind": "oposicion",
+   "status": "proxima",
+   "title": "Cuerpo de Auxilio Judicial (OEP 2026) · País Vasco",
+   "org": "Ministerio de Justicia",
+   "text": "Sin convocatoria localizada a 31-12 en las búsquedas de BOE (solo adjudicaciones de oposiciones anteriores). Se espera entre diciembre de 2026 y febrero de 2027; OEP 2026: 335 plazas.",
+   "requirements": [
+    "ESO, Graduado Escolar o equivalente (grupo C2)",
+    "Nacionalidad española y 18 años cumplidos: cumples",
+    "País Vasco: 18 plazas libres (reparto provisional de SPJ-USO)",
+    "Temario de 26 temas; no se esperan cambios",
+    "Examen previsto hacia septiembre-octubre de 2027",
+    "Tasa y euskera: confirmar en la convocatoria"
+   ],
+   "how": "Vigila BOE, mjusticia.gob.es y justizia.eus (bolsas de interinos); al publicarse tendrás 20 días hábiles para inscribirte por internet.",
+   "source": {
+    "name": "Ministerio de Justicia · Auxilio Judicial",
+    "url": "https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-convocatorias-perfiles/auxilio-judicial"
+   }
+  },
+  {
+   "kind": "bolsa",
+   "title": "Bolsa de interinos · Auxilio Judicial (Euskadi)",
+   "org": "Gobierno Vasco · Administración de Justicia",
+   "text": "Sin plazo de apertura a la vista a 31-12. La ficha oficial solo recoge como última novedad la reordenación de la bolsa de Auxilio Judicial del 4-11-2025.",
+   "requirements": [
+    "ESO o equivalente",
+    "Nacionalidad española y mayoría de edad",
+    "Euskera: la web no lo menciona; confirmar en las bases",
+    "Fechas de apertura: confirmar en las bases"
+   ],
+   "how": "Vigila euskadi.eus y justizia.eus; dudas en el 945 01 93 86 o r-humanos@euskadi.eus.",
+   "source": {
+    "name": "Euskadi.eus · Bolsas de la Administración de Justicia",
+    "url": "https://www.euskadi.eus/bolsas-de-trabajo-de-la-administracion-de-justicia/web01-sedeep/es/"
+   },
+   "status": "permanente"
+  },
+  {
+   "kind": "ayuda",
+   "status": "abierta",
+   "title": "Gaztelagun 2026 · ayuda al alquiler joven",
+   "org": "Gobierno Vasco · Alokabide",
+   "text": "Paga parte del alquiler de vivienda libre a jóvenes de 18 a 35 años (cumples). Cubre habitaciones. Último día de solicitud: hoy, 31 de diciembre (no reconfirmado; la web oficial no muestra plazo).",
+   "amount": "Hasta el 60 % de la renta, máx. 300 €/mes",
+   "requirements": [
+    "18 a 35 años (se extingue al cumplir 36)",
+    "6 meses de residencia efectiva e ininterrumpida en Euskadi",
+    "Ingresos brutos anuales: mínimo 3.000 €; máximo según hogar (24.500 € individual, según la web oficial)",
+    "Contrato de alquiler (vivienda o habitación) de al menos 1 año, sin parentesco hasta 3.er grado",
+    "Renta inicial máxima 900 € en Bilbao, pagada por transferencia",
+    "Incompatible con VPP en alquiler, RGI, IMV y PCV"
+   ],
+   "deadline": "2026-12-31",
+   "how": "Sede electrónica de Euskadi (Mi carpeta) o con cita en Zuzenean o Alokabide; adjunta contrato y justificantes. Confirmar plazo en las bases.",
+   "source": {
+    "name": "BOPV · Orden de 5-06-2026 (Gaztelagun)",
+    "url": "https://www.euskadi.eus/bopv2/datos/2026/06/2602608a.shtml"
+   }
+  },
+  {
+   "kind": "ayuda",
+   "status": "abierta",
+   "title": "60 VPO en alquiler en Otxarkoaga (Bilbao)",
+   "org": "Gobierno Vasco · Etxebide",
+   "text": "Inscripción abierta desde el 16-12 para 60 viviendas protegidas en alquiler; 22 reservadas a menores de 36 años (cumples).",
+   "amount": "Vivienda protegida en alquiler",
+   "requirements": [
+    "Inscrita en Etxebide como demandante de alquiler en Bilbao",
+    "Titular empadronado en Euskadi 3 años continuados antes de la Orden",
+    "Titular empadronado en Bilbao al publicarse la Orden (con excepciones)",
+    "Ingresos ponderados 2025 entre 9.000 y 46.463,29 € (con excepciones)",
+    "Plazo: del 16-12-2026 al 29-01-2027"
+   ],
+   "deadline": "2027-01-29",
+   "how": "Inscríbete en la web de Etxebide o con cita previa en Zuzenean (Gran Vía 85, Bilbao).",
+   "source": {
+    "name": "Etxebide · Promoción de 60 VPO en Otxarkoaga (15-12-2026)",
+    "url": "https://www.etxebide.euskadi.eus/webetxe00-content/es//contenidos/noticia/insc_60_otxarkoagabilbao_vpo/es_def/index.shtml"
+   }
+  },
+  {
+   "kind": "ayuda",
+   "status": "proxima",
+   "title": "Abonos Gazte 70 y Gazte Oro (Barik) · descuento 2027",
+   "org": "Consorcio de Transportes de Bizkaia · Bizkaibus",
+   "text": "Orain (14-12): desde mañana, 1-01-2027, Gazte 70 y Gazte Oro con 50 % de descuento; aprobación definitiva prevista el 22-12, sin reconfirmar. Otra noticia hablaba de 20 %.",
+   "amount": "50 % de descuento",
+   "requirements": [
+    "Abono joven: cumples (menor de 26)",
+    "Tarjeta Barik personalizada",
+    "Precio final de cada abono: confirmar en 2027"
+   ],
+   "how": "Cárgalo en tu tarjeta Barik personalizada; consulta puntos de recarga y oficinas en la web de Bizkaibus.",
+   "source": {
+    "name": "Orain (14-12-2026)",
+    "url": "https://orain.eus/es/actualidad/sociedad/2026/12/14/los-descuentos-en-el-transporte-publico-bizkaia-se-aplicaran-partir-del-1-enero-2027/"
+   }
+  },
+  {
+   "kind": "ayuda",
+   "status": "permanente",
+   "title": "Etxebide · registro de demandantes de vivienda protegida",
+   "org": "Gobierno Vasco · Etxebide",
+   "text": "Inscripción necesaria para los sorteos de vivienda protegida y alojamientos dotacionales en alquiler. Cada promoción abre su propio plazo. Cumples la edad.",
+   "amount": "Acceso a vivienda protegida en alquiler (renta según promoción e ingresos)",
+   "requirements": [
+    "Mayor de edad",
+    "Al menos un solicitante empadronado 3 años en la CAV",
+    "Ingresos ponderados máx. 59.568,32 €; en alquiler no hay mínimo general",
+    "No tener vivienda en propiedad, superficie o usufructo (con excepciones)",
+    "Cada promoción abre su propio plazo y puede fijar tramos de ingresos"
+   ],
+   "how": "Inscríbete en Etxebide (apartado Cómo solicitar vivienda) y vigila los plazos de cada promoción en su web.",
+   "source": {
+    "name": "Etxebide · Requisitos para alquiler",
+    "url": "https://www.etxebide.euskadi.eus/tramitar-solicitud-vivienda/requisitos/webetxe00-tipoalq/es/"
+   }
+  },
+  {
+   "kind": "ayuda",
+   "status": "permanente",
+   "title": "Deducción por alquiler en la renta (Bizkaia) · menores de 36",
+   "org": "Hacienda Foral de Bizkaia",
+   "text": "En la declaración de la renta, las menores de 36 años pueden deducir parte del alquiler de su vivienda habitual. Cumples la edad.",
+   "amount": "35 % del alquiler, máximo 2.800 € al año",
+   "requirements": [
+    "Menor de 36 años: cumples",
+    "Alquiler de tu vivienda habitual",
+    "Compatibilidad con Gaztelagun y demás condiciones: confirmar con Hacienda"
+   ],
+   "how": "Inclúyela en tu declaración de la renta; guarda contrato y justificantes de transferencia.",
+   "source": {
+    "name": "TaxDown · Deducciones renta Bizkaia 2025",
+    "url": "https://taxdown.es/bizkaia-declaracion-renta/deducciones-renta-bizkaia-2025"
+   }
+  },
+  {
+   "kind": "ayuda",
+   "status": "permanente",
+   "title": "Gazte-txartela · descuentos para jóvenes",
+   "org": "Gobierno Vasco · Gazteaukera",
+   "text": "Tarjeta gratuita y digital con descuentos para jóvenes en Euskadi (cultura, deporte, transporte, formación). Cumples la edad.",
+   "amount": "Tarjeta gratis; descuentos variables",
+   "requirements": [
+    "Tener entre 14 y 29 años (caduca al cumplir 30)",
+    "Estar empadronada en la Comunidad Autónoma Vasca",
+    "No hace falta ser estudiante"
+   ],
+   "how": "Gestiónala en la web de Gazteaukera; formato físico pidiéndolo a gaztetxartela@euskadi.eus.",
+   "source": {
+    "name": "Gazteaukera · Preguntas frecuentes Gazte-txartela",
+    "url": "https://www.gazteaukera.euskadi.eus/gazte-txartela/-/faq-preguntas-frecuentes-sobre-gazte-txartela/"
+   }
+  },
+  {
+   "kind": "ayuda",
+   "status": "permanente",
+   "title": "Bono social eléctrico",
+   "org": "Gobierno de España · comercializadoras de referencia",
+   "text": "Descuento en la luz para hogares vulnerables: 42,5 % (57,5 % severos), prorrogado solo hasta el 31-01-2027 (RDL 49/2026). Después, decisión del nuevo Gobierno. Sin límite de edad.",
+   "amount": "42,5 % o 57,5 % de descuento hasta el 31-01-2027",
+   "requirements": [
+    "Renta del hogar según miembros (base 12.600 € una persona)",
+    "Contrato de luz a tu nombre, en vivienda habitual",
+    "Potencia máxima 10 kW y tarifa regulada PVPC",
+    "Empadronamiento en la vivienda"
+   ],
+   "how": "Pídelo gratis a una comercializadora de referencia (p. ej. Curenergía) con solicitud, DNI y empadronamiento.",
+   "source": {
+    "name": "Infobae · Prórroga a enero del bono social (21-12-2026)",
+    "url": "https://www.infobae.com/espana/2026/12/21/el-gobierno-prorroga-a-enero-los-descuentos-a-la-gasolina-al-diesel-y-al-bono-social-tras-la-subida-de-los-precios/"
+   }
+  }
+ ],
+ "stories": [
+  {
+   "id": "2026-12-31-cuba-onu-trump",
+   "section": "mundo",
+   "weight": 3,
+   "title": "EE. UU. defiende ante la ONU el bombardeo de Cuba y Trump no descarta nuevas operaciones",
+   "dek": "Washington justifica el ataque del lunes en el Consejo de Seguridad; Trump advierte de que su paciencia con La Habana «no es ilimitada» y que se reserva todas las opciones.",
+   "figure": {
+    "value": "32",
+    "label": "bombas guiadas lanzadas"
+   },
+   "place": "La Habana / Nueva York",
+   "thread": {
+    "id": "cuba-eeuu",
+    "label": "Cuba y EE. UU."
+   },
+   "body": [
+    "El martes 29 de diciembre, en una sesión de emergencia del Consejo de Seguridad de la ONU, el embajador estadounidense Mike Waltz defendió el bombardeo de instalaciones militares en La Habana ejecutado en la madrugada del lunes. Según Trump, cazas F-35 lanzaron 32 bombas guiadas contra un astillero y una instalación militar. Díaz-Canel habló de un herido y daños en infraestructuras; Washington no ha dado balance de víctimas.",
+    "Waltz acusó al régimen cubano de desarrollar drones suicidas y lanchas explosivas con ayuda de Irán y advirtió de que EE. UU. no permitirá que la isla se convierta en «los hutíes del Caribe». El secretario general, António Guterres, calificó el ataque de violación del derecho internacional; Rusia y China pidieron frenar las operaciones y el representante cubano negó que su país tenga armas para atacar territorio estadounidense.",
+    "Ya en Mar-a-Lago, Trump se reunió con los países del llamado «Escudo de las Américas» y aseguró que Washington no necesita permiso de otros gobiernos para usar la fuerza si ve en peligro sus intereses. Dijo que Marco Rubio habla con representantes de La Habana «a diario, cada hora» para trasladarles las exigencias de EE. UU., sin detallar cuáles son. Orain recoge que Díaz-Canel respondió que Cuba no se «arrodillará ante el imperio».",
+    "Trump ordenó la operación sin autorización del Congreso; la ley de poderes de guerra de 1973 exige informar en 48 horas y los demócratas prometen impulsar una resolución para prohibir las hostilidades. Es la mayor acción militar estadounidense conocida contra la isla desde Bahía de Cochinos, en 1961."
+   ],
+   "keys": [
+    "Ataque del lunes 28: 32 bombas guiadas, según Trump",
+    "Consejo de Seguridad: Guterres lo ve ilegal; Rusia y China piden parar",
+    "Trump: «todas las opciones» abiertas y diálogo con La Habana",
+    "Cuba rompió relaciones diplomáticas con EE. UU."
+   ],
+   "why": "Si tú o tu entorno tenéis planes de viajar al Caribe o a EE. UU. con escala, conviene vigilar las cancelaciones de vuelos de estos días.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/cuba/2026/12/29/estados-unidos-defendio-ante-la-onu-su-operacion-en-cuba-y-advirtio-que-no-permitira-que-el-regimen-se-convierta-en-los-huties-del-caribe/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/estados-unidos/2026/12/30/trump-advirtio-que-eeuu-se-reserva-todas-las-opciones-frente-a-cuba-nuestra-paciencia-no-es-ilimitada/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/actualidad/internacional/2026/12/30/diazcanel-no-nos-arrodillaremos-ante-el-imperio/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-cuba-vuelos-presion",
+   "section": "mundo",
+   "weight": 2,
+   "title": "Cuba, tercer día: vuelos cancelados, presión de EE. UU. y una vía de diálogo abierta",
+   "dek": "Cientos de pasajeros siguen atrapados en La Habana mientras Washington presiona al régimen y amenaza con deportar a cubanos a terceros países.",
+   "figure": {
+    "value": "100",
+    "label": "personas varadas en el aeropuerto"
+   },
+   "place": "La Habana",
+   "thread": {
+    "id": "cuba-eeuu",
+    "label": "Cuba y EE. UU."
+   },
+   "body": [
+    "Al menos un centenar de personas pasó el martes a las puertas del aeropuerto José Martí de La Habana, entre ellas estudiantes extranjeros de medicina, cubanos residentes en EE. UU. y pasajeros de vuelos de evacuación. Las cancelaciones y la incertidumbre sobre la reapertura del espacio aéreo, cerrado tras la operación, los dejaron sin salida.",
+    "La FAA restringió el lunes los vuelos de aerolíneas estadounidenses sobre Cuba y el martes flexibilizó las medidas, aunque varias compañías mantendrán suspendidas sus conexiones hasta 2027. Copa Airlines reanudó el miércoles sus vuelos entre Panamá y Cuba, solo con luz diurna. En España, Armengol aludió a la suspensión de los Madrid-La Habana de Air Europa.",
+    "Según Infobae, Washington presiona al régimen pero mantiene abierta la vía de un acuerdo con el entorno de Raúl Castro. Trump habló de un «breve periodo» de diálogo, aunque avisó de que la ofensiva «podría ir hasta el final». Orain añade que EE. UU. deportará a inmigrantes cubanos a otros países si La Habana se niega a recibirlos. Díaz-Canel descartó una represalia militar pero rechaza negociar bajo presión."
+   ],
+   "keys": [
+    "Aeropuerto cerrado y vuelos cancelados hasta 2027 en algunas aerolíneas",
+    "EE. UU. mantiene abierta la vía de un acuerdo",
+    "Amenaza de deportar cubanos a terceros países"
+   ],
+   "why": "Afecta a viajes y envíos a Cuba; si tienes conocidos allí, las comunicaciones y los vuelos pueden seguir alterados varios días.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/cuba/2026/12/30/la-cancelacion-y-retrasos-de-vuelos-dejo-a-decenas-de-pasajeros-varados-en-la-habana-en-medio-de-la-crisis-con-eeuu/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/estados-unidos/2026/12/30/estados-unidos-presiona-al-regimen-cubano-pero-mantiene-abierta-la-via-de-un-acuerdo-con-el-entorno-de-raul-castro/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/actualidad/internacional/2026/12/30/estados-unidos-deportara-inmigrantes-cubanos-otros-paises-la-habana-se-niega-recibirlos/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-investidura-cuba-reaccion",
+   "section": "espana",
+   "weight": 3,
+   "title": "Feijóo irá a la investidura el 12 y 13 de enero con el PSOE criticando su reacción ante Cuba",
+   "dek": "La presidenta del Congreso convoca el pleno; Armengol tilda de «tibia» la respuesta del candidato al ataque de EE. UU. y cientos de personas marchan en Madrid.",
+   "figure": {
+    "value": "12-13 E",
+    "label": "pleno de investidura"
+   },
+   "place": "Madrid",
+   "thread": {
+    "id": "elecciones-29n",
+    "label": "Elecciones 29-N"
+   },
+   "body": [
+    "La presidenta del Congreso, Cayetana Álvarez de Toledo, ha convocado la investidura de Alberto Núñez Feijóo para los días 12 y 13 de enero, tras la ronda de consultas con el rey. Según el directo de elDiario.es, Feijóo presiona a Santiago Abascal para cerrar un acuerdo y Abascal ha enfriado las expectativas de que sea rápido; el medio cuenta con los votos de Vox y UPN.",
+    "El ataque de EE. UU. a Cuba domina la política. Feijóo pidió contención y respeto al derecho internacional, mientras Abascal aplaudió la operación. Francina Armengol, presidenta de la gestora del PSOE, calificó la reacción de Feijóo de «absolutamente tibia» y le reprochó que gobierne con quien respalda a Trump. La portavoz del Gobierno en funciones, Elma Saiz, calificó de «peculiar» la situación tras dos días de silencio de Exteriores.",
+    "El miércoles, varios cientos de personas se manifestaron en Madrid en solidaridad con Cuba, convocadas por un movimiento de solidaridad y por UGT y CC. OO., con apoyo de PSOE, IU, Más Madrid y Sumar. La ministra en funciones Sira Rego (IU) condenó la «agresión imperialista». Horas antes, unas cien personas se habían concentrado ante la embajada de EE. UU.",
+    "Desde la izquierda, una columna de Rosa María Artal en elDiario.es sostiene que pedir «contención» sin condenar el ataque equivale a legitimarlo; es una opinión de la autora. No se han podido abrir esta mañana medios de línea conservadora para contrastar la versión del PP, por lo que aquí solo consta la posición que Feijóo expresó públicamente."
+   ],
+   "keys": [
+    "Investidura el 12 y 13 de enero",
+    "Feijóo busca cerrar el acuerdo con Vox",
+    "PSOE critica su respuesta ante Cuba",
+    "Manifestación en Madrid contra el ataque"
+   ],
+   "why": "El próximo Gobierno decidirá medidas de vivienda, empleo público y ayudas que te afectan; la investidura marca el calendario.",
+   "sources": [
+    {
+     "name": "elDiario.es",
+     "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13765567.html"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/30/armengol-califica-de-tibia-la-reaccion-de-feijoo-al-ataque-de-eeuu-a-cuba/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/30/cientos-de-personas-marchan-en-madrid-contra-el-ataque-de-estados-unidos-a-cuba/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/29/cayetana-alvarez-de-toledo-convoca-la-investidura-de-feijoo-para-los-dias-12-y-13-de-enero/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-supremo-melilla-29n",
+   "section": "espana",
+   "weight": 2,
+   "title": "El Supremo valida el 29-N en Melilla y rechaza repetir las elecciones que pedía Vox",
+   "dek": "La sentencia no admite recurso; el PSOE ganó en la ciudad al PP, que la dominaba desde hacía 33 años.",
+   "figure": {
+    "value": "19.990",
+    "label": "votos del PSOE al Congreso"
+   },
+   "place": "Melilla",
+   "thread": {
+    "id": "elecciones-29n",
+    "label": "Elecciones 29-N"
+   },
+   "body": [
+    "El martes 29 de diciembre, la sección cuarta de la Sala de lo Contencioso del Tribunal Supremo confirmó los resultados de las elecciones generales del 29 de noviembre en Melilla y rechazó el recurso de Vox, que pedía repetirlas en tres meses. La sentencia ratifica la proclamación de diputados y senadores del 12 de diciembre.",
+    "En las urnas, el PSOE obtuvo 19.990 votos para el Congreso, frente a 15.308 del PP y 3.681 de Vox. Vox denunció, sin aportar pruebas, un movimiento inusual de ciudadanos desde Marruecos por el paso de Beni Enza y alegó antecedentes de compra de votos. La Junta Electoral Central no halló pruebas concretas para anular la votación.",
+    "La resolución no admite recurso ordinario, aunque Vox podría pedir amparo al Tribunal Constitucional. El PSOE de Melilla celebró la decisión y pidió «cerrar la etapa de crispación»."
+   ],
+   "keys": [
+    "Supremo avala las elecciones del 29-N en Melilla",
+    "PSOE 19.990, PP 15.308, Vox 3.681",
+    "Cabe amparo ante el Constitucional"
+   ],
+   "why": "Cierra el último frente judicial abierto del 29-N, lo que despeja el camino a la investidura.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/29/el-supremo-aprueba-los-resultados-del-29-n-en-melilla-y-rechaza-el-recurso-de-vox-que-reclamaba-la-repeticion-electoral/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-ciberataques-hacienda-dgt",
+   "section": "espana",
+   "weight": 1,
+   "title": "Hacienda detecta nuevos accesos a datos de contribuyentes y cae el presunto autor del ataque a la DGT",
+   "dek": "La oleada de incidentes informáticos de diciembre sigue: la Agencia Tributaria reconoce nuevos accesos y la Guardia Civil detiene a un sospechoso en Barcelona.",
+   "figure": {
+    "value": "26 dic",
+    "label": "nuevos accesos a la AEAT"
+   },
+   "place": "España",
+   "body": [
+    "La Agencia Tributaria informó el martes de que el 26 de diciembre detectó nuevos accesos no autorizados a datos personales en su sede electrónica, usando certificados electrónicos válidos. Se pudieron ver nombres, domicilios fiscales y fechas de nacimiento. El organismo bloqueó los formularios afectados, pero no ha dicho cuántos contribuyentes quedaron expuestos.",
+    "Es la ampliación de un incidente comunicado el 17 de diciembre, ligado a una herramienta del modelo 289. La Agencia avisa del riesgo de suplantación y fraudes y recomienda no pagar ni facilitar datos sin verificar la comunicación, y entrar siempre directamente en la sede electrónica.",
+    "Por otro lado, la Guardia Civil detuvo el 29 de diciembre en Barcelona al presunto autor del ciberataque contra la DGT, que habría usado una herramienta de IA ofensiva para automatizar fases del ataque, según Orain. La DGT recuerda que no envía multas por correo electrónico ni SMS."
+   ],
+   "keys": [
+    "Nuevos accesos a datos fiscales el 26 de diciembre",
+    "Detenido en Barcelona el presunto autor del ataque a la DGT",
+    "Ni Tráfico ni Hacienda piden datos por SMS o email"
+   ],
+   "why": "Si recibes un mensaje de «multa» o «deuda con Hacienda», no pinches: entra tú misma en la sede oficial.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/29/la-agencia-tributaria-detecta-nuevos-accesos-no-autorizados-a-datos-personales-de-contribuyentes-en-su-sede-electronica/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/actualidad/sociedad/2026/12/30/detenido-el-presunto-autor-del-ciberataque-contra-la-dgt/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-pensiones-smi-2027",
+   "section": "espana",
+   "weight": 1,
+   "title": "2027 arranca con pensiones un 3,5 % más altas y el salario mínimo un 5,3 % superior",
+   "dek": "Las subidas entran en vigor con el año nuevo, junto con la prórroga de bonificaciones al transporte y ayudas a los carburantes.",
+   "figure": {
+    "value": "5,3 %",
+    "label": "subida del SMI"
+   },
+   "place": "España",
+   "body": [
+    "Según la agenda de EFE para hoy, las pensiones suben un 3,5 % y el salario mínimo interprofesional un 5,3 % en 2027, con una inflación que apunta a moderarse. Se mantienen las bonificaciones al transporte y las ayudas a los carburantes.",
+    "El Gobierno en funciones ha prorrogado hasta el 31 de enero de 2027 las rebajas fiscales de 20 céntimos por litro en el diésel y 15 en la gasolina, además de ayudas al transporte, al campo y a la pesca y los descuentos del bono social eléctrico, según Infobae.",
+    "La revisión de enero de la Tarifa de Último Recurso del gas limitará la subida al 15 %. Las cifras de EFE no detallan aquí la cuantía mensual media de cada pensión."
+   ],
+   "keys": [
+    "Pensiones +3,5 %",
+    "SMI +5,3 %",
+    "Rebajas de carburantes hasta el 31 de enero"
+   ],
+   "why": "Si cobras el salario mínimo, la subida del 5,3 % debería notarse ya en la nómina de enero.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/30/la-inflacion-en-espana-se-modera-al-35-en-diciembre-la-tasa-mas-baja-en-seis-meses-por-el-abaratamiento-de-los-carburantes/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-ipc-diciembre-35",
+   "section": "economia",
+   "weight": 2,
+   "title": "La inflación cae al 3,5 % en diciembre, la tasa más baja desde junio",
+   "dek": "El abaratamiento de los carburantes modera los precios; la subyacente se mantiene en el 2,6 %.",
+   "figure": {
+    "value": "3,5 %",
+    "label": "IPC interanual"
+   },
+   "place": "España",
+   "body": [
+    "El INE publicó el miércoles 30 de diciembre que el IPC interanual bajó en diciembre al 3,5 %, cinco décimas menos que el 4,0 % de noviembre y el nivel más bajo desde junio. La causa principal fue la caída del precio de los carburantes, con una bajada más intensa que la de diciembre de 2025; también influyeron la electricidad y los paquetes turísticos.",
+    "La inflación subyacente, que excluye energía y alimentos no elaborados, se mantuvo en el 2,6 %, igual que en enero, antes de la guerra de Irán. Según Economía, la presión energética no se trasladó al resto de la cesta. Los alimentos, bebidas y tabaco subieron un 2,2 % interanual.",
+    "Orain recoge que la gasolina acumula siete semanas seguidas de bajadas, con un abaratamiento del 16,3 % desde finales de septiembre. El Gobierno en funciones, que presume de «deberes hechos», ha prorrogado las rebajas fiscales de los carburantes hasta el 31 de enero."
+   ],
+   "keys": [
+    "IPC 3,5 % (4,0 % en noviembre)",
+    "Subyacente 2,6 %",
+    "Carburantes más baratos"
+   ],
+   "why": "Alivia algo el bolsillo en gasolina y luz, aunque los alquileres y la vivienda siguen subiendo.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/30/la-inflacion-en-espana-se-modera-al-35-en-diciembre-la-tasa-mas-baja-en-seis-meses-por-el-abaratamiento-de-los-carburantes/"
+    },
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/actualidad/economia/2026/12/30/la-inflacion-ha-bajado-al-3-5-su-tasa-minima-desde-junio/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-ibex-cierre-ano",
+   "section": "economia",
+   "weight": 1,
+   "title": "El Ibex 35 afronta la última sesión del año cerca de los 19.600 puntos tras nueve subidas seguidas",
+   "dek": "Cerró el miércoles en 19.568,1 puntos, con el Brent a la baja y el Euríbor en máximos desde 2024.",
+   "figure": {
+    "value": "19.568",
+    "label": "puntos del Ibex 35"
+   },
+   "place": "Madrid",
+   "body": [
+    "Según Europa Press, el Ibex 35 cerró el miércoles 30 de diciembre en 19.568,1 puntos, un 0,08 % más, tras encadenar nueve sesiones consecutivas al alza con subidas moderadas. Hoy es la última sesión del año, de horario reducido. IAG (+1,5 %) y Grifols (+1,18 %) lideraron las subidas; Solaria (−1,37 %) y Merlin (−1,12 %) las caídas.",
+    "El Brent bajó un 2,53 % hasta 87,1 dólares y el WTI un 2,6 %, hasta 76,8. El euro cotizaba a 1,0599 dólares. El Euríbor cerró diciembre con una media diaria provisional del 3,336 %, su nivel más alto desde julio de 2024, y el bono español a diez años se situó en el 3,854 %, con una prima de riesgo de 57,53 puntos básicos.",
+    "Para hoy, el contexto sigue marcado por las amenazas de Trump a Cuba. Es información descriptiva, no una recomendación de inversión."
+   ],
+   "keys": [
+    "Ibex 35: 19.568,1 (+0,08 %)",
+    "Brent 87,1 $",
+    "Euríbor medio de diciembre: 3,336 %"
+   ],
+   "why": "Un Euríbor alto encarece las hipotecas variables y condiciona el mercado de la vivienda.",
+   "sources": [
+    {
+     "name": "Infobae (Europa Press)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/30/el-ibex-35-fia-los-19600-puntos-a-la-ultima-jornada-del-ano-con-el-crudo-en-87-dolares-el-barril/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-wall-street-30d",
+   "section": "economia",
+   "weight": 1,
+   "title": "Wall Street cierra en rojo por tercera sesión seguida, con Nvidia cayendo un 2,46 %",
+   "dek": "Las tecnológicas arrastran a los índices en la última semana del año mientras el bono a diez años roza el 5,06 %.",
+   "figure": {
+    "value": "−0,84 %",
+    "label": "caída del S&P 500"
+   },
+   "place": "Nueva York",
+   "body": [
+    "Wall Street cerró el miércoles a la baja por tercera sesión consecutiva. Según EFE, el Dow Jones perdió un 0,98 % (49.962 puntos), el S&P 500 un 0,84 % (7.331) y el Nasdaq un 0,83 % (24.729). Nvidia cedió un 2,46 %, Meta un 2,34 % y Alphabet un 1,23 %, mientras CrowdStrike y Palo Alto Networks subían en torno al 5 % por la ciberseguridad.",
+    "El rendimiento del bono del Tesoro a diez años rondó el 5,06 % tras las actas de la Fed, que apuntaban a nuevas subidas de tipos; los operadores esperan un alza de un cuarto de punto en enero, hasta el rango 4,25 %-4,50 %.",
+    "El petróleo WTI bajó un 3,26 % hasta 76,36 dólares, el oro un 0,92 % hasta 3.531 y la plata un 2,25 % hasta 40,54 dólares."
+   ],
+   "keys": [
+    "S&P 500 −0,84 %, Nasdaq −0,83 %, Dow −0,98 %",
+    "Nvidia −2,46 %",
+    "Bono a 10 años en torno al 5,06 %"
+   ],
+   "why": "Tus inversiones en S&P 500, MSCI World y Nvidia han sufrido un día malo, aunque es un movimiento de una sola sesión.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/30/wall-street-cierra-en-rojo-arrastrado-por-las-tecnologicas/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-vivienda-cambio-ciclo",
+   "section": "sociedad",
+   "weight": 1,
+   "title": "La vivienda cambia de ciclo en 2026: menos compraventas, hipotecas más caras y precios sin bajar",
+   "dek": "La segunda mano sube un 12,76 % en un año y la demanda cuadruplica a la oferta, según Fotocasa.",
+   "figure": {
+    "value": "12,76 %",
+    "label": "alza de la segunda mano"
+   },
+   "place": "España",
+   "thread": {
+    "id": "vivienda",
+    "label": "Crisis de la vivienda"
+   },
+   "body": [
+    "Un reportaje de Infobae recoge que las compraventas superarán en 2026 las 660.000 operaciones, un 7,59 % menos que las 714.237 de 2025. En octubre se registraron 52.172, un 22,4 % menos que un año antes. El BCE subió tres veces los tipos hasta el 2,75 %, lo que encarece las hipotecas: se prevén unas 490.000 frente a más de 500.000 en 2025.",
+    "Aun así, los precios siguen al alza: el metro cuadrado de segunda mano alcanzó los 3.008 euros. En noviembre el precio medio en el País Vasco fue de 3.972 euros/m², frente a 5.258 en Madrid y 5.697 en Baleares. Según Fotocasa, la demanda cuadruplica a la oferta.",
+    "Se construyen unas 100.000 viviendas al año frente a más de 200.000 nuevos hogares, y el texto no prevé bajadas significativas en 2027, con la incertidumbre política como posible freno a las compras."
+   ],
+   "keys": [
+    "Compraventas −7,59 % en 2026",
+    "Segunda mano +12,76 %",
+    "100.000 viviendas al año frente a 200.000 hogares"
+   ],
+   "why": "Para alquilar o comprar en Bilbao, no hay señales de alivio; mira Gaztelagun y las VPO de Otxarkoaga en el bloque de ayudas.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/30/la-vivienda-cambia-de-ciclo-en-2026-se-frena-el-boom-de-las-compraventas-las-hipotecas-se-encarecen-y-los-precios-no-dan-tregua/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-xacobeo-2027",
+   "section": "sociedad",
+   "weight": 1,
+   "title": "Santiago abre hoy la Puerta Santa e inicia el Año Santo Xacobeo 2027",
+   "dek": "La ceremonia solemne es a las 11:30 en la catedral.",
+   "figure": {
+    "value": "11:30",
+    "label": "apertura Puerta Santa"
+   },
+   "place": "Santiago de Compostela",
+   "body": [
+    "Según la agenda de EFE, la apertura solemne de la Puerta Santa de la catedral de Santiago de Compostela tendrá lugar hoy, 31 de diciembre, a las 11:30, y con ella arranca el Año Santo Xacobeo 2027.",
+    "Es una de las citas de fin de año en la agenda informativa, junto con las campanadas de Nochevieja en la Puerta del Sol a las 23:59 y los mensajes de fin de año de varios presidentes autonómicos, entre ellos el del lehendakari Imanol Pradales, a las 14:00 desde Vitoria."
+   ],
+   "keys": [
+    "Puerta Santa hoy a las 11:30",
+    "Año Santo en 2027"
+   ],
+   "why": "Si piensas hacer el Camino o una escapada a Galicia en 2027, será un año de más afluencia.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-huelga-riders-1e",
+   "section": "sociedad",
+   "weight": 1,
+   "title": "Unos 45.000 repartidores, convocados a una segunda jornada de huelga el 1 de enero",
+   "dek": "La primera huelga de riders fue el 25 de diciembre.",
+   "figure": {
+    "value": "45.000",
+    "label": "repartidores convocados"
+   },
+   "place": "España",
+   "body": [
+    "Según la agenda de EFE, unos 45.000 repartidores están convocados a una segunda jornada de huelga mañana, 1 de enero; la primera fue el día de Navidad. La nota no detalla las empresas afectadas ni las reivindicaciones concretas.",
+    "También anota que la borrasca Eric traerá frío, lluvia y nieve al tercio norte y viento fuerte en el litoral cantábrico el primer fin de semana del año, y que los embalses están al 58 % de su capacidad."
+   ],
+   "keys": [
+    "Huelga de riders el 1 de enero",
+    "Borrasca Eric el primer fin de semana de 2027"
+   ],
+   "why": "Si pides comida a domicilio para Año Nuevo, puede haber retrasos o menos repartidores.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-bilbao-presupuesto-2027",
+   "section": "bilbao",
+   "weight": 2,
+   "title": "Bilbao aprueba un presupuesto de 797 millones para 2027, un 6,1 % más",
+   "dek": "El pleno extraordinario dio luz verde definitiva con los votos de PNV y PSE; las cuentas entran en vigor el 1 de enero.",
+   "figure": {
+    "value": "797 M€",
+    "label": "presupuesto 2027"
+   },
+   "place": "Bilbao",
+   "body": [
+    "El Ayuntamiento de Bilbao aprobó definitivamente el martes 29 de diciembre, en un pleno extraordinario, su presupuesto de 2027: 797 millones de euros, un 6,1 % más que este año. Votaron a favor PNV y PSE-EE, socios del gobierno municipal, y en contra EH Bildu, PP y Elkarrekin Bilbao, que lo ven continuista y sin negociación real.",
+    "Las inversiones suman 141,3 millones (132,2 este año). Los ingresos llegan sobre todo del fondo Udalkutxa (491 millones, 28 más que en 2026) y de impuestos y tasas (265 millones, el 33 %); como novedad, el impuesto turístico aportará 11,2 millones. El consistorio mantiene deuda cero y no prevé operaciones de crédito.",
+    "Los servicios públicos básicos reciben 384 millones (+27) y el gasto de personal asciende a 214,6 millones (+11,6). El concejal de Hacienda, Carlos Urgoiti, destacó la vivienda asequible como prioridad. Antes de la votación se rechazaron reclamaciones del sindicato ELA y sobre el Patrimonio Municipal del Suelo."
+   ],
+   "keys": [
+    "797 millones, +6,1 %",
+    "Inversiones: 141,3 millones",
+    "Nuevo impuesto turístico: 11,2 millones",
+    "En vigor el 1 de enero"
+   ],
+   "why": "Marca qué servicios y obras tendrá Bilbao en 2027, con la vivienda asequible como prioridad declarada.",
+   "sources": [
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/actualidad/economia/2026/12/29/bilbao-aprueba-un-presupuesto-797-millones-2027/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-bilbao-olas-nochevieja",
+   "section": "bilbao",
+   "weight": 2,
+   "title": "Alerta naranja por olas en la costa vasca en Nochevieja y Año Nuevo",
+   "dek": "Euskadi activará la alerta naranja por olas de más de 5 metros; evita espigones y paseos junto al mar.",
+   "figure": {
+    "value": "5 m",
+    "label": "olas previstas o más"
+   },
+   "place": "Bizkaia",
+   "body": [
+    "Orain informa de que Euskadi activará la alerta naranja en Nochevieja y Año Nuevo por olas de más de cinco metros. Bilbaohiria, que avisaba ayer del episodio, hablaba de olas de 6 a 8 metros en el litoral de Bizkaia el jueves 31 y de aviso amarillo desde las 22:00, con pleamar a las 23:15.",
+    "No he podido abrir el parte completo de Euskalmet, así que conviene consultar las horas exactas y los tramos afectados en su web antes de salir. Las precipitaciones y el tiempo desapacible acompañan el final de año, según Orain."
+   ],
+   "keys": [
+    "Alerta naranja por olas en Nochevieja y Año Nuevo",
+    "Olas de más de 5 m (Orain) o de 6-8 m (Bilbaohiria)"
+   ],
+   "why": "Si sales a Getxo, Santurtzi o la costa, mantente lejos de espigones y paseos marítimos.",
+   "sources": [
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/eguraldia/2026/12/30/euskadi-activara-la-alerta-naranja-en-nochevieja-ano-nuevo-olas-mas-5-metros/"
+    },
+    {
+     "name": "Bilbaohiria",
+     "url": "https://bilbaohiria.com/bizkaia/olas-nochevieja-bizkaia-aviso-naranja-marea-alta"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-bilbao-san-silvestre",
+   "section": "bilbao",
+   "weight": 1,
+   "title": "San Silvestre de Bilbao: salida a las 16:30 y cortes de tráfico de 16:00 a 18:00",
+   "dek": "La carrera sale de la calle Gordoniz y acaba en la plaza Errekalde; afecta a Bilbobus.",
+   "figure": {
+    "value": "16:30",
+    "label": "salida en Gordoniz"
+   },
+   "place": "Bilbao",
+   "body": [
+    "Hoy hay San Silvestre en varias ciudades vascas, probablemente con lluvia. En Bilbao la salida es a las 16:30 desde la calle Gordoniz y la llegada en la plaza Errekalde, con cortes puntuales de unos 16:00 a 18:00 que afectan a Bilbobus.",
+    "En Vitoria-Gasteiz la infantil es de 10:45 a 12:15 y la popular de 12:30 a 13:30; en Donostia, a las 14:00 desde Easo, con cortes desde las 13:00; en Eibar, a las 13:00; en Barakaldo, a las 17:00, y en Pamplona, con la infantil a las 16:45 y la absoluta a las 18:00."
+   ],
+   "keys": [
+    "Bilbao: 16:30, Gordoniz-Errekalde",
+    "Cortes de 16:00 a 18:00",
+    "Barakaldo a las 17:00"
+   ],
+   "why": "Si te mueves en Bilbobus por Rekalde esta tarde, cuenta con desvíos y retrasos.",
+   "sources": [
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/actualidad/sociedad/2026/12/30/afecciones-la-movilidad-en-las-ciudades-vascas-las-carreras-san-silvestre/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-bilbao-carnavales-cartel",
+   "section": "bilbao",
+   "weight": 1,
+   "title": "Bilbao ya tiene cartel de carnavales 2027: «Bilbao y sus personajes: Hartza»",
+   "dek": "Los carnavales se celebrarán del 4 al 9 de febrero.",
+   "figure": {
+    "value": "4-9 feb",
+    "label": "carnavales de Bilbao"
+   },
+   "place": "Bilbao",
+   "body": [
+    "El Ayuntamiento ha elegido el cartel de los carnavales de 2027, titulado «Bilbao y sus personajes: Hartza», que recibe 2.000 euros. Se presentaron 128 propuestas de Euskadi, del resto del Estado y del extranjero.",
+    "Seis diseños llegaron a la final, en la que la votación ciudadana pesó un 70 % y el voto del jurado un 30 %. Las fiestas se celebrarán del 4 al 9 de febrero."
+   ],
+   "keys": [
+    "Carnavales del 4 al 9 de febrero",
+    "128 propuestas, 6 finalistas",
+    "Voto ciudadano 70 %, jurado 30 %"
+   ],
+   "why": "Ve apuntando el 4-9 de febrero para un plan en pareja de ambiente bilbaíno.",
+   "sources": [
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/actualidad/sociedad/2026/12/30/bilbao-ya-tiene-cartel-el-los-carnavales-2027/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-bizkaia-peajes-2027",
+   "section": "euskadi",
+   "weight": 1,
+   "title": "Bizkaia congela los peajes de los pesados y sube 5 céntimos los de los ligeros en 2027",
+   "dek": "La subida media para los vehículos ligeros es del 1,8 %, menos de la mitad del IPC vizcaíno.",
+   "figure": {
+    "value": "1,8 %",
+    "label": "subida media ligeros"
+   },
+   "place": "Bizkaia",
+   "body": [
+    "La Diputación Foral de Bizkaia aprobó un decreto que congela en 2027 los peajes de los vehículos pesados, tanto en autopistas como en las cinco carreteras con Pago Por Uso. Para los ligeros, la subida media es del 1,8 %, unos 5 céntimos más por trayecto, según la Diputación, menos de la mitad del IPC interanual de Bizkaia (4 % en noviembre).",
+    "El aumento afecta a la AP-8 en la mayoría de sus tramos, a la Variante Sur Metropolitana (Supersur) y a los túneles de Artxanda. La AP-68 mantiene las tarifas aprobadas el 11 de noviembre, tras asumir la Diputación la gestión del tramo vizcaíno. La nota no indica la fecha exacta de entrada en vigor."
+   ],
+   "keys": [
+    "Pesados: congelados",
+    "Ligeros: +1,8 %, unos 5 céntimos",
+    "Afecta a AP-8, Supersur y Artxanda"
+   ],
+   "why": "Si conduces por la AP-8 o la Supersur, pagarás unos céntimos más por trayecto.",
+   "sources": [
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/actualidad/sociedad/2026/12/29/bizkaia-congela-los-peajes-los-vehiculos-pesados-los-sube-5-centimos-los-ligeros/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-amurrio-aiaraldea",
+   "section": "euskadi",
+   "weight": 1,
+   "title": "Multitudinaria manifestación en Amurrio por un futuro industrial para Aiaraldea",
+   "dek": "Los comités de Maderas de Llodio y Tubos Reunidos y la plataforma SOS Aiaraldea piden alternativas ante los cierres.",
+   "figure": {
+    "value": "~1.000",
+    "label": "empleos en juego"
+   },
+   "place": "Amurrio (Álava)",
+   "body": [
+    "Según Orain, una multitudinaria marcha recorrió Amurrio el miércoles, convocada por los comités de empresa de Maderas de Llodio y Tubos Reunidos y por la plataforma SOS Aiaraldea. Reclaman un futuro industrial para la comarca.",
+    "La protesta denuncia el cierre anunciado de Maderas de Llodio y el previsible de Tubos Reunidos, que emplean a casi un millar de personas. No he podido abrir el artículo completo, por lo que faltan cifras de asistencia y la respuesta de las administraciones."
+   ],
+   "keys": [
+    "Manifestación en Amurrio",
+    "Cierre anunciado de Maderas de Llodio",
+    "Casi un millar de empleos"
+   ],
+   "why": "Es el aviso más claro de pérdida de empleo industrial en la zona; Aiaraldea queda cerca de Bizkaia.",
+   "sources": [
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/actualidad/economia/2026/12/30/una-multitudinaria-manifestacion-pide-en-amurrio-un-futuro-industrial-aiaraldea/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-pnv-secretos-oficiales",
+   "section": "euskadi",
+   "weight": 1,
+   "title": "El PNV hará de la reforma de la Ley de Secretos Oficiales su primera iniciativa en el Congreso",
+   "dek": "También impulsará la del Tribunal Constitucional y denuncia que Álvarez de Toledo quiere limitar a los grupos pequeños.",
+   "figure": {
+    "value": "2",
+    "label": "reformas prioritarias"
+   },
+   "place": "Madrid / Euskadi",
+   "body": [
+    "La portavoz del PNV en el Congreso, Maribel Vaquero, avanzó en Radio Euskadi que las primeras iniciativas del partido en la legislatura serán la reforma de la Ley de Secretos Oficiales y la del Tribunal Constitucional.",
+    "Vaquero denunció la intención de la presidenta de la Cámara, Cayetana Álvarez de Toledo, de «entorpecer y limitar» el trabajo de los grupos pequeños para dificultar el control al Gobierno. La nota no da plazos para registrar las propuestas."
+   ],
+   "keys": [
+    "Primera iniciativa: Ley de Secretos Oficiales",
+    "Segunda: Tribunal Constitucional",
+    "Crítica a la presidenta del Congreso"
+   ],
+   "why": "Muestra con qué agenda llega el PNV a una legislatura con Feijóo como candidato.",
+   "sources": [
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/politica/2026/12/30/la-modificacion-de-la-ley-de-secretos-oficiales-primera-medida-del-pnv-en-el-congreso/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-unamuno-90-aniversario",
+   "section": "cultura",
+   "weight": 1,
+   "title": "Salamanca homenajea a Unamuno en el 90 aniversario de su muerte",
+   "dek": "El acto es hoy a las 13:00 con ofrenda floral y la asistencia de Mañueco.",
+   "figure": {
+    "value": "90",
+    "label": "años de su muerte"
+   },
+   "place": "Salamanca",
+   "body": [
+    "Según la agenda de EFE, hoy a las 13:00 se rinde homenaje a Miguel de Unamuno en Salamanca, en la calle Bordadores, con ofrenda floral y la presencia del presidente de Castilla y León, Alfonso Fernández Mañueco. Se cumplen 90 años de su fallecimiento.",
+    "Unamuno, nacido en Bilbao, es uno de los grandes nombres de la literatura vasca y española; el homenaje se suma a las citas culturales de fin de año."
+   ],
+   "keys": [
+    "Homenaje hoy a las 13:00 en Salamanca",
+    "90 años de su muerte"
+   ],
+   "why": "Unamuno nació en tu ciudad: una buena excusa para visitar su casa-museo o su calle en el Casco Viejo.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-gernika-museo-paz-record",
+   "section": "cultura",
+   "weight": 1,
+   "title": "El Museo de la Paz de Gernika bate su récord con más de 71.000 visitantes en 2026",
+   "dek": "Orain destaca el nuevo máximo histórico del museo vizcaíno.",
+   "figure": {
+    "value": "71.000",
+    "label": "visitantes en 2026"
+   },
+   "place": "Gernika (Bizkaia)",
+   "body": [
+    "Orain informa de que el Museo de la Paz de Gernika alcanza un nuevo récord histórico, con más de 71.000 visitantes durante 2026.",
+    "No he podido abrir el artículo completo, por lo que no constan el porcentaje de aumento ni el desglose de procedencia de las visitas."
+   ],
+   "keys": [
+    "Récord histórico",
+    "Más de 71.000 visitas en 2026"
+   ],
+   "why": "Gernika es una escapada corta desde Bilbao, buena para enseñar historia vasca a alguien de fuera.",
+   "sources": [
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/cultura/arte/2026/12/30/el-museo-la-paz-gernika-alcanza-un-nuevo-record-historico-mas-71-000-visitantes-en-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-capsula-cuantica-bilbao",
+   "section": "ciencia",
+   "weight": 1,
+   "title": "La «Cápsula Cuántica» llega a Bilbao para acercar la física cuántica al público",
+   "dek": "Un programa itinerante pretende divulgar la física cuántica «a todos los ciudadanos».",
+   "figure": {
+    "value": "1",
+    "label": "programa itinerante"
+   },
+   "place": "Bilbao",
+   "body": [
+    "Según Orain, el programa itinerante «Cápsula Cuántica» llega a Bilbao con el objetivo de acercar la física cuántica a todos los ciudadanos.",
+    "No he podido ampliar horarios, ubicación exacta ni precio, así que no los publico; conviene confirmarlos en la web de la organización."
+   ],
+   "keys": [
+    "Divulgación de física cuántica",
+    "Programa itinerante en Bilbao"
+   ],
+   "why": "Un plan curioso y de ciencia accesible para estos días en la ciudad.",
+   "sources": [
+    {
+     "name": "Orain",
+     "url": "https://orain.eus/es/actualidad/sociedad/2026/12/30/el-programa-itinerante-capsula-cuantica-llega-bilbao-el-objetivo-acercar-la-fisica-cuantica-todos-los-ciudadanos/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-athletic-depor-copa",
+   "section": "deportes",
+   "weight": 2,
+   "title": "Athletic–Deportivo de Copa, el 6 de enero a las 18:45",
+   "dek": "La Real jugará ese día a las 16:30 en Antequera; el Alavés visita al Valencia el 7 a las 21:00.",
+   "figure": {
+    "value": "6 ene",
+    "label": "Athletic–Depor, 18:45"
+   },
+   "place": "Bilbao",
+   "thread": {
+    "id": "athletic",
+    "label": "Athletic Club"
+   },
+   "body": [
+    "Según los horarios publicados por Kirolak, el Athletic Club se mide al Deportivo el miércoles 6 de enero a las 18:45 en los octavos de final de la Copa del Rey. La nota no indica estadio ni canal de televisión.",
+    "Ese mismo día, la Real Sociedad juega ante el Antequera a las 16:30, y el jueves 7, el Deportivo Alavés visita al Valencia a las 21:00. Infobae añade que el Europa–Real Madrid será el 6 de enero a las 21:00."
+   ],
+   "keys": [
+    "Athletic–Deportivo: 6 ene, 18:45",
+    "Real Sociedad en Antequera: 6 ene, 16:30",
+    "Valencia–Alavés: 7 ene, 21:00"
+   ],
+   "why": "Plan de Reyes por la tarde: la ida al fútbol o a verlo con amigos.",
+   "sources": [
+    {
+     "name": "Kirolak EITB",
+     "url": "https://kirolakeitb.eus/es/futbol/competiciones/otras-competiciones/2026/12/21/horarios-octavos-final-la-copa-del-rey-equipos-vascos/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/21/el-europa-real-madrid-se-jugara-el-dia-de-reyes-a-las-2100-horas/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-bilbao-basket-lleida-copa",
+   "section": "deportes",
+   "weight": 1,
+   "title": "El Surne Bilbao Basket supera al Lleida y pone «pie y medio» en la Copa del Rey",
+   "dek": "Kirolak destaca la victoria del conjunto vizcaíno ante el Lleida.",
+   "figure": {
+    "value": "1",
+    "label": "victoria clave"
+   },
+   "place": "Bilbao",
+   "body": [
+    "Según el titular de Kirolak, el Surne Bilbao Basket superó al Lleida el miércoles y puso pie y medio en la Copa del Rey.",
+    "No he podido abrir la crónica, por lo que no constan el marcador ni los anotadores."
+   ],
+   "keys": [
+    "Victoria ante el Lleida",
+    "Más cerca de la Copa del Rey"
+   ],
+   "why": "Si te gusta el baloncesto, es un buen momento para ver al equipo local.",
+   "sources": [
+    {
+     "name": "Kirolak EITB",
+     "url": "https://kirolakeitb.eus/es/baloncesto/equipos/bilbao-basket/2026/12/30/surne-bilbao-basket-supera-al-lleida-pone-pie-medio-en-la-copa-del-rey/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-musetti-six-kings-slam",
+   "section": "italia",
+   "weight": 1,
+   "title": "Musetti cierra el año a lo grande: gana a Djokovic en Riad",
+   "dek": "El tenista italiano se impuso en la final del Six Kings Slam tras derrotar antes a Medvédev y a Alcaraz. Fue su segunda victoria en doce duelos con el serbio.",
+   "figure": {
+    "value": "6 M USD",
+    "label": "premio al campeón"
+   },
+   "place": "Riad, Arabia Saudí",
+   "body": [
+    "Lorenzo Musetti ganó el Six Kings Slam, torneo de exhibición que se juega en Riad, al imponerse a Novak Djokovic por 6-2, 5-7 y 7-6(4) en casi tres horas de partido. Según la crónica de Infobae (agencias), el serbio forzó el tercer set y estuvo cerca de remontar, pero el italiano resistió en el desempate.",
+    "El camino hacia el título fue de nivel: Musetti eliminó a Daniil Medvédev en cuartos y a Carlos Alcaraz en semifinales. Entró en el cuadro a última hora, como sustituto de bajas de otros jugadores, y Jannik Sinner, ganador de las dos ediciones anteriores, no participó por una lesión en la rodilla derecha.",
+    "El premio es de 6 millones de dólares, más una raqueta de oro macizo valorada en 250.000 dólares y de unos tres kilos. Es solo su segunda victoria contra Djokovic en doce enfrentamientos y la primera desde Montecarlo 2023, en tierra batida. El texto recuerda además que Musetti fue pieza clave en la Copa Davis ganada por Italia la temporada pasada."
+   ],
+   "keys": [
+    "Resultado: 6-2, 5-7, 7-6(4) frente a Djokovic",
+    "Antes venció a Medvédev y a Alcaraz",
+    "Es un torneo de exhibición, no puntúa para el circuito oficial",
+    "Sinner, bicampeón del torneo, faltó por lesión de rodilla"
+   ],
+   "why": "Si tu pareja sigue el tenis, es un buen tema de conversación para la sobremesa de Nochevieja: ha ganado un italiano y a costa de Alcaraz y Djokovic.",
+   "sources": [
+    {
+     "name": "Infobae (agencias)",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/30/musetti-aplaca-la-reaccion-de-djokovic-y-conquista-el-six-kings-slam/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-crans-montana-aniversario",
+   "section": "italia",
+   "weight": 1,
+   "title": "Italia recuerda Crans-Montana, un año después del incendio de Nochevieja",
+   "dek": "Se cumple un año de la tragedia en un bar de esquí suizo en la que murieron seis italianos. Los supervivientes, todavía menores, han vuelto a clase y han publicado un libro.",
+   "figure": {
+    "value": "41",
+    "label": "personas fallecidas"
+   },
+   "place": "Crans-Montana (Suiza) / Milán",
+   "body": [
+    "Según un reportaje de EFE publicado por Infobae, hace un año, una hora después de entrar en 2026, unas bengalas provocaron un incendio en el bar Le Constellation, repleto de jóvenes. Murieron 41 personas (22 suizas, 8 francesas y 6 italianas, entre otras nacionalidades) y 115 resultaron heridas, muchas con quemaduras graves.",
+    "Las seis víctimas italianas eran adolescentes: cinco tenían 16 años y una, 15. Once italianos sobrevivieron y fueron atendidos en la unidad de quemados del hospital Niguarda de Milán. El caso abrió una crisis diplomática: el Gobierno de Meloni retiró a su embajador en Berna durante dos meses, hasta el 2 de abril, tras la puesta en libertad de uno de los dueños del bar. Después hubo disputa por unos 1,6 millones de euros en gastos médicos, y el 4 de mayo el presidente suizo dijo que las familias no tendrían que pagarlos.",
+    "EFE se centra en cuatro supervivientes, alumnos del colegio Virgilio de Milán. Una de ellas estuvo hospitalizada 224 días con quemaduras en el 70 % del cuerpo. Tres de ellos escribieron con el periodista Ivan Zazzaroni el libro «Quando la notte finisce». Volvieron a las aulas en septiembre y siguen con revisiones y rehabilitación."
+   ],
+   "keys": [
+    "41 muertos y 115 heridos; 6 italianos fallecidos y 11 supervivientes",
+    "Italia retiró a su embajador en Suiza dos meses",
+    "Suiza aseguró en mayo que no cobraría los gastos médicos a las familias",
+    "Los supervivientes han vuelto a estudiar y han publicado un libro"
+   ],
+   "why": "Cuando salgas de fiesta en Nochevieja (aquí o en Italia), vale la pena fijarte en las salidas de emergencia y desconfiar de las bengalas y pirotecnia en locales cerrados.",
+   "sources": [
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/30/italia-no-olvida-crans-montana-el-horror-de-ano-nuevo-narrado-por-sus-supervivientes/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-carta-meloni-calzada-badajoz",
+   "section": "italia",
+   "weight": 1,
+   "title": "Una carta irónica a Meloni logra que un empresario italiano done 1.000 euros a una carretera de Badajoz",
+   "dek": "Un vecino de Valdelacalzada pidió con humor a la primera ministra italiana arreglar una vía de origen romano, y un empresario piamontés ha respondido con dinero.",
+   "figure": {
+    "value": "1.000 €",
+    "label": "donación del empresario"
+   },
+   "place": "Valdelacalzada (Badajoz)",
+   "body": [
+    "Según Infobae, Gerardo Tamayo, vecino de Valdelacalzada, escribió a Giorgia Meloni pidiéndole en tono irónico «un camión de asfalto y una legión de pintores» para reparar una carretera que, por su origen romano, vinculaba con Italia. El empresario Antonio Bertolotto, ligado al grupo Marcopolo, con sede en el Piamonte, donó 1.000 euros y pidió al ayuntamiento un número de cuenta.",
+    "La vía une Valdelacalzada y Puebla de la Calzada, a unos siete kilómetros, y la usan también vecinos de Torremayor. Los residentes denuncian baches, hundimientos y falta de señalización; el texto cifra el tráfico en más de 2.000 vehículos al día. El 11 de diciembre unas 400 personas se manifestaron para exigir el arreglo.",
+    "El problema de fondo es quién es el dueño de la carretera. El alcalde, Francisco Hormigo, sostiene que la Confederación Hidrográfica del Guadiana la cedió a la Junta de Extremadura en 2024; la Junta dice que nunca la recibió y la Confederación afirma que el Estado no hizo el traspaso formal. Los tres ayuntamientos estudian acudir a los tribunales."
+   ],
+   "keys": [
+    "Bertolotto, empresario ligado al grupo Marcopolo, dona 1.000 euros",
+    "Unas 400 personas protestaron el 11 de diciembre",
+    "Tres administraciones se pasan la titularidad de la carretera",
+    "Los ayuntamientos valoran ir a los tribunales"
+   ],
+   "why": "Es una anécdota ideal para contarle a tu pareja italiano: una carta con humor a Meloni ha acabado con un italiano pagando un trozo de carretera en Extremadura.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/30/la-carta-de-un-vecino-a-meloni-que-ha-acabado-con-una-donacion-de-1000-euros-de-un-empresario-italiano-para-reparar-una-calzada-romana-de-badajoz/"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  {
+   "id": "2026-12-31-b01",
+   "section": "bilbao",
+   "tag": "Encuesta",
+   "text": "El PNV mantendría sus 12 concejales en Bilbao y seguiría siendo el partido más votado en las municipales, según Orain.",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/politica/2026/12/30/el-pnv-mantendria-sus-12-concejales-en-las-elecciones-municipales-en-bilbao-siendo-el-partido-mas-votado/"
+   },
+   "comarca": "bi"
+  },
+  {
+   "id": "2026-12-31-b02",
+   "section": "euskadi",
+   "tag": "Política",
+   "text": "Otegi traslada «absoluta tranquilidad» ante las políticas del «bloque reaccionario» en 2027.",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/politica/2026/12/30/otegi-traslada-un-mensaje-absoluta-tranquilidad-ante-las-politicas-del-bloque-reaccionario-2027/"
+   }
+  },
+  {
+   "id": "2026-12-31-b03",
+   "section": "euskadi",
+   "tag": "Pradales",
+   "text": "El lehendakari, Imanol Pradales, ofrece hoy a las 14:00 en Vitoria su mensaje de fin de año.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026/"
+   }
+  },
+  {
+   "id": "2026-12-31-b04",
+   "section": "euskadi",
+   "tag": "Economía",
+   "text": "La economía sumergida en Euskadi llega al 23 % en comercio, transporte y hostelería, según Orain.",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/actualidad/economia/2026/12/30/la-economia-sumergida-en-euskadi-llega-al-23-en-comercio-transporte-hosteleria/"
+   }
+  },
+  {
+   "id": "2026-12-31-b05",
+   "section": "euskadi",
+   "tag": "Navarra",
+   "text": "Aierdi dice desconocer las supuestas irregularidades atribuidas a Medio Ambiente del Gobierno de Navarra.",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/politica/2026/12/30/aierdi-afirma-desconocen-las-supuestas-irregularidades-achacadas-medio-ambiente-navarra/"
+   }
+  },
+  {
+   "id": "2026-12-31-b06",
+   "section": "espana",
+   "tag": "Gobierno",
+   "text": "Elma Saiz acusa a PP y Vox de negociar «de manera clandestina» el acuerdo de investidura.",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/politica/2026/12/30/saiz-acusa-pp-vox-negociar-manera-clandestina/"
+   }
+  },
+  {
+   "id": "2026-12-31-b07",
+   "section": "espana",
+   "tag": "Tribunales",
+   "text": "El Supremo rechaza el último intento de Manos Limpias de imputar a Sánchez por la amnistía, según elDiario.es.",
+   "source": {
+    "name": "elDiario.es",
+    "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13765567.html"
+   }
+  },
+  {
+   "id": "2026-12-31-b08",
+   "section": "espana",
+   "tag": "Mensajes",
+   "text": "Ayuso y Juanma Moreno dan hoy su mensaje de fin de año a las 21:00; Clavijo, también a esa hora en Canarias.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026/"
+   }
+  },
+  {
+   "id": "2026-12-31-b09",
+   "section": "economia",
+   "tag": "Navarra",
+   "text": "Navarra declara de interés foral la ampliación de Virto en Funes y la nueva fábrica de Ulma en Galar.",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/actualidad/economia/2026/12/30/navarra-declara-inversiones-interes-foral-la-ampliacion-la-planta-del-grupo-virto-en-funes-la-nueva-fabrica-ulma-en-galar/"
+   }
+  },
+  {
+   "id": "2026-12-31-b10",
+   "section": "economia",
+   "tag": "Hogar",
+   "text": "Los salarios crecen, pero no compensan la inflación: el sueldo medio subiría un 3,4 % en 2027 y el poder adquisitivo solo un 1,2 %.",
+   "source": {
+    "name": "Infobae",
+    "url": "https://www.infobae.com/espana/2026/12/30/los-salarios-crecen-pero-no-compensan-la-inflacion-el-sueldo-medio-subiria-un-34-en-2027-pero-el-poder-adquisitivo-solo-un-12/"
+   }
+  },
+  {
+   "id": "2026-12-31-b11",
+   "section": "sociedad",
+   "tag": "Transporte",
+   "text": "Dbus San Sebastián registra su viaje 34 millones del año, una marca histórica.",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/actualidad/sociedad/2026/12/30/la-compania-dbus-san-sebastian-registra-su-viaje-anual-34-millones-una-marca-historica/"
+   }
+  },
+  {
+   "id": "2026-12-31-b12",
+   "section": "sociedad",
+   "tag": "Pobreza",
+   "text": "París 365 señala el acceso a la vivienda como la principal causa de pobreza.",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/actualidad/sociedad/2026/12/30/paris-365-senala-el-problema-acceso-la-vivienda-la-principal-causa-pobreza/"
+   }
+  },
+  {
+   "id": "2026-12-31-b13",
+   "section": "sociedad",
+   "tag": "Tiempo",
+   "text": "La borrasca Eric traerá frío, lluvia y nieve al tercio norte y viento fuerte en el litoral cantábrico el primer fin de semana de 2027.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026/"
+   }
+  },
+  {
+   "id": "2026-12-31-b14",
+   "section": "sociedad",
+   "tag": "Embalses",
+   "text": "Las reservas de agua están al 58 % de su capacidad, casi un 18 % por encima de la media de la última década.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026/"
+   }
+  },
+  {
+   "id": "2026-12-31-b15",
+   "section": "sociedad",
+   "tag": "Normas",
+   "text": "Entran en vigor el 1 de enero las enmiendas de la FIFA al reglamento de traspasos y el nuevo Código Mundial Antidopaje.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/30/jueves-31-de-diciembre-de-2026/"
+   }
+  },
+  {
+   "id": "2026-12-31-b16",
+   "section": "cultura",
+   "tag": "Música",
+   "text": "La Joven Orquesta de Pamplona ofrecerá «Tango y rebelión» en el Gayarre.",
+   "source": {
+    "name": "Orain",
+    "url": "https://orain.eus/es/cultura/musica/2026/12/30/la-joven-orquesta-pamplona-ofrecera-tango-rebelion-en-el-gayarre/"
+   }
+  },
+  {
+   "id": "2026-12-31-b17",
+   "section": "cultura",
+   "tag": "Televisión",
+   "text": "Manuel Carrasco será quien dé las campanadas de RTVE; una experta lo describe como «puente emocional entre generaciones».",
+   "source": {
+    "name": "Infobae",
+    "url": "https://www.infobae.com/espana/2026/12/29/una-experta-en-marca-sobre-la-eleccion-de-manuel-carrasco-para-las-campanadas-de-rtve-manuel-actua-como-un-puente-emocional-entre-generaciones/"
+   }
+  },
+  {
+   "id": "2026-12-31-b18",
+   "section": "deportes",
+   "tag": "Athletic",
+   "text": "Patri Zugasti no continuará en el Athletic Club, según Kirolak.",
+   "source": {
+    "name": "Kirolak EITB",
+    "url": "https://kirolakeitb.eus/es/futbol/equipos/athletic-club/2026/12/30/patri-zugasti-no-continuara-en-el-athletic-club/"
+   }
+  },
+  {
+   "id": "2026-12-31-b19",
+   "section": "deportes",
+   "tag": "Atletismo",
+   "text": "San Silvestre Vallecana: la popular sale a las 16:50 y la internacional a las 19:55; debuta Jimmy Gressier.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/30/jueves-31-de-diciembre-de-2026/"
+   }
+  },
+  {
+   "id": "2026-12-31-b20",
+   "section": "deportes",
+   "tag": "Liga",
+   "text": "El Real Madrid juega ante el Getafe el 3 de enero, en la jornada 18 de LaLiga, que se disputa del 2 al 4.",
+   "source": {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/30/jueves-31-de-diciembre-de-2026/"
+   }
+  }
+ ],
+ "notice": "Sin previsión del tiempo (Meteored no abrió), MSCI World y Nvidia sin precio confirmado, Italia con solo 3 noticias, contraste conservador no disponible. Fuentes sin abrir: tiempo.com, boe.es, taquilla.com, deia.eus, medios conservadores e italianos."
+}
