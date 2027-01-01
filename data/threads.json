@@ -1,39 +1,45 @@
 {
- "cuba-eeuu": {
-  "label": "Cuba y EE. UU.",
-  "last": "2026-12-31",
-  "first": "2026-12-25",
-  "count": 7
- },
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2026-12-31",
+  "last": "2027-01-01",
   "first": "2026-10-08",
-  "count": 195
+  "count": 197
  },
- "vivienda": {
-  "label": "Crisis de la vivienda",
-  "last": "2026-12-31",
-  "first": "2026-10-08",
-  "count": 117
+ "guerra-iran": {
+  "label": "Guerra de Irán",
+  "last": "2027-01-01",
+  "first": "2026-10-09",
+  "count": 51
  },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2026-12-31",
-  "first": "2026-10-08",
-  "count": 84
+ "cuba-eeuu": {
+  "label": "Cuba y EE. UU.",
+  "last": "2027-01-01",
+  "first": "2026-12-25",
+  "count": 8
  },
  "ucrania": {
   "label": "Guerra de Ucrania",
-  "last": "2026-12-30",
+  "last": "2027-01-01",
   "first": "2026-10-08",
-  "count": 81
+  "count": 82
  },
  "autogobierno": {
   "label": "Autogobierno vasco",
-  "last": "2026-12-30",
+  "last": "2027-01-01",
   "first": "2026-10-08",
-  "count": 25
+  "count": 26
+ },
+ "vivienda": {
+  "label": "Crisis de la vivienda",
+  "last": "2027-01-01",
+  "first": "2026-10-08",
+  "count": 118
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2027-01-01",
+  "first": "2026-10-08",
+  "count": 85
  },
  "sanidad": {
   "label": "Sanidad",
@@ -58,12 +64,6 @@
   "last": "2026-12-26",
   "first": "2026-10-20",
   "count": 11
- },
- "guerra-iran": {
-  "label": "Guerra de Irán",
-  "last": "2026-12-26",
-  "first": "2026-10-09",
-  "count": 50
  },
  "nvidia-huang": {
   "label": "Nvidia",
