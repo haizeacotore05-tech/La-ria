@@ -1,9 +1,39 @@
 {
  "elecciones-29n": {
   "label": "Elecciones 29-N",
-  "last": "2027-01-01",
+  "last": "2027-01-02",
   "first": "2026-10-08",
-  "count": 197
+  "count": 198
+ },
+ "tribunales-psoe": {
+  "label": "Casos judiciales del PSOE",
+  "last": "2027-01-02",
+  "first": "2026-10-08",
+  "count": 23
+ },
+ "vivienda": {
+  "label": "Crisis de la vivienda",
+  "last": "2027-01-02",
+  "first": "2026-10-08",
+  "count": 119
+ },
+ "ucrania": {
+  "label": "Guerra de Ucrania",
+  "last": "2027-01-02",
+  "first": "2026-10-08",
+  "count": 83
+ },
+ "cuba-eeuu": {
+  "label": "Cuba y EE. UU.",
+  "last": "2027-01-02",
+  "first": "2026-12-25",
+  "count": 9
+ },
+ "athletic": {
+  "label": "Athletic Club",
+  "last": "2027-01-02",
+  "first": "2026-10-08",
+  "count": 86
  },
  "guerra-iran": {
   "label": "Guerra de Irán",
@@ -11,35 +41,11 @@
   "first": "2026-10-09",
   "count": 51
  },
- "cuba-eeuu": {
-  "label": "Cuba y EE. UU.",
-  "last": "2027-01-01",
-  "first": "2026-12-25",
-  "count": 8
- },
- "ucrania": {
-  "label": "Guerra de Ucrania",
-  "last": "2027-01-01",
-  "first": "2026-10-08",
-  "count": 82
- },
  "autogobierno": {
   "label": "Autogobierno vasco",
   "last": "2027-01-01",
   "first": "2026-10-08",
   "count": 26
- },
- "vivienda": {
-  "label": "Crisis de la vivienda",
-  "last": "2027-01-01",
-  "first": "2026-10-08",
-  "count": 118
- },
- "athletic": {
-  "label": "Athletic Club",
-  "last": "2027-01-01",
-  "first": "2026-10-08",
-  "count": 85
  },
  "sanidad": {
   "label": "Sanidad",
@@ -136,12 +142,6 @@
   "last": "2026-12-14",
   "first": "2026-12-08",
   "count": 4
- },
- "tribunales-psoe": {
-  "label": "Casos judiciales del PSOE",
-  "last": "2026-12-13",
-  "first": "2026-10-08",
-  "count": 22
  },
  "francia-presupuesto": {
   "label": "Presupuestos en Francia",
